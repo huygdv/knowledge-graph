@@ -8,7 +8,7 @@ part: P4 - Architecture Pillars
 pages: 291-319
 tags: [solution-architecture, runbook, it-asset-management, configuration-management, monitoring, incident-response, rca]
 related: [ch03, ch12]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch10. Operational Excellence Considerations
@@ -21,17 +21,55 @@ Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược
 `runbook`, `IT asset management`, `configuration management`, `monitoring`, `incident response`, `RCA`, `IT operations analytics`
 
 ## Cấu trúc chương
-- **Designing principles for operational excellence**
-  - Automating manual tasks
-  - Incremental & reversible changes
-  - Predicting failures
-  - Learning from mistakes
-  - Keeping the runbook updated
-- **Selecting technologies for operational excellence**
-  - Planning: IT asset mgmt, configuration mgmt
-  - Functioning: system health monitoring, alerts & incident response
-  - Improving: ITOA, root cause analysis, auditing & reporting
-- **Achieving operational excellence in the public cloud**
+- Designing principles for operational excellence
+- Selecting technologies for operational excellence
+- Achieving operational excellence in the public cloud
+
+## Nội dung theo mục
+
+### Designing principles for operational excellence
+Nguyên tắc vận hành xuất sắc: tự động hóa việc thủ công, thay đổi nhỏ và đảo ngược được, dự đoán lỗi và chuẩn bị phản ứng, học từ sai lầm, giữ runbook luôn cập nhật.
+
+- Operations as code
+- Thay đổi nhỏ, thường xuyên → rủi ro thấp
+- Post-mortem không đổ lỗi (blameless)
+- Runbook cho thao tác thường; playbook cho điều tra sự cố
+
+### Selecting technologies for operational excellence
+Công nghệ hỗ trợ theo ba giai đoạn. Lập kế hoạch: quản lý tài sản IT, quản lý cấu hình. Vận hành: giám sát sức khỏe hệ thống, cảnh báo và ứng phó sự cố. Cải tiến: phân tích vận hành IT (ITOA), phân tích nguyên nhân gốc (RCA), audit và báo cáo.
+
+- CMDB / kiểm kê tài nguyên tự động
+- Ba trụ observability: metrics, logs, traces
+- Alert có mức độ, có owner, dẫn tới runbook
+- RCA: 5 Whys, fishbone
+- Theo dõi MTTD, MTTR
+
+### Achieving operational excellence in the public cloud
+Trên public cloud, vận hành dựa vào dịch vụ managed, IaC và công cụ giám sát tích hợp; tập trung vào cấu hình đúng và tự động hóa phản ứng.
+
+- Gắn tag để vận hành theo nhóm tài nguyên
+- Tự động vá lỗi và cập nhật
+- Dashboard và báo cáo vận hành định kỳ
+
+## Ý chính cần nhớ
+- Vận hành tốt = thay đổi nhỏ + quan sát tốt + học từ sự cố
+- Mỗi alert phải hành động được
+- Đo MTTR để biết vận hành có tiến bộ
+
+## Checklist áp dụng
+- [ ] Viết runbook cho 5 sự cố thường gặp nhất
+- [ ] Tổ chức post-mortem blameless cho sự cố gần nhất
+- [ ] Rà alert: xóa alert không ai xử lý
+
+## Dịch vụ cloud liên quan
+- CloudWatch, X-Ray
+- Systems Manager (runbook, patch)
+- AWS Config
+- Incident Manager
+
+## Câu hỏi tự kiểm tra
+1. MTTD và MTTR là gì?
+2. Runbook khác playbook ở đâu?
 
 ## Liên kết
 - [[ch03-attributes-of-the-solution-architecture|Ch3. Các thuộc tính của kiến trúc giải pháp]] — Maintainability → Vận hành

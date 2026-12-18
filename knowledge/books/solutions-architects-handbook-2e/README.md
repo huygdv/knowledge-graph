@@ -11,7 +11,7 @@ pages: 539
 format: print (bản giấy)
 domain: software-architecture
 tags: [solution-architecture, cloud, aws, system-design, career]
-status: toc-only
+status: structured
 ---
 
 # Solutions Architect's Handbook — Second Edition
@@ -267,7 +267,7 @@ graph LR
 - `warm standby` → [[chapters/ch09-architectural-reliability-considerations\|Ch9]]
 
 ---
-*Nguồn: mục lục và lời nói đầu bản in. Tóm tắt chương là diễn giải riêng, chưa qua đọc chi tiết.*
+*Nguồn: cấu trúc lấy từ mục lục và lời nói đầu bản in. Nội dung từng mục là kiến thức tổng hợp viết lại theo cấu trúc sách, không trích nguyên văn; đối chiếu với sách khi đọc.*
 
 ## Mở trên canvas
-File `solutions-architects-handbook-2e.kg.json` là Knowledge Pack v1.0 (148 node, 164 cạnh): sách → 6 phần → 19 chương → mục chính, cùng 17 cạnh `relates_to` giữa các chương. Import qua Workspace → Manage packs → Import pack.
+File `solutions-architects-handbook-2e.kg.json` là Knowledge Pack v1.0 (148 node, 164 cạnh): sách → 6 phần → 19 chương → mục chính (mỗi mục có giải thích và ý chính), cùng 17 cạnh `relates_to` giữa các chương. Import qua Workspace → Manage packs → Import pack.

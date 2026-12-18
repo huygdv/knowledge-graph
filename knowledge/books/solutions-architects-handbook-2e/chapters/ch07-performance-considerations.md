@@ -8,7 +8,7 @@ part: P4 - Architecture Pillars
 pages: 199-229
 tags: [solution-architecture, latency, throughput, concurrency, caching, serverless, block-file-object-storage]
 related: [ch03, ch06]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch7. Performance Considerations
@@ -21,17 +21,56 @@ Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa 
 `latency`, `throughput`, `concurrency`, `caching`, `serverless`, `block/file/object storage`, `OLTP/OLAP`, `DNS routing`, `load balancer`, `auto-scaling`
 
 ## Cấu trúc chương
-- **Design principles for architecture performance**
-  - Reducing latency
-  - Improving throughput
-  - Handling concurrency
-  - Applying caching
-- **Technology selection for performance optimization**
-  - Compute: server instance, containers, serverless
-  - Storage: block/SAN, file/NAS, object
-  - Database: OLTP, NoSQL, OLAP, search
-  - Network: DNS routing, load balancer, auto-scaling
-- **Managing performance monitoring**
+- Design principles for architecture performance
+- Technology selection for performance optimization
+- Managing performance monitoring
+
+## Nội dung theo mục
+
+### Design principles for architecture performance
+Hiệu năng đo bằng latency (thời gian một request), throughput (số request/đơn vị thời gian) và concurrency (số request đồng thời). Caching cắt ngắn đường đi của dữ liệu.
+
+- Đo theo percentile (p95, p99), không chỉ trung bình
+- Giảm latency: đặt gần người dùng, giảm số lần gọi mạng, xử lý bất đồng bộ
+- Tăng throughput: song song hóa, batch, scale-out
+- Concurrency: connection pool, non-blocking I/O, khóa tối thiểu
+- Cache: TTL, invalidation, cache-aside / write-through
+
+### Technology selection for performance optimization
+Chọn công nghệ theo từng lớp. Compute: VM (kiểm soát cao), container (mật độ, portable), serverless (theo sự kiện). Storage: block (đĩa gắn máy, độ trễ thấp), file (chia sẻ qua NFS/SMB), object (dung lượng lớn, rẻ, qua HTTP). Database: OLTP, NoSQL, OLAP, search. Network: DNS routing, load balancer, auto-scaling.
+
+- Chọn loại instance theo đặc tính: compute/memory/storage-optimized, GPU
+- Block cho database, file cho chia sẻ, object cho media/backup/data lake
+- OLTP: giao dịch nhỏ, nhất quán; OLAP: truy vấn phân tích lớn, columnar
+- NoSQL: key-value, document, wide-column, graph
+- DNS routing: theo latency, địa lý, trọng số, failover
+
+### Managing performance monitoring
+Giám sát hiệu năng liên tục: metric hạ tầng, APM cho ứng dụng, giám sát trải nghiệm người dùng thật (RUM) và synthetic test.
+
+- Đặt SLO và alert theo SLO
+- Distributed tracing để tìm nút cổ chai
+- Load test định kỳ, nhất là trước sự kiện lớn
+
+## Ý chính cần nhớ
+- Đo trước, tối ưu sau, theo percentile
+- Mỗi lớp (compute, storage, DB, network) có lựa chọn tối ưu riêng
+- Cache là đòn bẩy lớn nhất nhưng kèm bài toán invalidation
+
+## Checklist áp dụng
+- [ ] Xác định p95/p99 latency hiện tại cho 5 API quan trọng nhất
+- [ ] Bật tracing đầu-cuối
+- [ ] Rà lựa chọn storage/DB so với mẫu truy cập thực tế
+
+## Dịch vụ cloud liên quan
+- EC2 instance families, ECS/Fargate, Lambda
+- EBS, EFS/FSx, S3
+- RDS/Aurora, DynamoDB, Redshift, OpenSearch
+- Route 53, ELB, CloudWatch, X-Ray
+
+## Câu hỏi tự kiểm tra
+1. Vì sao trung bình latency có thể đánh lừa?
+2. Block, file và object storage khác nhau ra sao?
 
 ## Liên kết
 - [[ch03-attributes-of-the-solution-architecture|Ch3. Các thuộc tính của kiến trúc giải pháp]] — Scalability → đào sâu ở Hiệu năng

@@ -8,7 +8,7 @@ part: P5 - Delivery & Emerging Tech
 pages: 437-457
 tags: [solution-architecture, iot-device-management, mqtt, edge, iiot, connected-factory, digital-twin]
 related: [ch13]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch15. The Internet of Things Architecture
@@ -21,15 +21,60 @@ Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi x
 `IoT device management`, `MQTT`, `edge`, `IIoT`, `connected factory`, `digital twin`
 
 ## Cấu trúc chương
-- **What is the Internet of Things?**
-- **Components of IoT architecture**
-  - Managing IoT devices (microcontroller, microprocessor)
-  - Connecting & controlling devices
-  - Analytics on IoT data
-- **IoT in the cloud**
-- **Building an industrial IoT solution**
-  - Connected Factory architecture
-  - Implementing a digital twin
+- What is the Internet of Things?
+- Components of IoT architecture
+- IoT in the cloud
+- Building an industrial IoT solution
+
+## Nội dung theo mục
+
+### What is the Internet of Things?
+IoT là mạng lưới thiết bị có cảm biến, kết nối internet để thu thập dữ liệu và điều khiển từ xa.
+
+- Ứng dụng: nhà thông minh, nhà máy, nông nghiệp, y tế, logistics
+- Đặc thù: số lượng thiết bị lớn, mạng không ổn định, tài nguyên hạn chế
+
+### Components of IoT architecture
+Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển chạy firmware nhẹ, vi xử lý chạy hệ điều hành đầy đủ), kết nối và điều khiển thiết bị, phân tích dữ liệu IoT.
+
+- Provisioning, cập nhật firmware OTA, giám sát trạng thái
+- Giao thức nhẹ: MQTT, CoAP
+- Xác thực thiết bị bằng chứng chỉ X.509
+- Device shadow/twin lưu trạng thái mong muốn và thực tế
+- Edge computing xử lý gần nguồn dữ liệu
+
+### IoT in the cloud
+IoT trên cloud: dịch vụ managed cho kết nối thiết bị, rule engine định tuyến dữ liệu, analytics và edge runtime.
+
+- Rule engine đẩy dữ liệu vào storage/analytics
+- Time-series database cho dữ liệu cảm biến
+- Bảo mật và quản lý ở quy mô hàng triệu thiết bị
+
+### Building an industrial IoT solution
+IoT công nghiệp (IIoT): kết nối máy móc nhà máy để giám sát, bảo trì dự đoán và tối ưu sản xuất. Digital twin là mô hình số phản ánh trạng thái tài sản vật lý theo thời gian thực.
+
+- Connected factory: thu thập từ PLC/SCADA qua gateway
+- Bảo trì dự đoán bằng ML
+- Digital twin dùng để mô phỏng, tối ưu, giám sát
+
+## Ý chính cần nhớ
+- IoT = thiết bị + kết nối + dữ liệu + hành động
+- Bảo mật và quản lý thiết bị ở quy mô là thách thức chính
+- Edge giảm độ trễ và chi phí truyền dữ liệu
+
+## Checklist áp dụng
+- [ ] Xác định thiết bị nào cần xử lý tại edge
+- [ ] Thiết kế cơ chế cập nhật firmware an toàn
+- [ ] Chọn time-series DB cho dữ liệu cảm biến
+
+## Dịch vụ cloud liên quan
+- AWS IoT Core, Device Management, Greengrass
+- IoT SiteWise, IoT TwinMaker
+- Timestream
+
+## Câu hỏi tự kiểm tra
+1. Vì sao MQTT phù hợp với IoT?
+2. Digital twin dùng để làm gì?
 
 ## Liên kết
 - [[ch13-data-engineering-for-solution-architecture|Ch13. Kỹ thuật dữ liệu]] — Analytics → dữ liệu IoT

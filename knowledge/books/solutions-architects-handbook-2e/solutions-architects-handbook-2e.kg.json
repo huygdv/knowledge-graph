@@ -3,7 +3,7 @@
   "manifest": {
     "id": "book.solutions-architects-handbook-2e",
     "title": "Solutions Architect's Handbook (2nd ed.)",
-    "description": "Bản đồ cấu trúc sách: 6 phần, 19 chương và các mục chính, kèm liên kết chéo giữa các chương. Dựng từ mục lục bản in.",
+    "description": "Bản đồ tri thức của sách: 6 phần, 19 chương, các mục chính kèm giải thích và ý chính, liên kết chéo giữa các chương.",
     "author": "huygdv",
     "createdAt": "2026-12-18T00:00:00Z",
     "updatedAt": "2026-12-18T00:00:00Z"
@@ -32,7 +32,7 @@
         "id": "artifact.sah2e-print",
         "kind": "artifact",
         "title": "Nguồn: bản in (mục lục + lời nói đầu)",
-        "summary": "Saurabh Shrivastava, Neelanjali Srivastav. Packt (Expert Insight), 2022. ISBN 9781801816618. Cấu trúc lấy từ mục lục; tóm tắt chương là diễn giải riêng, chưa đọc chi tiết.",
+        "summary": "Saurabh Shrivastava, Neelanjali Srivastav. Packt (Expert Insight), 2022. ISBN 9781801816618. Cấu trúc lấy từ mục lục; nội dung mục là kiến thức tổng hợp viết lại theo cấu trúc sách, không trích nguyên văn.",
         "tags": [
           "source",
           "provenance"
@@ -52,7 +52,7 @@
         "id": "capability.sah2e.ch01",
         "kind": "capability",
         "title": "Ch1. The Meaning of Solution Architecture",
-        "summary": "Ý nghĩa của kiến trúc giải pháp (tr. 1–20). Định nghĩa solution architecture, vì sao cần nó và những lợi ích khi có kiến trúc rõ ràng; giới thiệu cách tư duy kiến trúc trên public cloud.",
+        "summary": "Ý nghĩa của kiến trúc giải pháp (tr. 1–20). Định nghĩa solution architecture, vì sao cần nó và những lợi ích khi có kiến trúc rõ ràng; giới thiệu cách tư duy kiến trúc trên public cloud. Cần nhớ: SA tồn tại để biến mục tiêu kinh doanh thành giải pháp chạy được, đo được; NFR phải được thiết kế từ đầu; Cloud thay đổi đơn vị tư duy từ máy chủ sang dịch vụ.",
         "tags": [
           "chapter",
           "solution-architecture",
@@ -65,7 +65,7 @@
         "id": "concept.sah2e.ch01.what-is-solution-architecture",
         "kind": "concept",
         "title": "What is solution architecture?",
-        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "summary": "Solution architecture là bản thiết kế nối yêu cầu kinh doanh với giải pháp công nghệ cụ thể: chọn thành phần, cách chúng tương tác, và các ràng buộc phải thỏa. Nó nằm giữa enterprise architecture (chiến lược toàn tổ chức) và technical design (chi tiết triển khai). Ý chính: Đầu vào: yêu cầu chức năng, phi chức năng, ràng buộc (ngân sách, thời gian, tuân thủ); Đầu ra: kiến trúc, lựa chọn công nghệ, kế hoạch triển khai, tài liệu; Phạm vi: một giải pháp/sản phẩm cụ thể, không phải cả danh mục IT.",
         "tags": [
           "ch01"
         ]
@@ -74,7 +74,7 @@
         "id": "concept.sah2e.ch01.the-evolution-of-solution-architecture",
         "kind": "concept",
         "title": "The evolution of solution architecture",
-        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "summary": "Kiến trúc tiến hóa từ mainframe → client-server → n-tier web → SOA → microservices/serverless trên cloud. Mỗi bước tăng mức phân tán và tốc độ thay đổi, kéo theo nhu cầu tự động hóa và quan sát hệ thống cao hơn. Ý chính: Cloud biến hạ tầng thành API → kiến trúc sư phải nghĩ về dịch vụ, không chỉ máy chủ; Phân tán nhiều hơn = nhiều điểm lỗi hơn → resilience trở thành yêu cầu mặc định; Vai trò SA chuyển từ 'vẽ sơ đồ' sang đồng hành suốt vòng đời.",
         "tags": [
           "ch01"
         ]
@@ -83,7 +83,7 @@
         "id": "concept.sah2e.ch01.why-is-solution-architecture-important",
         "kind": "concept",
         "title": "Why is solution architecture important?",
-        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "summary": "Không có kiến trúc rõ ràng, đội ngũ tối ưu cục bộ, chọn công nghệ theo sở thích, và phát hiện vấn đề NFR (hiệu năng, bảo mật) quá muộn — khi chi phí sửa cao nhất. Ý chính: Chi phí sửa lỗi thiết kế tăng theo cấp số khi đã vào production; Kiến trúc là ngôn ngữ chung giữa business, dev, ops, bảo mật; Giảm rủi ro bằng cách ra quyết định có chủ đích và ghi lại lý do.",
         "tags": [
           "ch01"
         ]
@@ -92,7 +92,7 @@
         "id": "concept.sah2e.ch01.the-benefits-of-solution-architecture",
         "kind": "concept",
         "title": "The benefits of solution architecture",
-        "summary": "Gồm: Business needs & quality of delivery; Selecting the best technology platform; Solution constraints and issues; Resource and cost management; Solution delivery & project life cycle; Non-functional requirements.",
+        "summary": "Lợi ích chính: bám sát mục tiêu kinh doanh, chọn nền tảng phù hợp, xử lý ràng buộc sớm, kiểm soát nguồn lực–chi phí, quản lý vòng đời dự án, và đảm bảo các yêu cầu phi chức năng ngay từ thiết kế. Ý chính: Quality of delivery: tiêu chí chấp nhận rõ ràng ngay từ đầu; Technology platform: đánh giá theo tiêu chí, không theo trào lưu; Cost: ước lượng TCO trước khi cam kết; NFR: scalability, availability, security, performance được thiết kế, không 'thêm sau'.",
         "tags": [
           "ch01"
         ]
@@ -101,7 +101,7 @@
         "id": "concept.sah2e.ch01.solution-architecture-in-the-public-cloud",
         "kind": "concept",
         "title": "Solution architecture in the public cloud",
-        "summary": "Gồm: What is the public cloud?; Public, private, and hybrid clouds; The public cloud architecture; Thinking cloud-native architecture; Public cloud providers & service offerings.",
+        "summary": "Public cloud cung cấp hạ tầng và dịch vụ theo nhu cầu, trả theo dùng. Private cloud chạy trong hạ tầng riêng; hybrid kết hợp cả hai. Tư duy cloud-native: thiết kế để tận dụng dịch vụ managed, co giãn tự động và chịu lỗi theo vùng. Ý chính: Mô hình dịch vụ: IaaS → PaaS → SaaS → FaaS (trách nhiệm vận hành giảm dần); Region / Availability Zone là đơn vị thiết kế chịu lỗi; Nhà cung cấp lớn: AWS, Microsoft Azure, Google Cloud; Cloud-native = managed services + automation + elasticity + pay-per-use.",
         "tags": [
           "ch01"
         ]
@@ -110,7 +110,7 @@
         "id": "capability.sah2e.ch02",
         "kind": "capability",
         "title": "Ch2. Solution Architects in an Organization",
-        "summary": "Solution Architect trong tổ chức (tr. 21–53). Phân loại vai trò kiến trúc sư (tổng quát và chuyên sâu), trách nhiệm cụ thể của SA từ phân tích yêu cầu tới vận hành sau go-live, và cách SA hoạt động trong tổ chức agile.",
+        "summary": "Solution Architect trong tổ chức (tr. 21–53). Phân loại vai trò kiến trúc sư (tổng quát và chuyên sâu), trách nhiệm cụ thể của SA từ phân tích yêu cầu tới vận hành sau go-live, và cách SA hoạt động trong tổ chức agile. Cần nhớ: SA là người cân bằng giữa các bên, không chỉ người vẽ sơ đồ; NFR có số đo là sản phẩm quan trọng nhất của giai đoạn đầu; Trong agile, kiến trúc là guardrail + tiến hóa liên tục.",
         "tags": [
           "chapter",
           "enterprise-solution-technical-cloud-architect",
@@ -124,7 +124,7 @@
         "id": "concept.sah2e.ch02.types-of-roles-for-a-solution-architect",
         "kind": "concept",
         "title": "Types of roles for a solution architect",
-        "summary": "Gồm: Generalist: Enterprise, Solution, Technical, Cloud architect, Architect evangelist; Specialist: Infrastructure, Network, Data, ML, Security, DevOps architect.",
+        "summary": "Vai trò kiến trúc sư chia làm hai nhóm. Nhóm tổng quát (enterprise, solution, technical, cloud architect, evangelist) bao quát nhiều lớp. Nhóm chuyên sâu (infrastructure, network, data, ML, security, DevOps) đào sâu một lĩnh vực. Ý chính: Enterprise architect: chiến lược và chuẩn hóa toàn tổ chức; Solution architect: một giải pháp đầu-cuối, cân bằng các bên; Technical architect: chi tiết kỹ thuật của một stack; Specialist: chuyên gia một miền, tư vấn cho SA.",
         "tags": [
           "ch02"
         ]
@@ -133,7 +133,7 @@
         "id": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities",
         "kind": "concept",
         "title": "Understanding a solution architect's responsibilities",
-        "summary": "Gồm: Analyzing user requirements; Defining non-functional requirements; Engaging stakeholders; Handling architecture constraints; Making technology selections; Proof of concept & prototype; Designing solutions and staying through delivery; Post-launch operability and maintenance; Working as a technology evangelist.",
+        "summary": "Trách nhiệm của SA trải suốt vòng đời: hiểu yêu cầu, định nghĩa NFR, làm việc với stakeholder, xử lý ràng buộc, chọn công nghệ, làm PoC/prototype, thiết kế và đi cùng đội tới khi bàn giao, đảm bảo vận hành sau go-live. Ý chính: Phân tích yêu cầu: hỏi 'vì sao' để tìm vấn đề thật; NFR phải đo được: ví dụ p95 latency < 300 ms, availability 99.9%; PoC kiểm chứng giả định rủi ro nhất; prototype kiểm chứng trải nghiệm; Không 'thiết kế rồi biến mất': SA chịu trách nhiệm tới khi hệ thống chạy ổn.",
         "tags": [
           "ch02"
         ]
@@ -142,7 +142,7 @@
         "id": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
         "kind": "concept",
         "title": "Solution architects in an agile organization",
-        "summary": "Gồm: Why agile?; Agile manifesto; Agile process & terminology (Scrum ceremonies, tools); Agile versus waterfall; Agile architecture.",
+        "summary": "Trong tổ chức agile, kiến trúc tiến hóa dần thay vì thiết kế toàn bộ trước (big design up front). SA tham gia các nghi thức Scrum, giữ 'đường ray' kiến trúc và để đội tự quyết trong phạm vi đó. Ý chính: Agile manifesto: cá nhân & tương tác, phần mềm chạy được, hợp tác khách hàng, đáp ứng thay đổi; Scrum: sprint planning, daily, review, retrospective; Waterfall phù hợp khi yêu cầu cố định và chi phí thay đổi rất cao; Agile architecture: quyết định ở 'thời điểm có trách nhiệm cuối cùng', ghi lại bằng ADR.",
         "tags": [
           "ch02"
         ]
@@ -161,7 +161,7 @@
         "id": "capability.sah2e.ch03",
         "kind": "capability",
         "title": "Ch3. Attributes of the Solution Architecture",
-        "summary": "Các thuộc tính của kiến trúc giải pháp (tr. 53–77). Các thuộc tính chất lượng (quality attributes) mà một kiến trúc tốt phải cân bằng: mở rộng, sẵn sàng, chịu lỗi, DR, mở rộng tính năng, khả dụng, khả chuyển, vận hành, bảo mật và chi phí.",
+        "summary": "Các thuộc tính của kiến trúc giải pháp (tr. 53–77). Các thuộc tính chất lượng (quality attributes) mà một kiến trúc tốt phải cân bằng: mở rộng, sẵn sàng, chịu lỗi, DR, mở rộng tính năng, khả dụng, khả chuyển, vận hành, bảo mật và chi phí. Cần nhớ: Các thuộc tính chất lượng luôn đánh đổi lẫn nhau — không tối đa tất cả; HA ≠ fault tolerance ≠ DR: ba mức bảo vệ khác nhau; RTO/RPO là ngôn ngữ chung với business khi bàn về DR.",
         "tags": [
           "chapter",
           "scalability",
@@ -175,7 +175,7 @@
         "id": "concept.sah2e.ch03.scalability-and-elasticity",
         "kind": "concept",
         "title": "Scalability and elasticity",
-        "summary": "Gồm: The capacity dilemma in scaling; Static content scaling; Server fleet elasticity; Database scaling.",
+        "summary": "Scalability là khả năng tăng năng lực xử lý khi tải tăng; elasticity là tự co giãn theo tải thực tế. Scale-up (máy mạnh hơn) có trần; scale-out (thêm máy) cần hệ thống stateless và phân phối tải. Ý chính: Capacity dilemma: dự phòng thừa thì lãng phí, thiếu thì sập lúc cao điểm; Static content: đẩy ra CDN và object storage; Server fleet: auto-scaling group sau load balancer; Database: read replica, cache, sharding/partitioning.",
         "tags": [
           "ch03"
         ]
@@ -184,7 +184,7 @@
         "id": "concept.sah2e.ch03.high-availability-and-resiliency",
         "kind": "concept",
         "title": "High availability and resiliency",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "High availability là tỷ lệ thời gian hệ thống phục vụ được (ví dụ 99.9% ≈ 8,76 giờ ngừng/năm). Resiliency là khả năng hồi phục sau sự cố. Đạt được bằng cách loại bỏ điểm lỗi đơn và triển khai qua nhiều AZ. Ý chính: 99.9% ≈ 43 phút/tháng; 99.99% ≈ 4,3 phút/tháng; Multi-AZ là mức cơ bản cho production; Health check + tự thay thế instance lỗi.",
         "tags": [
           "ch03"
         ]
@@ -193,7 +193,7 @@
         "id": "concept.sah2e.ch03.fault-tolerance-and-redundancy",
         "kind": "concept",
         "title": "Fault tolerance and redundancy",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Fault tolerance là tiếp tục chạy đúng khi một thành phần hỏng, nhờ redundancy (dư thừa). Khác HA ở chỗ người dùng gần như không nhận ra sự cố. Ý chính: Redundancy ở mọi lớp: compute, storage, network, nguồn điện; Active-active cho fault tolerance; active-passive rẻ hơn nhưng có thời gian chuyển; Chi phí tăng mạnh theo mức chịu lỗi.",
         "tags": [
           "ch03"
         ]
@@ -202,7 +202,7 @@
         "id": "concept.sah2e.ch03.disaster-recovery-and-business-continuity",
         "kind": "concept",
         "title": "Disaster recovery and business continuity",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Disaster recovery là khôi phục sau thảm họa lớn (mất cả vùng, hỏng dữ liệu). Business continuity rộng hơn: giữ hoạt động kinh doanh, kể cả quy trình và con người. Hai chỉ số: RTO và RPO. Ý chính: RTO: thời gian tối đa được phép ngừng; RPO: lượng dữ liệu tối đa được phép mất (tính theo thời gian); DR phải được diễn tập định kỳ, không chỉ trên giấy.",
         "tags": [
           "ch03"
         ]
@@ -211,7 +211,7 @@
         "id": "concept.sah2e.ch03.extensibility-and-reusability",
         "kind": "concept",
         "title": "Extensibility and reusability",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Extensibility là dễ thêm tính năng mà không phá vỡ cái cũ; reusability là dùng lại thành phần ở nhiều nơi. Đạt được bằng module hóa, API rõ ràng, loose coupling. Ý chính: Thiết kế theo interface/contract; Plugin, event, configuration thay vì sửa lõi; Thư viện/dịch vụ dùng chung cần owner và versioning.",
         "tags": [
           "ch03"
         ]
@@ -220,7 +220,7 @@
         "id": "concept.sah2e.ch03.usability-and-accessibility",
         "kind": "concept",
         "title": "Usability and accessibility",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Usability là dễ dùng, accessibility là dùng được cho mọi người kể cả người khuyết tật. Cả hai ảnh hưởng trực tiếp tới tỷ lệ chấp nhận sản phẩm. Ý chính: Tuân thủ WCAG cho ứng dụng web; Hiệu năng cảm nhận (thời gian phản hồi) là một phần usability; Hỗ trợ đa ngôn ngữ, đa thiết bị.",
         "tags": [
           "ch03"
         ]
@@ -229,7 +229,7 @@
         "id": "concept.sah2e.ch03.portability-and-interoperability",
         "kind": "concept",
         "title": "Portability and interoperability",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Portability là chạy được trên nhiều môi trường; interoperability là trao đổi được với hệ thống khác. Container, chuẩn mở và API chuẩn giúp giảm vendor lock-in. Ý chính: Container + Kubernetes tăng portability; Chuẩn dữ liệu/giao thức mở: REST, JSON, OpenAPI, SQL; Đánh đổi: dùng dịch vụ managed độc quyền nhanh hơn nhưng khó chuyển.",
         "tags": [
           "ch03"
         ]
@@ -238,7 +238,7 @@
         "id": "concept.sah2e.ch03.operational-excellence-and-maintainability",
         "kind": "concept",
         "title": "Operational excellence and maintainability",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Operational excellence là vận hành, giám sát và cải tiến hệ thống hiệu quả; maintainability là dễ sửa, dễ hiểu, dễ nâng cấp. Ý chính: Infrastructure as Code, CI/CD, runbook; Logging, metrics, tracing đầy đủ; Code sạch, tài liệu, giảm nợ kỹ thuật.",
         "tags": [
           "ch03"
         ]
@@ -247,7 +247,7 @@
         "id": "concept.sah2e.ch03.security-and-compliance",
         "kind": "concept",
         "title": "Security and compliance",
-        "summary": "Gồm: Authentication & authorization; Web, network, infrastructure, data security.",
+        "summary": "Bảo mật phải có ở mọi lớp: định danh và phân quyền, web, mạng, hạ tầng, dữ liệu. Compliance là đáp ứng chuẩn pháp lý/ngành (PCI DSS, HIPAA, GDPR, ISO 27001). Ý chính: Authentication: bạn là ai; Authorization: bạn được làm gì; Least privilege mặc định; Mã hóa dữ liệu khi lưu và khi truyền; Audit log cho mọi thao tác nhạy cảm.",
         "tags": [
           "ch03"
         ]
@@ -256,7 +256,7 @@
         "id": "concept.sah2e.ch03.cost-optimization-and-budget",
         "kind": "concept",
         "title": "Cost optimization and budget",
-        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "summary": "Chi phí là một thuộc tính kiến trúc ngang hàng các thuộc tính khác. Mọi quyết định (HA, hiệu năng, DR) đều có giá; SA phải cân bằng với ngân sách. Ý chính: Ước lượng chi phí cho từng phương án; Gắn tag tài nguyên để theo dõi; Chọn mức HA/DR theo giá trị kinh doanh thật.",
         "tags": [
           "ch03"
         ]
@@ -265,7 +265,7 @@
         "id": "capability.sah2e.ch04",
         "kind": "capability",
         "title": "Ch4. Principles of Solution Architecture Design",
-        "summary": "Nguyên tắc thiết kế kiến trúc (tr. 77–103). Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi.",
+        "summary": "Nguyên tắc thiết kế kiến trúc (tr. 77–103). Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi. Cần nhớ: Thiết kế giả định lỗi sẽ xảy ra; Thay thế thay vì sửa (immutable); Ưu tiên dịch vụ managed và tự động hóa để đội tập trung vào giá trị.",
         "tags": [
           "chapter",
           "predictive-reactive-scaling",
@@ -279,7 +279,7 @@
         "id": "technique.sah2e.ch04.scaling-workloads",
         "kind": "technique",
         "title": "Scaling workloads",
-        "summary": "Gồm: Predictive scaling; Reactive scaling.",
+        "summary": "Có hai cách scale: predictive (dự đoán theo lịch/xu hướng, chuẩn bị trước) và reactive (phản ứng theo metric thực tế). Hệ thống tốt thường kết hợp cả hai. Ý chính: Predictive: sự kiện đã biết (Black Friday, đầu tháng), dựa trên dữ liệu lịch sử; Reactive: dựa trên CPU, độ dài hàng đợi, request/s; Reactive có độ trễ khởi động → cần headroom hoặc warm pool.",
         "tags": [
           "ch04"
         ]
@@ -288,7 +288,7 @@
         "id": "technique.sah2e.ch04.building-a-resilient-architecture",
         "kind": "technique",
         "title": "Building a resilient architecture",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Kiến trúc bền bỉ giả định mọi thứ đều có thể hỏng: thiết kế để phát hiện, cô lập và tự hồi phục. Ý chính: Retry có backoff và jitter, timeout rõ ràng; Multi-AZ, health check, tự thay thế; Graceful degradation: tắt tính năng phụ, giữ tính năng chính; Chaos engineering để kiểm chứng.",
         "tags": [
           "ch04"
         ]
@@ -297,7 +297,7 @@
         "id": "technique.sah2e.ch04.design-for-performance",
         "kind": "technique",
         "title": "Design for performance",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Thiết kế cho hiệu năng ngay từ đầu: chọn đúng loại compute/storage/database, cache, đặt dữ liệu gần người dùng, và đo liên tục. Ý chính: Xác định mục tiêu latency/throughput trước khi tối ưu; Cache ở nhiều lớp: CDN, ứng dụng, database; Load test trước khi go-live.",
         "tags": [
           "ch04"
         ]
@@ -306,7 +306,7 @@
         "id": "technique.sah2e.ch04.using-replaceable-resources",
         "kind": "technique",
         "title": "Using replaceable resources",
-        "summary": "Gồm: Immutable infrastructure; Canary testing.",
+        "summary": "Tài nguyên thay thế được: không sửa máy đang chạy mà thay bằng bản mới. Immutable infrastructure: mỗi thay đổi tạo image mới. Canary: đưa bản mới cho một phần nhỏ traffic trước. Ý chính: Tránh configuration drift giữa các máy; Rollback = quay lại image cũ; Canary + metric tự động để quyết định mở rộng hay hủy.",
         "tags": [
           "ch04"
         ]
@@ -315,7 +315,7 @@
         "id": "technique.sah2e.ch04.think-loose-coupling",
         "kind": "technique",
         "title": "Think loose coupling",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Loose coupling: các thành phần tương tác qua interface ổn định và giao tiếp bất đồng bộ khi có thể, để một phần hỏng hoặc chậm không kéo cả hệ thống. Ý chính: Hàng đợi/message bus giữa các dịch vụ; Service discovery thay vì địa chỉ cứng; Mỗi dịch vụ sở hữu dữ liệu riêng.",
         "tags": [
           "ch04"
         ]
@@ -324,7 +324,7 @@
         "id": "technique.sah2e.ch04.think-service-not-server",
         "kind": "technique",
         "title": "Think service not server",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "'Service not server': ưu tiên dịch vụ managed (database, queue, serverless) thay vì tự dựng trên máy ảo, để giảm gánh vận hành và tập trung vào giá trị kinh doanh. Ý chính: Managed database thay vì tự cài trên VM; Serverless cho tải không đều; Đánh đổi: ít kiểm soát hơn, có nguy cơ lock-in.",
         "tags": [
           "ch04"
         ]
@@ -333,7 +333,7 @@
         "id": "technique.sah2e.ch04.right-storage-for-the-right-requirements",
         "kind": "technique",
         "title": "Right storage for the right requirements",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Chọn storage theo đặc tính dữ liệu: cấu trúc, tần suất truy cập, độ trễ, độ bền, chi phí. Không có một kho phù hợp mọi nhu cầu (polyglot persistence). Ý chính: Giao dịch → relational; truy cập theo key → NoSQL; tìm kiếm → search engine; Dữ liệu ít truy cập → lớp lưu trữ rẻ (archive); Xét cả vòng đời dữ liệu: tạo → nóng → lạnh → xóa.",
         "tags": [
           "ch04"
         ]
@@ -342,7 +342,7 @@
         "id": "technique.sah2e.ch04.think-data-driven-design",
         "kind": "technique",
         "title": "Think data-driven design",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Data-driven design: quyết định kiến trúc và vận hành dựa trên số liệu (metric, log, hành vi người dùng), không dựa trên cảm tính. Ý chính: Thu thập telemetry từ đầu; Đo trước – tối ưu sau; A/B test cho quyết định sản phẩm.",
         "tags": [
           "ch04"
         ]
@@ -351,7 +351,7 @@
         "id": "technique.sah2e.ch04.overcoming-architectural-constraints",
         "kind": "technique",
         "title": "Overcoming architectural constraints",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Ràng buộc (ngân sách, thời gian, công nghệ cũ, kỹ năng đội, pháp lý) là thực tế. SA tìm cách thiết kế trong ràng buộc, ưu tiên theo giá trị, và đàm phán phạm vi. Ý chính: Phân loại ràng buộc: cứng (pháp lý) vs mềm (sở thích); Ưu tiên bằng MoSCoW; Ghi rõ rủi ro chấp nhận.",
         "tags": [
           "ch04"
         ]
@@ -360,7 +360,7 @@
         "id": "technique.sah2e.ch04.minimum-viable-product-approach",
         "kind": "technique",
         "title": "Minimum viable product approach",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "MVP: bản nhỏ nhất đủ để kiểm chứng giả định với người dùng thật, rồi cải tiến theo phản hồi. Kiến trúc MVP phải đủ đơn giản nhưng không chặn đường mở rộng. Ý chính: Ưu tiên tính năng kiểm chứng giả định rủi ro nhất; Tránh over-engineering; Giữ 'cửa thoát' cho scale về sau.",
         "tags": [
           "ch04"
         ]
@@ -369,7 +369,7 @@
         "id": "technique.sah2e.ch04.adding-security-everywhere",
         "kind": "technique",
         "title": "Adding security everywhere",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Bảo mật ở mọi nơi: mỗi lớp, mỗi thành phần đều có kiểm soát riêng (defense in depth), không dựa vào một vòng ngoài duy nhất. Ý chính: Least privilege cho người và dịch vụ; Mã hóa mặc định; Quét bảo mật trong pipeline.",
         "tags": [
           "ch04"
         ]
@@ -378,7 +378,7 @@
         "id": "technique.sah2e.ch04.applying-automation-everywhere",
         "kind": "technique",
         "title": "Applying automation everywhere",
-        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "summary": "Tự động hóa mọi nơi: build, test, deploy, hạ tầng, giám sát, phản ứng sự cố. Giảm lỗi người và tăng tốc độ thay đổi. Ý chính: Infrastructure as Code; CI/CD; Tự động scale và tự phục hồi; Alert dẫn tới runbook hoặc hành động tự động.",
         "tags": [
           "ch04"
         ]
@@ -397,7 +397,7 @@
         "id": "capability.sah2e.ch05",
         "kind": "capability",
         "title": "Ch5. Cloud Migration and Hybrid Cloud Architecture Design",
-        "summary": "Di chuyển lên cloud & kiến trúc hybrid (tr. 103–145). Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud.",
+        "summary": "Di chuyển lên cloud & kiến trúc hybrid (tr. 103–145). Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud. Cần nhớ: Không có chiến lược migration duy nhất — quyết định theo từng ứng dụng; Discovery và phân tích phụ thuộc quyết định thành công; Migration xong mới là bắt đầu tối ưu.",
         "tags": [
           "chapter",
           "7r",
@@ -411,7 +411,7 @@
         "id": "technique.sah2e.ch05.benefits-of-cloud-native-architecture",
         "kind": "technique",
         "title": "Benefits of cloud native architecture",
-        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "summary": "Kiến trúc cloud-native tận dụng tối đa đặc tính của cloud: co giãn, managed service, trả theo dùng, triển khai toàn cầu nhanh. Ý chính: Giảm CAPEX, chuyển sang OPEX; Tốc độ thử nghiệm và ra mắt nhanh; Tự động hóa và độ tin cậy cao hơn.",
         "tags": [
           "ch05"
         ]
@@ -420,7 +420,7 @@
         "id": "technique.sah2e.ch05.popular-public-cloud-choices",
         "kind": "technique",
         "title": "Popular public cloud choices",
-        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "summary": "Các nhà cung cấp lớn có dịch vụ tương đương nhau ở lớp lõi (compute, storage, database, network) và khác nhau ở hệ sinh thái, giá và dịch vụ chuyên biệt. Ý chính: AWS: danh mục rộng nhất; Azure: mạnh với doanh nghiệp dùng Microsoft; GCP: mạnh về data/analytics, Kubernetes; Chọn theo kỹ năng đội, hợp đồng, dịch vụ cần thiết.",
         "tags": [
           "ch05"
         ]
@@ -429,7 +429,7 @@
         "id": "technique.sah2e.ch05.creating-a-cloud-migration-strategy",
         "kind": "technique",
         "title": "Creating a cloud migration strategy",
-        "summary": "Gồm: Lift & Shift: Rehost, Replatform, Relocate; Cloud native: Refactor, Repurchase; Retain or Retire.",
+        "summary": "Chiến lược migration theo họ 'R'. Lift & shift: rehost (đưa nguyên trạng), replatform (đổi một phần nền tảng, ví dụ sang managed DB), relocate (chuyển cả nền ảo hóa). Cloud-native: refactor (viết lại kiến trúc), repurchase (đổi sang SaaS). Ngoài ra retain (giữ lại) hoặc retire (bỏ đi). Ý chính: Rehost: nhanh, ít rủi ro, lợi ích cloud thấp; Replatform: cân bằng công sức/lợi ích; Refactor: lợi ích cao nhất, tốn công nhất; Retire: thường bỏ được 10–20% ứng dụng không còn dùng.",
         "tags": [
           "ch05"
         ]
@@ -438,7 +438,7 @@
         "id": "technique.sah2e.ch05.steps-for-cloud-migration",
         "kind": "technique",
         "title": "Steps for cloud migration",
-        "summary": "Gồm: Discovering your workload; Analyzing the information; Creating a migration plan; Designing the application; Performing migration (data, server); Integration, validation, cutover (live cutover); Operating the cloud application; Application optimization in the cloud.",
+        "summary": "Quy trình migration: khám phá workload → phân tích → lập kế hoạch → thiết kế → chuyển dữ liệu và máy chủ → tích hợp, kiểm thử, cutover → vận hành → tối ưu. Ý chính: Discovery: kiểm kê ứng dụng, phụ thuộc, hiệu năng; Gom ứng dụng thành 'wave' theo phụ thuộc; Data migration: offline (vận chuyển vật lý) hoặc online (đồng bộ liên tục); Cutover có kế hoạch rollback; Sau migration: right-size, chuyển sang managed service.",
         "tags": [
           "ch05"
         ]
@@ -447,7 +447,7 @@
         "id": "technique.sah2e.ch05.creating-hybrid-cloud-architecture",
         "kind": "technique",
         "title": "Creating hybrid cloud architecture",
-        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "summary": "Hybrid cloud kết hợp on-premise và cloud, kết nối bằng VPN hoặc đường truyền riêng. Phù hợp khi có dữ liệu phải giữ tại chỗ, đầu tư hiện có, hoặc chuyển dần. Ý chính: Kết nối: Site-to-Site VPN, Direct Connect / ExpressRoute; Quản lý định danh thống nhất; Cloud bursting cho tải đột biến.",
         "tags": [
           "ch05"
         ]
@@ -456,7 +456,7 @@
         "id": "technique.sah2e.ch05.taking-a-multi-cloud-approach",
         "kind": "technique",
         "title": "Taking a multi-cloud approach",
-        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "summary": "Multi-cloud dùng nhiều nhà cung cấp để tránh lock-in, đáp ứng quy định hoặc chọn dịch vụ tốt nhất mỗi bên. Đánh đổi là độ phức tạp vận hành và kỹ năng. Ý chính: Cần lớp trừu tượng: Kubernetes, Terraform; Chi phí truyền dữ liệu giữa cloud; Bảo mật và giám sát phải thống nhất.",
         "tags": [
           "ch05"
         ]
@@ -465,7 +465,7 @@
         "id": "technique.sah2e.ch05.designing-cloud-native-architecture",
         "kind": "technique",
         "title": "Designing cloud native architecture",
-        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "summary": "Thiết kế cloud-native: microservices, container/serverless, managed data, event-driven, IaC, CI/CD và observability. Ý chính: 12-factor app; Stateless compute, state trong dịch vụ managed; Thiết kế cho lỗi ở mức AZ/region.",
         "tags": [
           "ch05"
         ]
@@ -474,7 +474,7 @@
         "id": "capability.sah2e.ch06",
         "kind": "capability",
         "title": "Ch6. Solution Architecture Design Patterns",
-        "summary": "Các mẫu thiết kế kiến trúc (tr. 145–199). Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh.",
+        "summary": "Các mẫu thiết kế kiến trúc (tr. 145–199). Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh. Cần nhớ: Không có pattern tốt nhất, chỉ có pattern phù hợp ngữ cảnh; Hàng đợi và sự kiện là công cụ chính để loose coupling; Circuit breaker + bulkhead + timeout là bộ ba chống lỗi dây chuyền.",
         "tags": [
           "chapter",
           "n-tier",
@@ -488,7 +488,7 @@
         "id": "pattern.sah2e.ch06.building-an-n-tier-layered-architecture",
         "kind": "pattern",
         "title": "Building an n-tier layered architecture",
-        "summary": "Gồm: Web layer; Application layer; Database layer.",
+        "summary": "N-tier tách ứng dụng thành các tầng: web (trình bày), application (nghiệp vụ), database (dữ liệu). Mỗi tầng scale và bảo mật độc lập. Ý chính: Web tier ở public subnet sau load balancer; App và DB tier ở private subnet; Đơn giản, phổ biến, nhưng dễ thành monolith lớn.",
         "tags": [
           "ch06"
         ]
@@ -497,7 +497,7 @@
         "id": "pattern.sah2e.ch06.creating-a-multi-tenant-saas-based-architecture",
         "kind": "pattern",
         "title": "Creating a multi-tenant SaaS-based architecture",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Multi-tenant SaaS phục vụ nhiều khách hàng trên cùng hạ tầng. Ba mô hình cách ly: silo (mỗi tenant riêng tài nguyên), pool (dùng chung), bridge (lai). Ý chính: Silo: cách ly cao, chi phí cao; Pool: hiệu quả chi phí, cần kiểm soát truy cập theo tenant ID chặt; Chống 'noisy neighbor' bằng throttling/quota; Đo chi phí theo tenant.",
         "tags": [
           "ch06"
         ]
@@ -506,7 +506,7 @@
         "id": "pattern.sah2e.ch06.building-stateless-and-stateful-architecture-designs",
         "kind": "pattern",
         "title": "Building stateless and stateful architecture designs",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Stateless: server không giữ trạng thái phiên, mọi request tự chứa thông tin → dễ scale-out. Stateful: giữ trạng thái trên server → khó scale và chịu lỗi. Ý chính: Đưa session ra cache (Redis) hoặc database; Dùng token (JWT) thay session phía server; Sticky session chỉ là giải pháp tạm.",
         "tags": [
           "ch06"
         ]
@@ -515,7 +515,7 @@
         "id": "pattern.sah2e.ch06.understanding-service-oriented-architecture",
         "kind": "pattern",
         "title": "Understanding service-oriented architecture",
-        "summary": "Gồm: SOAP; RESTful; SOA-based e-commerce example.",
+        "summary": "SOA chia hệ thống thành các dịch vụ giao tiếp qua mạng bằng contract. SOAP dùng XML và WSDL, chặt chẽ; REST dùng HTTP và JSON, nhẹ và phổ biến. Ý chính: SOAP: hợp đồng chặt, WS-Security, phù hợp hệ thống doanh nghiệp cũ; REST: tài nguyên + động từ HTTP, stateless; Ví dụ e-commerce: dịch vụ catalog, giỏ hàng, thanh toán, đơn hàng tách riêng.",
         "tags": [
           "ch06"
         ]
@@ -524,7 +524,7 @@
         "id": "pattern.sah2e.ch06.building-a-serverless-architecture",
         "kind": "pattern",
         "title": "Building a serverless architecture",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Serverless: chạy code theo sự kiện, không quản lý máy chủ, trả theo lần chạy. Phù hợp tải không đều, xử lý sự kiện, API nhẹ. Ý chính: Function + API Gateway + managed DB; Lưu ý cold start, giới hạn thời gian chạy; Chi phí rẻ ở tải thấp, có thể đắt ở tải cao liên tục.",
         "tags": [
           "ch06"
         ]
@@ -533,7 +533,7 @@
         "id": "pattern.sah2e.ch06.creating-a-microservice-architecture",
         "kind": "pattern",
         "title": "Creating a microservice architecture",
-        "summary": "Gồm: Real-time voting app reference.",
+        "summary": "Microservices: dịch vụ nhỏ, độc lập triển khai, mỗi dịch vụ sở hữu dữ liệu và một năng lực nghiệp vụ. Tăng tốc đội lớn nhưng tăng độ phức tạp phân tán. Ý chính: Ranh giới theo bounded context (DDD); Database per service; Cần observability, service discovery, API gateway; Ví dụ: ứng dụng bình chọn thời gian thực tách thu phiếu, đếm, hiển thị.",
         "tags": [
           "ch06"
         ]
@@ -542,7 +542,7 @@
         "id": "pattern.sah2e.ch06.building-a-queue-based-architecture",
         "kind": "pattern",
         "title": "Building a queue-based architecture",
-        "summary": "Gồm: Queuing chain pattern; Job observer pattern.",
+        "summary": "Kiến trúc dựa trên hàng đợi tách bên gửi và bên xử lý, làm phẳng đỉnh tải. Queuing chain: các bước xử lý nối nhau qua hàng đợi. Job observer: theo dõi độ dài hàng đợi để scale worker. Ý chính: Bảo đảm xử lý idempotent (message có thể đến hơn một lần); Dead-letter queue cho message lỗi; Scale worker theo độ dài hàng đợi.",
         "tags": [
           "ch06"
         ]
@@ -551,7 +551,7 @@
         "id": "pattern.sah2e.ch06.creating-an-event-driven-architecture",
         "kind": "pattern",
         "title": "Creating an event-driven architecture",
-        "summary": "Gồm: Publisher/subscriber; Event stream.",
+        "summary": "Event-driven: thành phần phát sự kiện, thành phần khác phản ứng. Pub/sub: một sự kiện tới nhiều subscriber. Event stream: luồng sự kiện có thứ tự, lưu lại, đọc lại được. Ý chính: Pub/sub: SNS, EventBridge; Event stream: Kafka, Kinesis; Eventual consistency là đánh đổi; Event sourcing: trạng thái = chuỗi sự kiện.",
         "tags": [
           "ch06"
         ]
@@ -560,7 +560,7 @@
         "id": "pattern.sah2e.ch06.building-a-cache-based-architecture",
         "kind": "pattern",
         "title": "Building a cache-based architecture",
-        "summary": "Gồm: Cache distribution (3-tier); Rename distribution; Cache proxy; Rewrite proxy; App caching; Memcached vs Redis.",
+        "summary": "Cache giảm độ trễ và tải cho backend. Có các mẫu: phân phối cache theo tầng (CDN cho tĩnh, cache ứng dụng cho động), rename distribution (đổi tên file khi cập nhật để vượt cache), cache proxy, rewrite proxy, app caching. Ý chính: Rename distribution: đổi tên/phiên bản file tĩnh thay vì chờ cache hết hạn; Cache proxy: tầng cache đứng trước web server; Rewrite proxy: viết lại URL để trỏ tới nội dung cache; Memcached: đơn giản, đa luồng, chỉ key–value; Redis: nhiều cấu trúc dữ liệu, persistence, replication.",
         "tags": [
           "ch06"
         ]
@@ -569,7 +569,7 @@
         "id": "pattern.sah2e.ch06.circuit-breaker-pattern",
         "kind": "pattern",
         "title": "Circuit breaker pattern",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Circuit breaker ngăn gọi liên tục vào dịch vụ đang lỗi: sau ngưỡng lỗi thì 'ngắt', trả lỗi nhanh, thử lại sau một khoảng. Ý chính: Ba trạng thái: closed → open → half-open; Kết hợp timeout, fallback; Tránh lỗi dây chuyền.",
         "tags": [
           "ch06"
         ]
@@ -578,7 +578,7 @@
         "id": "pattern.sah2e.ch06.bulkheads-pattern",
         "kind": "pattern",
         "title": "Bulkheads pattern",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Bulkhead chia tài nguyên thành các khoang riêng (pool kết nối, thread, instance) để sự cố một phần không làm cạn tài nguyên toàn hệ thống. Ý chính: Pool riêng cho từng dependency; Cell-based architecture là bulkhead ở mức hạ tầng; Giới hạn blast radius.",
         "tags": [
           "ch06"
         ]
@@ -587,7 +587,7 @@
         "id": "pattern.sah2e.ch06.floating-ip-pattern",
         "kind": "pattern",
         "title": "Floating IP pattern",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Floating IP: địa chỉ IP có thể chuyển nhanh sang máy dự phòng khi máy chính lỗi, giữ nguyên địa chỉ phía client. Ý chính: Ví dụ: Elastic IP chuyển sang instance khác; Phù hợp active-passive; Load balancer + DNS thường thay thế mẫu này trên cloud.",
         "tags": [
           "ch06"
         ]
@@ -596,7 +596,7 @@
         "id": "pattern.sah2e.ch06.deploying-an-application-with-a-container",
         "kind": "pattern",
         "title": "Deploying an application with a container",
-        "summary": "Gồm: Benefits; Deployment; Container-based architecture.",
+        "summary": "Container đóng gói ứng dụng cùng phụ thuộc, chạy nhất quán ở mọi môi trường. Orchestrator (Kubernetes, ECS) lo lập lịch, scale, tự phục hồi. Ý chính: Lợi ích: nhẹ, khởi động nhanh, mật độ cao, portable; Image bất biến, quản lý trong registry; Cần quản lý mạng, secret, logging cho container.",
         "tags": [
           "ch06"
         ]
@@ -605,7 +605,7 @@
         "id": "pattern.sah2e.ch06.database-handling-in-application-architecture",
         "kind": "pattern",
         "title": "Database handling in application architecture",
-        "summary": "Gồm: High-availability database pattern.",
+        "summary": "Database là điểm khó scale và dễ thành SPOF. Mẫu HA database: primary + standby đồng bộ ở AZ khác, read replica cho đọc, failover tự động. Ý chính: Tách đọc/ghi; Connection pooling; Backup tự động + point-in-time recovery.",
         "tags": [
           "ch06"
         ]
@@ -614,7 +614,7 @@
         "id": "pattern.sah2e.ch06.avoiding-anti-patterns-in-solution-architecture",
         "kind": "pattern",
         "title": "Avoiding anti-patterns in solution architecture",
-        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "summary": "Anti-pattern phổ biến: một điểm lỗi đơn, scale thủ công, coupling chặt, phụ thuộc cấu hình thủ công, bảo mật chỉ ở vòng ngoài, thiếu giám sát. Ý chính: 'Big ball of mud' / distributed monolith; Chia sẻ database giữa các microservice; Retry không giới hạn gây retry storm.",
         "tags": [
           "ch06"
         ]
@@ -633,7 +633,7 @@
         "id": "capability.sah2e.ch07",
         "kind": "capability",
         "title": "Ch7. Performance Considerations",
-        "summary": "Hiệu năng (tr. 199–229). Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng.",
+        "summary": "Hiệu năng (tr. 199–229). Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng. Cần nhớ: Đo trước, tối ưu sau, theo percentile; Mỗi lớp (compute, storage, DB, network) có lựa chọn tối ưu riêng; Cache là đòn bẩy lớn nhất nhưng kèm bài toán invalidation.",
         "tags": [
           "chapter",
           "latency",
@@ -647,7 +647,7 @@
         "id": "concept.sah2e.ch07.design-principles-for-architecture-performance",
         "kind": "concept",
         "title": "Design principles for architecture performance",
-        "summary": "Gồm: Reducing latency; Improving throughput; Handling concurrency; Applying caching.",
+        "summary": "Hiệu năng đo bằng latency (thời gian một request), throughput (số request/đơn vị thời gian) và concurrency (số request đồng thời). Caching cắt ngắn đường đi của dữ liệu. Ý chính: Đo theo percentile (p95, p99), không chỉ trung bình; Giảm latency: đặt gần người dùng, giảm số lần gọi mạng, xử lý bất đồng bộ; Tăng throughput: song song hóa, batch, scale-out; Concurrency: connection pool, non-blocking I/O, khóa tối thiểu; Cache: TTL, invalidation, cache-aside / write-through.",
         "tags": [
           "ch07"
         ]
@@ -656,7 +656,7 @@
         "id": "concept.sah2e.ch07.technology-selection-for-performance-optimization",
         "kind": "concept",
         "title": "Technology selection for performance optimization",
-        "summary": "Gồm: Compute: server instance, containers, serverless; Storage: block/SAN, file/NAS, object; Database: OLTP, NoSQL, OLAP, search; Network: DNS routing, load balancer, auto-scaling.",
+        "summary": "Chọn công nghệ theo từng lớp. Compute: VM (kiểm soát cao), container (mật độ, portable), serverless (theo sự kiện). Storage: block (đĩa gắn máy, độ trễ thấp), file (chia sẻ qua NFS/SMB), object (dung lượng lớn, rẻ, qua HTTP). Database: OLTP, NoSQL, OLAP, search. Network: DNS routing, load balancer, auto-scaling. Ý chính: Chọn loại instance theo đặc tính: compute/memory/storage-optimized, GPU; Block cho database, file cho chia sẻ, object cho media/backup/data lake; OLTP: giao dịch nhỏ, nhất quán; OLAP: truy vấn phân tích lớn, columnar; NoSQL: key-value, document, wide-column, graph; DNS routing: theo latency, địa lý, trọng số, failover.",
         "tags": [
           "ch07"
         ]
@@ -665,7 +665,7 @@
         "id": "concept.sah2e.ch07.managing-performance-monitoring",
         "kind": "concept",
         "title": "Managing performance monitoring",
-        "summary": "Một mục của chương 7 — Hiệu năng.",
+        "summary": "Giám sát hiệu năng liên tục: metric hạ tầng, APM cho ứng dụng, giám sát trải nghiệm người dùng thật (RUM) và synthetic test. Ý chính: Đặt SLO và alert theo SLO; Distributed tracing để tìm nút cổ chai; Load test định kỳ, nhất là trước sự kiện lớn.",
         "tags": [
           "ch07"
         ]
@@ -674,7 +674,7 @@
         "id": "capability.sah2e.ch08",
         "kind": "capability",
         "title": "Ch8. Security Considerations",
-        "summary": "Bảo mật (tr. 229–269). Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud.",
+        "summary": "Bảo mật (tr. 229–269). Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud. Cần nhớ: Defense in depth: không dựa vào một lớp bảo vệ; Định danh là vành đai mới trên cloud; Trách nhiệm chung — cấu hình sai là rủi ro số một.",
         "tags": [
           "chapter",
           "iam",
@@ -688,7 +688,7 @@
         "id": "concept.sah2e.ch08.designing-principles-for-architectural-security",
         "kind": "concept",
         "title": "Designing principles for architectural security",
-        "summary": "Gồm: AuthN/AuthZ control; Security everywhere; Reducing blast radius; Monitoring & auditing; Automating everything; Protecting data; Responding to incidents.",
+        "summary": "Nguyên tắc bảo mật kiến trúc: kiểm soát xác thực/phân quyền chặt, bảo mật ở mọi lớp, giảm blast radius, giám sát và audit mọi thứ, tự động hóa kiểm soát, bảo vệ dữ liệu, và chuẩn bị ứng phó sự cố. Ý chính: Least privilege, phân tách nhiệm vụ; Tách tài khoản/môi trường để giới hạn blast radius; Log tập trung, không thể sửa; Policy as code, kiểm tra tự động; Playbook ứng phó sự cố được diễn tập.",
         "tags": [
           "ch08"
         ]
@@ -697,7 +697,7 @@
         "id": "concept.sah2e.ch08.selecting-technology-for-architectural-security",
         "kind": "concept",
         "title": "Selecting technology for architectural security",
-        "summary": "Gồm: User identity & access management (Kerberos, AD, SAML, OAuth/OIDC, JWT); Handling web security; Securing app & infrastructure (hardening, secure code, firewall, IDS/IPS); Data security (classification, encryption at rest/in transit).",
+        "summary": "Chọn công nghệ bảo mật theo lớp. Định danh: IAM, SSO, federation (Kerberos, Active Directory, SAML, OAuth 2.0/OpenID Connect, JWT). Web: chống lỗ hổng OWASP Top 10, WAF. Ứng dụng & hạ tầng: hardening, secure coding, firewall, IDS/IPS. Dữ liệu: phân loại, mã hóa khi lưu và khi truyền. Ý chính: SAML: SSO doanh nghiệp dựa trên XML; OIDC: định danh trên nền OAuth 2.0 cho web/mobile; OAuth 2.0 là ủy quyền, không phải xác thực; JWT: token tự chứa, cần ký và kiểm tra hạn; Chống XSS, SQL injection, CSRF; WAF + rate limit chống DDoS; IDS phát hiện, IPS chặn; Mã hóa: TLS khi truyền, KMS quản lý khóa khi lưu.",
         "tags": [
           "ch08"
         ]
@@ -706,7 +706,7 @@
         "id": "concept.sah2e.ch08.security-and-compliance-certifications",
         "kind": "concept",
         "title": "Security and compliance certifications",
-        "summary": "Một mục của chương 8 — Bảo mật.",
+        "summary": "Chứng nhận và tuân thủ: tổ chức phải đáp ứng chuẩn theo ngành và vùng — PCI DSS (thẻ thanh toán), HIPAA (y tế Mỹ), GDPR (dữ liệu cá nhân EU), SOC 2, ISO 27001. Ý chính: Xác định chuẩn áp dụng từ giai đoạn yêu cầu; Cloud provider có chứng nhận cho hạ tầng, khách hàng vẫn chịu trách nhiệm phần mình; Tự động thu thập bằng chứng tuân thủ.",
         "tags": [
           "ch08"
         ]
@@ -715,7 +715,7 @@
         "id": "concept.sah2e.ch08.the-cloud-s-shared-security-responsibility-model",
         "kind": "concept",
         "title": "The cloud's shared security responsibility model",
-        "summary": "Một mục của chương 8 — Bảo mật.",
+        "summary": "Mô hình trách nhiệm chung: nhà cung cấp cloud bảo mật 'của' cloud (hạ tầng vật lý, ảo hóa); khách hàng bảo mật 'trong' cloud (dữ liệu, IAM, cấu hình, ứng dụng). Ranh giới dịch chuyển theo IaaS/PaaS/SaaS. Ý chính: IaaS: khách hàng lo cả hệ điều hành và vá lỗi; Managed service: provider lo nhiều hơn; Phần lớn sự cố cloud do cấu hình sai phía khách hàng.",
         "tags": [
           "ch08"
         ]
@@ -724,7 +724,7 @@
         "id": "capability.sah2e.ch09",
         "kind": "capability",
         "title": "Ch9. Architectural Reliability Considerations",
-        "summary": "Độ tin cậy (tr. 269–291). Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site.",
+        "summary": "Độ tin cậy (tr. 269–291). Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site. Cần nhớ: Chọn mức DR theo giá trị kinh doanh, không chọn mức cao nhất cho mọi hệ thống; RTO/RPO quyết định kiến trúc DR; Kế hoạch DR chưa diễn tập coi như chưa có.",
         "tags": [
           "chapter",
           "self-healing",
@@ -738,7 +738,7 @@
         "id": "technique.sah2e.ch09.design-principles-for-architectural-reliability",
         "kind": "technique",
         "title": "Design principles for architectural reliability",
-        "summary": "Gồm: Self-healing; Automation; Distributed system; Monitoring & adding capacity; Recovery validation.",
+        "summary": "Nguyên tắc độ tin cậy: hệ thống tự phục hồi, tự động hóa, phân tán để không có SPOF, giám sát và bổ sung năng lực theo nhu cầu, và kiểm chứng khả năng khôi phục định kỳ. Ý chính: Self-healing: health check + tự thay thế; Tự động scale thay vì đoán capacity; Test khôi phục bằng game day / chaos.",
         "tags": [
           "ch09"
         ]
@@ -747,7 +747,7 @@
         "id": "technique.sah2e.ch09.technology-selection-for-architectural-reliability",
         "kind": "technique",
         "title": "Technology selection for architectural reliability",
-        "summary": "Gồm: Planning RTO & RPO; Replicating data (sync vs async, methods); Planning DR: Backup & restore → Pilot light → Warm standby → Multi-site; DR best practices.",
+        "summary": "Lựa chọn kỹ thuật cho độ tin cậy xoay quanh RTO/RPO, sao chép dữ liệu và chiến lược DR. Bốn mức DR theo chi phí và tốc độ tăng dần: backup & restore → pilot light → warm standby → multi-site (active-active). Ý chính: Sync replication: không mất dữ liệu, tăng latency; async: nhanh, có thể mất dữ liệu gần nhất; Backup & restore: rẻ nhất, RTO tính bằng giờ; Pilot light: lõi dữ liệu chạy sẵn, compute bật khi cần; Warm standby: bản thu nhỏ chạy sẵn, scale lên khi chuyển; Multi-site: chạy song song, RTO gần 0, đắt nhất; Best practice: tự động failover, diễn tập định kỳ, backup ở vùng/tài khoản khác.",
         "tags": [
           "ch09"
         ]
@@ -756,7 +756,7 @@
         "id": "technique.sah2e.ch09.improving-reliability-with-the-cloud",
         "kind": "technique",
         "title": "Improving reliability with the cloud",
-        "summary": "Một mục của chương 9 — Độ tin cậy.",
+        "summary": "Cloud giúp độ tin cậy rẻ hơn: nhiều AZ/region sẵn có, dịch vụ managed có HA tích hợp, hạ tầng tạo lại bằng code trong vài phút. Ý chính: Tái tạo môi trường bằng IaC; Dùng dịch vụ có SLA cao; Phân tán toàn cầu khi cần.",
         "tags": [
           "ch09"
         ]
@@ -765,7 +765,7 @@
         "id": "capability.sah2e.ch10",
         "kind": "capability",
         "title": "Ch10. Operational Excellence Considerations",
-        "summary": "Vận hành xuất sắc (tr. 291–319). Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit.",
+        "summary": "Vận hành xuất sắc (tr. 291–319). Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit. Cần nhớ: Vận hành tốt = thay đổi nhỏ + quan sát tốt + học từ sự cố; Mỗi alert phải hành động được; Đo MTTR để biết vận hành có tiến bộ.",
         "tags": [
           "chapter",
           "runbook",
@@ -779,7 +779,7 @@
         "id": "concept.sah2e.ch10.designing-principles-for-operational-excellence",
         "kind": "concept",
         "title": "Designing principles for operational excellence",
-        "summary": "Gồm: Automating manual tasks; Incremental & reversible changes; Predicting failures; Learning from mistakes; Keeping the runbook updated.",
+        "summary": "Nguyên tắc vận hành xuất sắc: tự động hóa việc thủ công, thay đổi nhỏ và đảo ngược được, dự đoán lỗi và chuẩn bị phản ứng, học từ sai lầm, giữ runbook luôn cập nhật. Ý chính: Operations as code; Thay đổi nhỏ, thường xuyên → rủi ro thấp; Post-mortem không đổ lỗi (blameless); Runbook cho thao tác thường; playbook cho điều tra sự cố.",
         "tags": [
           "ch10"
         ]
@@ -788,7 +788,7 @@
         "id": "concept.sah2e.ch10.selecting-technologies-for-operational-excellence",
         "kind": "concept",
         "title": "Selecting technologies for operational excellence",
-        "summary": "Gồm: Planning: IT asset mgmt, configuration mgmt; Functioning: system health monitoring, alerts & incident response; Improving: ITOA, root cause analysis, auditing & reporting.",
+        "summary": "Công nghệ hỗ trợ theo ba giai đoạn. Lập kế hoạch: quản lý tài sản IT, quản lý cấu hình. Vận hành: giám sát sức khỏe hệ thống, cảnh báo và ứng phó sự cố. Cải tiến: phân tích vận hành IT (ITOA), phân tích nguyên nhân gốc (RCA), audit và báo cáo. Ý chính: CMDB / kiểm kê tài nguyên tự động; Ba trụ observability: metrics, logs, traces; Alert có mức độ, có owner, dẫn tới runbook; RCA: 5 Whys, fishbone; Theo dõi MTTD, MTTR.",
         "tags": [
           "ch10"
         ]
@@ -797,7 +797,7 @@
         "id": "concept.sah2e.ch10.achieving-operational-excellence-in-the-public-cloud",
         "kind": "concept",
         "title": "Achieving operational excellence in the public cloud",
-        "summary": "Một mục của chương 10 — Vận hành xuất sắc.",
+        "summary": "Trên public cloud, vận hành dựa vào dịch vụ managed, IaC và công cụ giám sát tích hợp; tập trung vào cấu hình đúng và tự động hóa phản ứng. Ý chính: Gắn tag để vận hành theo nhóm tài nguyên; Tự động vá lỗi và cập nhật; Dashboard và báo cáo vận hành định kỳ.",
         "tags": [
           "ch10"
         ]
@@ -806,7 +806,7 @@
         "id": "capability.sah2e.ch11",
         "kind": "capability",
         "title": "Ch11. Cost Considerations",
-        "summary": "Chi phí (tr. 319–341). Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách & dự báo, service catalog, theo dõi chi tiêu; giảm độ phức tạp, tăng hiệu suất IT, chuẩn hoá & governance (cost tagging) và cost optimization trên cloud.",
+        "summary": "Chi phí (tr. 319–341). Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách & dự báo, service catalog, theo dõi chi tiêu; giảm độ phức tạp, tăng hiệu suất IT, chuẩn hoá & governance (cost tagging) và cost optimization trên cloud. Cần nhớ: Chi phí là quyết định kiến trúc, không chỉ việc của tài chính; Không đo được thì không tối ưu được — tag là nền tảng; Tối ưu chi phí là liên tục.",
         "tags": [
           "chapter",
           "tco",
@@ -820,7 +820,7 @@
         "id": "concept.sah2e.ch11.design-principles-for-cost-optimization",
         "kind": "concept",
         "title": "Design principles for cost optimization",
-        "summary": "Gồm: Total cost of ownership; Budget & forecast; Demand & service catalogs; Tracking expenditure; Continuous cost optimization.",
+        "summary": "Nguyên tắc tối ưu chi phí: tính tổng chi phí sở hữu (TCO), lập ngân sách và dự báo, quản lý nhu cầu qua danh mục dịch vụ, theo dõi chi tiêu, và tối ưu liên tục. Ý chính: TCO gồm cả chi phí ẩn: nhân sự vận hành, license, điện, nâng cấp; Dự báo theo xu hướng sử dụng; Service catalog: các cấu hình chuẩn đã duyệt; Showback/chargeback theo đội.",
         "tags": [
           "ch11"
         ]
@@ -829,7 +829,7 @@
         "id": "concept.sah2e.ch11.techniques-for-cost-optimization",
         "kind": "concept",
         "title": "Techniques for cost optimization",
-        "summary": "Gồm: Reducing architectural complexity; Increasing IT efficiency; Standardization & governance (resource cost tagging); Monitoring cost usage & report.",
+        "summary": "Kỹ thuật tối ưu: giảm độ phức tạp kiến trúc, tăng hiệu suất sử dụng IT, chuẩn hóa và governance (gắn tag chi phí), giám sát và báo cáo chi phí. Ý chính: Right-sizing theo số liệu sử dụng thật; Tắt môi trường dev/test ngoài giờ; Bắt buộc tag (dự án, môi trường, owner); Cảnh báo vượt ngân sách.",
         "tags": [
           "ch11"
         ]
@@ -838,7 +838,7 @@
         "id": "concept.sah2e.ch11.cost-optimization-in-the-public-cloud",
         "kind": "concept",
         "title": "Cost optimization in the public cloud",
-        "summary": "Một mục của chương 11 — Chi phí.",
+        "summary": "Trên public cloud: chọn mô hình giá phù hợp (on-demand, cam kết dài hạn, spot), dùng serverless/managed, chọn lớp lưu trữ theo tần suất truy cập, và áp dụng FinOps. Ý chính: Reserved/Savings Plans cho tải ổn định (giảm đáng kể so với on-demand); Spot cho tải chịu gián đoạn; Lifecycle policy chuyển dữ liệu sang lớp rẻ; Chú ý chi phí truyền dữ liệu ra ngoài.",
         "tags": [
           "ch11"
         ]
@@ -857,7 +857,7 @@
         "id": "capability.sah2e.ch12",
         "kind": "capability",
         "title": "Ch12. DevOps and Solution Architecture Framework",
-        "summary": "DevOps & khung kiến trúc (tr. 341–375). DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline.",
+        "summary": "DevOps & khung kiến trúc (tr. 341–375). DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline. Cần nhớ: DevOps đo bằng chỉ số DORA; Bảo mật dịch sang trái vào pipeline; Chiến lược deploy quyết định rủi ro và tốc độ rollback.",
         "tags": [
           "chapter",
           "ci-cd",
@@ -871,7 +871,7 @@
         "id": "technique.sah2e.ch12.introducing-devops",
         "kind": "technique",
         "title": "Introducing DevOps",
-        "summary": "Gồm: Benefits; Components: CI/CD, continuous monitoring, IaC, configuration management.",
+        "summary": "DevOps là văn hóa và thực hành gắn phát triển với vận hành để giao giá trị nhanh, ổn định. Thành phần: CI/CD, giám sát và cải tiến liên tục, Infrastructure as Code, quản lý cấu hình. Ý chính: Lợi ích: ra bản nhanh, ít lỗi, hồi phục nhanh; Chỉ số DORA: tần suất deploy, lead time, tỷ lệ thay đổi lỗi, thời gian khôi phục; IaC: Terraform, CloudFormation; cấu hình: Ansible, Chef, Puppet.",
         "tags": [
           "ch12"
         ]
@@ -880,7 +880,7 @@
         "id": "technique.sah2e.ch12.introducing-devsecops",
         "kind": "technique",
         "title": "Introducing DevSecOps",
-        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "summary": "DevSecOps đưa bảo mật vào toàn bộ vòng đời (shift left) thay vì kiểm tra ở cuối. Ý chính: Bảo mật là trách nhiệm chung; Tự động hóa kiểm tra bảo mật; Phản hồi sớm cho developer.",
         "tags": [
           "ch12"
         ]
@@ -889,7 +889,7 @@
         "id": "technique.sah2e.ch12.combining-devsecops-and-ci-cd",
         "kind": "technique",
         "title": "Combining DevSecOps and CI/CD",
-        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "summary": "Kết hợp DevSecOps với CI/CD: mỗi bước pipeline có cổng bảo mật tự động. Ý chính: SAST (quét mã nguồn), SCA (quét thư viện); Quét image container, quét IaC; DAST trên môi trường staging; Quản lý secret, không để trong mã.",
         "tags": [
           "ch12"
         ]
@@ -898,7 +898,7 @@
         "id": "technique.sah2e.ch12.implementing-a-cd-strategy",
         "kind": "technique",
         "title": "Implementing a CD strategy",
-        "summary": "Gồm: In-place; Rolling; Blue-green; Red-black; Immutable.",
+        "summary": "Chiến lược triển khai liên tục: in-place (cập nhật trên máy hiện có), rolling (lần lượt từng nhóm), blue-green (hai môi trường, chuyển traffic), red-black (như blue-green nhưng chuyển toàn bộ ngay và tắt bản cũ), immutable (tạo hạ tầng mới hoàn toàn). Ý chính: In-place: rẻ, có downtime/rủi ro; Rolling: không downtime, chạy song song hai phiên bản; Blue-green: rollback tức thì, tốn gấp đôi tài nguyên tạm thời; Immutable: an toàn nhất, chậm hơn.",
         "tags": [
           "ch12"
         ]
@@ -907,7 +907,7 @@
         "id": "technique.sah2e.ch12.continuous-testing-in-the-ci-cd-pipeline",
         "kind": "technique",
         "title": "Continuous testing in the CI/CD pipeline",
-        "summary": "Gồm: A/B testing.",
+        "summary": "Kiểm thử liên tục trong pipeline: unit, integration, performance, security, và A/B testing để so sánh phiên bản với người dùng thật. Ý chính: Kim tự tháp test: nhiều unit, ít end-to-end; Fail fast: test nhanh chạy trước; A/B test cần metric thành công rõ ràng.",
         "tags": [
           "ch12"
         ]
@@ -916,7 +916,7 @@
         "id": "technique.sah2e.ch12.using-devops-tools-for-ci-cd",
         "kind": "technique",
         "title": "Using DevOps tools for CI/CD",
-        "summary": "Gồm: Code editor; Source code management; CI server; Code deployment; Code pipeline.",
+        "summary": "Bộ công cụ CI/CD: code editor/IDE, quản lý mã nguồn (Git), CI server, công cụ deploy, và pipeline điều phối toàn bộ. Ý chính: Git + chiến lược nhánh (trunk-based, GitFlow); CI: Jenkins, GitHub Actions, GitLab CI; Deploy: CodeDeploy, Argo CD, Spinnaker.",
         "tags": [
           "ch12"
         ]
@@ -925,7 +925,7 @@
         "id": "technique.sah2e.ch12.implementing-devops-best-practices",
         "kind": "technique",
         "title": "Implementing DevOps best practices",
-        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "summary": "Thực hành tốt: tự động hóa mọi thứ, version mọi thứ (mã, hạ tầng, cấu hình), thay đổi nhỏ thường xuyên, giám sát sau deploy, rollback tự động. Ý chính: Feature flag để tách deploy và release; Artifact build một lần, promote qua các môi trường; Pipeline cũng là code.",
         "tags": [
           "ch12"
         ]
@@ -934,7 +934,7 @@
         "id": "technique.sah2e.ch12.building-devops-and-devsecops-in-the-cloud",
         "kind": "technique",
         "title": "Building DevOps and DevSecOps in the cloud",
-        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "summary": "Trên cloud, DevOps/DevSecOps dùng dịch vụ CI/CD managed, IaC native và quét bảo mật tích hợp. Ý chính: Môi trường tạm theo nhánh; Quyền pipeline theo least privilege; Giám sát pipeline như một hệ thống production.",
         "tags": [
           "ch12"
         ]
@@ -943,7 +943,7 @@
         "id": "capability.sah2e.ch13",
         "kind": "capability",
         "title": "Ch13. Data Engineering for Solution Architecture",
-        "summary": "Kỹ thuật dữ liệu (tr. 375–415). Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming.",
+        "summary": "Kỹ thuật dữ liệu (tr. 375–415). Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming. Cần nhớ: Pipeline = ingest → store → process → visualize; Tách storage và compute là nguyên tắc nền; Data mesh là thay đổi tổ chức, không chỉ công nghệ.",
         "tags": [
           "chapter",
           "big-data-pipeline",
@@ -957,7 +957,7 @@
         "id": "concept.sah2e.ch13.what-is-big-data-architecture",
         "kind": "concept",
         "title": "What is big data architecture?",
-        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "summary": "Big data đặc trưng bởi khối lượng, tốc độ, đa dạng (và độ tin cậy, giá trị). Kiến trúc big data tách lưu trữ và xử lý để mở rộng độc lập. Ý chính: 5V: volume, velocity, variety, veracity, value; Batch vs streaming; Schema-on-read thay vì schema-on-write.",
         "tags": [
           "ch13"
         ]
@@ -966,7 +966,7 @@
         "id": "concept.sah2e.ch13.designing-big-data-processing-pipelines",
         "kind": "concept",
         "title": "Designing big data processing pipelines",
-        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "summary": "Pipeline dữ liệu gồm các giai đoạn: thu nhận → lưu trữ → xử lý/phân tích → trực quan hóa. Mỗi giai đoạn chọn công nghệ riêng và nối với nhau bằng storage trung gian. Ý chính: Tách lưu trữ và compute; Mỗi giai đoạn có thể mở rộng riêng; Theo dõi lineage và chất lượng dữ liệu.",
         "tags": [
           "ch13"
         ]
@@ -975,7 +975,7 @@
         "id": "concept.sah2e.ch13.data-ingestion",
         "kind": "concept",
         "title": "Data ingestion",
-        "summary": "Gồm: Technology choices; Ingesting data to the cloud.",
+        "summary": "Thu nhận dữ liệu từ database, file, log, thiết bị, ứng dụng SaaS; theo lô hoặc theo luồng; đưa vào cloud qua dịch vụ chuyển dữ liệu. Ý chính: Batch: ETL/ELT định kỳ; Streaming: Kafka, Kinesis; CDC (change data capture) từ database; Chuyển khối lớn: thiết bị vận chuyển vật lý.",
         "tags": [
           "ch13"
         ]
@@ -984,7 +984,7 @@
         "id": "concept.sah2e.ch13.storing-data",
         "kind": "concept",
         "title": "Storing data",
-        "summary": "Gồm: Structured, NoSQL, search, unstructured, object, blockchain, streaming data stores.",
+        "summary": "Lưu trữ theo loại dữ liệu: có cấu trúc (relational, warehouse), NoSQL, search, phi cấu trúc, object storage, blockchain (sổ cái bất biến), streaming store. Ý chính: Object storage là nền của data lake; Định dạng columnar (Parquet, ORC) cho phân tích; Phân vùng dữ liệu theo thời gian/khóa.",
         "tags": [
           "ch13"
         ]
@@ -993,7 +993,7 @@
         "id": "concept.sah2e.ch13.processing-data-and-performing-analytics",
         "kind": "concept",
         "title": "Processing data and performing analytics",
-        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "summary": "Xử lý và phân tích: batch (Spark, Hadoop), truy vấn tương tác (SQL trên data lake), streaming (Flink, Spark Streaming), và ML. Ý chính: Serverless query cho phân tích ad-hoc; Data warehouse cho BI; Xử lý streaming cho thời gian thực.",
         "tags": [
           "ch13"
         ]
@@ -1002,7 +1002,7 @@
         "id": "concept.sah2e.ch13.visualizing-data",
         "kind": "concept",
         "title": "Visualizing data",
-        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "summary": "Trực quan hóa biến dữ liệu thành insight qua dashboard và báo cáo BI. Ý chính: Công cụ: QuickSight, Power BI, Tableau, Superset; Chọn biểu đồ theo câu hỏi kinh doanh; Kiểm soát quyền truy cập dữ liệu ở lớp BI.",
         "tags": [
           "ch13"
         ]
@@ -1011,7 +1011,7 @@
         "id": "concept.sah2e.ch13.designing-big-data-architectures",
         "kind": "concept",
         "title": "Designing big data architectures",
-        "summary": "Gồm: Data lake; Lakehouse; Data mesh; Streaming data architecture.",
+        "summary": "Kiến trúc dữ liệu phổ biến. Data lake: lưu mọi dữ liệu thô giá rẻ. Lakehouse: lake + tính năng warehouse (ACID, schema). Data mesh: phân quyền sở hữu dữ liệu theo domain, dữ liệu như sản phẩm. Streaming: xử lý dữ liệu liên tục thời gian thực. Ý chính: Data lake dễ thành 'data swamp' nếu thiếu catalog/governance; Lakehouse: Delta Lake, Apache Iceberg, Hudi; Data mesh: domain ownership, data as a product, self-serve platform, federated governance; Streaming: Kappa/Lambda architecture.",
         "tags": [
           "ch13"
         ]
@@ -1020,7 +1020,7 @@
         "id": "concept.sah2e.ch13.big-data-architecture-best-practices",
         "kind": "concept",
         "title": "Big data architecture best practices",
-        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "summary": "Thực hành tốt: quản trị dữ liệu và catalog, bảo mật và phân quyền mịn, chất lượng dữ liệu, tối ưu chi phí lưu trữ, tự động hóa pipeline. Ý chính: Data catalog + lineage; Phân loại dữ liệu nhạy cảm; Lifecycle policy cho dữ liệu cũ.",
         "tags": [
           "ch13"
         ]
@@ -1029,7 +1029,7 @@
         "id": "capability.sah2e.ch14",
         "kind": "capability",
         "title": "Ch14. Machine Learning Architecture",
-        "summary": "Kiến trúc Machine Learning (tr. 415–437). Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning.",
+        "summary": "Kiến trúc Machine Learning (tr. 415–437). Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning. Cần nhớ: ML là bài toán dữ liệu trước, thuật toán sau; Mô hình xuống cấp theo thời gian — cần giám sát drift; MLOps là điều kiện để ML chạy bền trong production.",
         "tags": [
           "chapter",
           "supervised-unsupervised",
@@ -1043,7 +1043,7 @@
         "id": "concept.sah2e.ch14.what-is-machine-learning",
         "kind": "concept",
         "title": "What is machine learning?",
-        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "summary": "Machine learning cho máy học mẫu từ dữ liệu để dự đoán hoặc ra quyết định, thay vì lập trình quy tắc tường minh. Ý chính: Ứng dụng: gợi ý, phát hiện gian lận, dự báo, xử lý ảnh/văn bản; Chất lượng dữ liệu quyết định chất lượng mô hình.",
         "tags": [
           "ch14"
         ]
@@ -1052,7 +1052,7 @@
         "id": "concept.sah2e.ch14.working-with-data-science-and-ml",
         "kind": "concept",
         "title": "Working with data science and ML",
-        "summary": "Gồm: Overfitting vs underfitting; Supervised & unsupervised algorithms.",
+        "summary": "Làm việc với data science: đánh giá mô hình và chọn thuật toán. Overfitting: học thuộc dữ liệu train, kém trên dữ liệu mới. Underfitting: mô hình quá đơn giản. Học có giám sát dùng dữ liệu có nhãn; không giám sát tìm cấu trúc trong dữ liệu không nhãn. Ý chính: Chia train/validation/test; Chống overfit: regularization, thêm dữ liệu, cross-validation; Có giám sát: hồi quy, phân loại; không giám sát: phân cụm, giảm chiều; Metric: accuracy, precision/recall, F1, RMSE.",
         "tags": [
           "ch14"
         ]
@@ -1061,7 +1061,7 @@
         "id": "concept.sah2e.ch14.machine-learning-in-the-cloud",
         "kind": "concept",
         "title": "Machine learning in the cloud",
-        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "summary": "ML trên cloud có ba tầng: hạ tầng (GPU/framework), nền tảng ML managed, và dịch vụ AI dựng sẵn qua API. Ý chính: Dịch vụ AI dựng sẵn cho bài toán phổ biến; Nền tảng managed cho mô hình tùy biến; Trả theo dùng cho huấn luyện tốn GPU.",
         "tags": [
           "ch14"
         ]
@@ -1070,7 +1070,7 @@
         "id": "concept.sah2e.ch14.building-machine-learning-architecture",
         "kind": "concept",
         "title": "Building machine learning architecture",
-        "summary": "Gồm: Prepare & label; Select & build; Train & tune; Deploy & manage.",
+        "summary": "Vòng đời ML: chuẩn bị và gán nhãn dữ liệu → chọn và xây dựng mô hình → huấn luyện và tinh chỉnh → triển khai và quản lý. Ý chính: Feature engineering; Hyperparameter tuning; Triển khai: real-time endpoint hoặc batch inference; Giám sát drift sau triển khai.",
         "tags": [
           "ch14"
         ]
@@ -1079,7 +1079,7 @@
         "id": "concept.sah2e.ch14.machine-learning-reference-architecture",
         "kind": "concept",
         "title": "Machine learning reference architecture",
-        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "summary": "Kiến trúc tham chiếu ML kết nối data lake, feature store, huấn luyện, model registry, inference và giám sát. Ý chính: Feature store dùng chung train/serve; Model registry quản lý phiên bản; Pipeline tự động huấn luyện lại.",
         "tags": [
           "ch14"
         ]
@@ -1088,7 +1088,7 @@
         "id": "concept.sah2e.ch14.machine-learning-operations",
         "kind": "concept",
         "title": "Machine learning operations",
-        "summary": "Gồm: MLOps principles; MLOps best practices.",
+        "summary": "MLOps áp dụng DevOps cho ML: tự động hóa, version dữ liệu–mã–mô hình, tái lập được, giám sát mô hình trong production. Ý chính: CI/CD cho mô hình; Theo dõi thí nghiệm; Giám sát data drift và concept drift; Quản trị: giải thích được, chống thiên lệch.",
         "tags": [
           "ch14"
         ]
@@ -1097,7 +1097,7 @@
         "id": "concept.sah2e.ch14.deep-learning",
         "kind": "concept",
         "title": "Deep learning",
-        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "summary": "Deep learning dùng mạng nơ-ron nhiều lớp, mạnh với dữ liệu phi cấu trúc (ảnh, giọng nói, văn bản), cần nhiều dữ liệu và GPU. Ý chính: CNN cho ảnh, RNN/Transformer cho chuỗi/văn bản; Transfer learning giảm nhu cầu dữ liệu; Chi phí huấn luyện và suy luận cần tính trong kiến trúc.",
         "tags": [
           "ch14"
         ]
@@ -1106,7 +1106,7 @@
         "id": "capability.sah2e.ch15",
         "kind": "capability",
         "title": "Ch15. The Internet of Things Architecture",
-        "summary": "Kiến trúc IoT (tr. 437–457). Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi xử lý), kết nối & điều khiển, phân tích dữ liệu IoT, IoT trên cloud, IoT công nghiệp với connected factory và digital twin.",
+        "summary": "Kiến trúc IoT (tr. 437–457). Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi xử lý), kết nối & điều khiển, phân tích dữ liệu IoT, IoT trên cloud, IoT công nghiệp với connected factory và digital twin. Cần nhớ: IoT = thiết bị + kết nối + dữ liệu + hành động; Bảo mật và quản lý thiết bị ở quy mô là thách thức chính; Edge giảm độ trễ và chi phí truyền dữ liệu.",
         "tags": [
           "chapter",
           "iot-device-management",
@@ -1120,7 +1120,7 @@
         "id": "concept.sah2e.ch15.what-is-the-internet-of-things",
         "kind": "concept",
         "title": "What is the Internet of Things?",
-        "summary": "Một mục của chương 15 — Kiến trúc IoT.",
+        "summary": "IoT là mạng lưới thiết bị có cảm biến, kết nối internet để thu thập dữ liệu và điều khiển từ xa. Ý chính: Ứng dụng: nhà thông minh, nhà máy, nông nghiệp, y tế, logistics; Đặc thù: số lượng thiết bị lớn, mạng không ổn định, tài nguyên hạn chế.",
         "tags": [
           "ch15"
         ]
@@ -1129,7 +1129,7 @@
         "id": "concept.sah2e.ch15.components-of-iot-architecture",
         "kind": "concept",
         "title": "Components of IoT architecture",
-        "summary": "Gồm: Managing IoT devices (microcontroller, microprocessor); Connecting & controlling devices; Analytics on IoT data.",
+        "summary": "Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển chạy firmware nhẹ, vi xử lý chạy hệ điều hành đầy đủ), kết nối và điều khiển thiết bị, phân tích dữ liệu IoT. Ý chính: Provisioning, cập nhật firmware OTA, giám sát trạng thái; Giao thức nhẹ: MQTT, CoAP; Xác thực thiết bị bằng chứng chỉ X.509; Device shadow/twin lưu trạng thái mong muốn và thực tế; Edge computing xử lý gần nguồn dữ liệu.",
         "tags": [
           "ch15"
         ]
@@ -1138,7 +1138,7 @@
         "id": "concept.sah2e.ch15.iot-in-the-cloud",
         "kind": "concept",
         "title": "IoT in the cloud",
-        "summary": "Một mục của chương 15 — Kiến trúc IoT.",
+        "summary": "IoT trên cloud: dịch vụ managed cho kết nối thiết bị, rule engine định tuyến dữ liệu, analytics và edge runtime. Ý chính: Rule engine đẩy dữ liệu vào storage/analytics; Time-series database cho dữ liệu cảm biến; Bảo mật và quản lý ở quy mô hàng triệu thiết bị.",
         "tags": [
           "ch15"
         ]
@@ -1147,7 +1147,7 @@
         "id": "concept.sah2e.ch15.building-an-industrial-iot-solution",
         "kind": "concept",
         "title": "Building an industrial IoT solution",
-        "summary": "Gồm: Connected Factory architecture; Implementing a digital twin.",
+        "summary": "IoT công nghiệp (IIoT): kết nối máy móc nhà máy để giám sát, bảo trì dự đoán và tối ưu sản xuất. Digital twin là mô hình số phản ánh trạng thái tài sản vật lý theo thời gian thực. Ý chính: Connected factory: thu thập từ PLC/SCADA qua gateway; Bảo trì dự đoán bằng ML; Digital twin dùng để mô phỏng, tối ưu, giám sát.",
         "tags": [
           "ch15"
         ]
@@ -1156,7 +1156,7 @@
         "id": "capability.sah2e.ch16",
         "kind": "capability",
         "title": "Ch16. Quantum Computing",
-        "summary": "Điện toán lượng tử (tr. 457–473). Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud.",
+        "summary": "Điện toán lượng tử (tr. 457–473). Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud. Cần nhớ: Qubit + chồng chập + vướng víu là nền tảng; Công nghệ còn sớm, nhưng mật mã hậu lượng tử cần chuẩn bị từ bây giờ; Cloud là cách rẻ nhất để thử nghiệm.",
         "tags": [
           "chapter",
           "qubit",
@@ -1170,7 +1170,7 @@
         "id": "concept.sah2e.ch16.building-blocks-of-quantum-computers",
         "kind": "concept",
         "title": "Building blocks of quantum computers",
-        "summary": "Gồm: Qubits; Superposition; Entanglement.",
+        "summary": "Khối xây dựng của máy tính lượng tử: qubit có thể ở trạng thái chồng chập (superposition) của 0 và 1; nhiều qubit có thể vướng víu (entanglement), trạng thái liên kết với nhau. Ý chính: Bit cổ điển: 0 hoặc 1; qubit: tổ hợp xác suất của cả hai; Đo qubit làm sụp trạng thái về 0 hoặc 1; Entanglement cho phép tương quan mà bit cổ điển không có.",
         "tags": [
           "ch16"
         ]
@@ -1179,7 +1179,7 @@
         "id": "concept.sah2e.ch16.working-mechanism-of-quantum-computers",
         "kind": "concept",
         "title": "Working mechanism of quantum computers",
-        "summary": "Gồm: Quantum gates (Pauli, Hadamard, others); Quantum circuits.",
+        "summary": "Máy tính lượng tử tính toán bằng cổng lượng tử tác động lên qubit, ghép thành mạch lượng tử. Cổng Pauli (X, Y, Z) lật/xoay trạng thái; cổng Hadamard tạo chồng chập. Ý chính: Pauli-X tương tự cổng NOT; Hadamard đưa |0⟩ về chồng chập đều; CNOT tạo vướng víu giữa hai qubit; Mạch = chuỗi cổng + phép đo.",
         "tags": [
           "ch16"
         ]
@@ -1188,7 +1188,7 @@
         "id": "concept.sah2e.ch16.types-of-quantum-computers",
         "kind": "concept",
         "title": "Types of quantum computers",
-        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "summary": "Các loại máy tính lượng tử theo công nghệ qubit: siêu dẫn, bẫy ion, quang tử, nguyên tử trung hòa; ngoài ra có quantum annealing cho bài toán tối ưu. Ý chính: Mỗi công nghệ đánh đổi tốc độ, độ ổn định, khả năng mở rộng; Hiện ở giai đoạn NISQ: nhiều nhiễu, ít qubit.",
         "tags": [
           "ch16"
         ]
@@ -1197,7 +1197,7 @@
         "id": "concept.sah2e.ch16.quantum-computing-in-real-life",
         "kind": "concept",
         "title": "Quantum computing in real life",
-        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "summary": "Ứng dụng tiềm năng: mô phỏng phân tử (dược, vật liệu), tối ưu hóa (logistics, tài chính), mật mã học, ML lượng tử. Ý chính: Thuật toán Shor đe dọa RSA → cần mật mã hậu lượng tử; Phần lớn ứng dụng còn ở giai đoạn nghiên cứu.",
         "tags": [
           "ch16"
         ]
@@ -1206,7 +1206,7 @@
         "id": "concept.sah2e.ch16.quantum-computing-in-the-cloud",
         "kind": "concept",
         "title": "Quantum computing in the cloud",
-        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "summary": "Cloud cho phép truy cập máy lượng tử và trình mô phỏng mà không cần sở hữu phần cứng. Ý chính: Thử nghiệm trên simulator trước; SDK: Qiskit, Cirq, Braket SDK; Mô hình lai cổ điển–lượng tử.",
         "tags": [
           "ch16"
         ]
@@ -1215,7 +1215,7 @@
         "id": "capability.sah2e.ch17",
         "kind": "capability",
         "title": "Ch17. Rearchitecting Legacy Systems",
-        "summary": "Tái kiến trúc hệ thống cũ (tr. 473–497). Thách thức của hệ thống legacy và động lực hiện đại hoá; đánh giá ứng dụng, chọn cách tiếp cận (encapsulate/rehost/replatform, refactor/rearchitect, redesign/replace), chiến lược lên cloud và di chuyển mainframe, tách ứng dụng dùng chung code.",
+        "summary": "Tái kiến trúc hệ thống cũ (tr. 473–497). Thách thức của hệ thống legacy và động lực hiện đại hoá; đánh giá ứng dụng, chọn cách tiếp cận (encapsulate/rehost/replatform, refactor/rearchitect, redesign/replace), chiến lược lên cloud và di chuyển mainframe, tách ứng dụng dùng chung code. Cần nhớ: Đánh giá từng ứng dụng, không áp một chiến lược cho tất cả; Strangler fig giảm rủi ro so với 'big bang rewrite'; Tách phụ thuộc là bước đầu khi rời mainframe.",
         "tags": [
           "chapter",
           "legacy-modernization",
@@ -1229,7 +1229,7 @@
         "id": "technique.sah2e.ch17.challenges-of-legacy-systems",
         "kind": "technique",
         "title": "Challenges of legacy systems",
-        "summary": "Gồm: Keeping up with user demand; Higher maintenance cost; Skills & documentation shortage; Security vulnerabilities; Incompatibility.",
+        "summary": "Thách thức của hệ thống cũ: khó đáp ứng nhu cầu người dùng mới, chi phí bảo trì cao, thiếu người có kỹ năng và tài liệu, lỗ hổng bảo mật, khó tích hợp với hệ thống khác. Ý chính: Công nghệ hết hỗ trợ → không có bản vá; Kiến thức nằm trong đầu vài người; Thay đổi nhỏ cũng tốn kém và rủi ro.",
         "tags": [
           "ch17"
         ]
@@ -1238,7 +1238,7 @@
         "id": "technique.sah2e.ch17.benefits-of-system-modernization",
         "kind": "technique",
         "title": "Benefits of system modernization",
-        "summary": "Một mục của chương 17 — Tái kiến trúc hệ thống cũ.",
+        "summary": "Lợi ích hiện đại hóa: tốc độ phát triển nhanh hơn, chi phí vận hành thấp hơn, bảo mật tốt hơn, dễ tích hợp, mở đường cho dữ liệu và ML. Ý chính: Giảm chi phí license và phần cứng; Trải nghiệm người dùng tốt hơn; Dễ tuyển người.",
         "tags": [
           "ch17"
         ]
@@ -1247,7 +1247,7 @@
         "id": "technique.sah2e.ch17.defining-a-strategy-for-system-modernization",
         "kind": "technique",
         "title": "Defining a strategy for system modernization",
-        "summary": "Gồm: Assessment of a legacy application; Defining the modernization approach.",
+        "summary": "Chiến lược hiện đại hóa bắt đầu bằng đánh giá ứng dụng (giá trị kinh doanh, sức khỏe kỹ thuật, chi phí, rủi ro) rồi chọn cách tiếp cận phù hợp cho từng ứng dụng. Ý chính: Ma trận giá trị kinh doanh × chất lượng kỹ thuật; Ưu tiên ứng dụng giá trị cao, kỹ thuật kém; Đặt tiêu chí thành công đo được.",
         "tags": [
           "ch17"
         ]
@@ -1256,7 +1256,7 @@
         "id": "technique.sah2e.ch17.legacy-system-modernization-techniques",
         "kind": "technique",
         "title": "Legacy system modernization techniques",
-        "summary": "Gồm: Encapsulation, rehosting, replatforming; Refactoring & rearchitecting; Redesigning & replacing.",
+        "summary": "Kỹ thuật hiện đại hóa theo mức độ can thiệp tăng dần: encapsulation (bọc bằng API), rehosting, replatforming; refactoring, rearchitecting; redesigning, replacing (viết lại hoặc mua mới). Ý chính: Encapsulation: nhanh, mở dữ liệu cho hệ thống mới, không sửa lõi; Strangler fig: thay dần từng phần sau một façade; Replace bằng SaaS khi chức năng không tạo lợi thế cạnh tranh.",
         "tags": [
           "ch17"
         ]
@@ -1265,7 +1265,7 @@
         "id": "technique.sah2e.ch17.cloud-migration-strategy-for-legacy-systems",
         "kind": "technique",
         "title": "Cloud migration strategy for legacy systems",
-        "summary": "Gồm: Documentation & support.",
+        "summary": "Chiến lược đưa hệ thống cũ lên cloud kết hợp các 'R' với hiện đại hóa; tài liệu hóa và hỗ trợ là phần không thể thiếu. Ý chính: Tài liệu hóa trước khi di chuyển; Đào tạo đội vận hành; Kế hoạch hỗ trợ song song giai đoạn chuyển.",
         "tags": [
           "ch17"
         ]
@@ -1274,7 +1274,7 @@
         "id": "technique.sah2e.ch17.mainframe-migration-with-the-public-cloud",
         "kind": "technique",
         "title": "Mainframe migration with the public cloud",
-        "summary": "Gồm: Standalone apps; Shared code apps: decouple via standalone API, shared library, message queues.",
+        "summary": "Di chuyển mainframe lên cloud: ứng dụng độc lập có thể chuyển nguyên khối; ứng dụng dùng chung mã cần tách ra trước bằng API độc lập, thư viện dùng chung, hoặc hàng đợi message. Ý chính: Chuyển COBOL/batch: emulation, chuyển đổi mã tự động, hoặc viết lại; Tách bằng API: hệ thống mới gọi qua interface; Tách bằng message queue: giao tiếp bất đồng bộ, giảm phụ thuộc.",
         "tags": [
           "ch17"
         ]
@@ -1293,7 +1293,7 @@
         "id": "capability.sah2e.ch18",
         "kind": "capability",
         "title": "Ch18. Solution Architecture Document",
-        "summary": "Tài liệu kiến trúc giải pháp (SAD) (tr. 497–517). Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ.",
+        "summary": "Tài liệu kiến trúc giải pháp (SAD) (tr. 497–517). Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ. Cần nhớ: SAD phục vụ người đọc — viết theo view của từng stakeholder; Ghi lý do quyết định quan trọng hơn mô tả kết quả; RFI/RFP/RFQ khác nhau ở mức độ rõ ràng của yêu cầu.",
         "tags": [
           "chapter",
           "sad",
@@ -1307,7 +1307,7 @@
         "id": "concept.sah2e.ch18.purpose-of-the-sad",
         "kind": "concept",
         "title": "Purpose of the SAD",
-        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "summary": "SAD (Solution Architecture Document) ghi lại kiến trúc để các bên cùng hiểu, ra quyết định và triển khai nhất quán; cũng là tài liệu tham chiếu cho vận hành và kiểm toán. Ý chính: Ngôn ngữ chung giữa business và kỹ thuật; Ghi lại quyết định và lý do; Tài liệu sống, cập nhật theo thay đổi.",
         "tags": [
           "ch18"
         ]
@@ -1316,7 +1316,7 @@
         "id": "concept.sah2e.ch18.views-of-the-sad",
         "kind": "concept",
         "title": "Views of the SAD",
-        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "summary": "SAD trình bày nhiều góc nhìn (views) cho các đối tượng khác nhau: business, logic, process, deployment, data, security. Ý chính: Mô hình 4+1 view (Kruchten); C4 model: context, container, component, code; Mỗi view trả lời câu hỏi của một nhóm stakeholder.",
         "tags": [
           "ch18"
         ]
@@ -1325,7 +1325,7 @@
         "id": "concept.sah2e.ch18.structure-of-the-sad",
         "kind": "concept",
         "title": "Structure of the SAD",
-        "summary": "Gồm: Solution overview; Business context; Conceptual solution overview; Solution architecture: information, application, data, integration, infrastructure, security; Solution implementation; Solution management; Appendix.",
+        "summary": "Cấu trúc SAD điển hình: tổng quan giải pháp, bối cảnh kinh doanh, tổng quan khái niệm, kiến trúc giải pháp (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai, quản lý, phụ lục. Ý chính: Business context: mục tiêu, phạm vi, yêu cầu, ràng buộc; Integration architecture: giao diện, giao thức, luồng dữ liệu; Solution management: vận hành, giám sát, hỗ trợ; Phụ lục: NFR chi tiết, rủi ro, giả định, ADR.",
         "tags": [
           "ch18"
         ]
@@ -1334,7 +1334,7 @@
         "id": "concept.sah2e.ch18.it-procurement-documentation",
         "kind": "concept",
         "title": "IT procurement documentation",
-        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "summary": "Tài liệu mua sắm IT: RFI (thu thập thông tin nhà cung cấp), RFP (đề xuất giải pháp chi tiết), RFQ (báo giá cho yêu cầu đã rõ). SA tham gia viết yêu cầu và đánh giá phản hồi. Ý chính: RFI → RFP → RFQ theo mức độ rõ ràng tăng dần; Tiêu chí đánh giá có trọng số; SA kiểm tra tính khả thi kỹ thuật của đề xuất.",
         "tags": [
           "ch18"
         ]
@@ -1343,7 +1343,7 @@
         "id": "capability.sah2e.ch19",
         "kind": "capability",
         "title": "Ch19. Learning Soft Skills to Become a Better Solution Architect",
-        "summary": "Kỹ năng mềm của Solution Architect (tr. 517–535). Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ.",
+        "summary": "Kỹ năng mềm của Solution Architect (tr. 517–535). Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ. Cần nhớ: Kỹ năng mềm quyết định SA có tạo được tác động hay không; Nói ngôn ngữ của business với lãnh đạo; Giữ tay nghề kỹ thuật để giữ uy tín.",
         "tags": [
           "chapter",
           "pre-sales",
@@ -1357,7 +1357,7 @@
         "id": "concept.sah2e.ch19.acquiring-pre-sales-skills",
         "kind": "concept",
         "title": "Acquiring pre-sales skills",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Kỹ năng pre-sales: hiểu vấn đề khách hàng, đề xuất giải pháp, demo và PoC, trả lời câu hỏi kỹ thuật, kết nối giá trị kỹ thuật với giá trị kinh doanh. Ý chính: Lắng nghe trước, đề xuất sau; Demo theo kịch bản của khách hàng; Trung thực về giới hạn giải pháp.",
         "tags": [
           "ch19"
         ]
@@ -1366,7 +1366,7 @@
         "id": "concept.sah2e.ch19.presenting-to-c-level-executives",
         "kind": "concept",
         "title": "Presenting to C-level executives",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Trình bày với C-level: ngắn gọn, đi thẳng vào tác động kinh doanh (doanh thu, chi phí, rủi ro, thời gian), số liệu rõ, phương án và khuyến nghị. Ý chính: Bắt đầu bằng kết luận (BLUF); Một slide một thông điệp; Chuẩn bị câu hỏi 'vì sao bây giờ' và 'nếu không làm thì sao'.",
         "tags": [
           "ch19"
         ]
@@ -1375,7 +1375,7 @@
         "id": "concept.sah2e.ch19.taking-ownership-and-accountability",
         "kind": "concept",
         "title": "Taking ownership and accountability",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Ownership và accountability: chịu trách nhiệm kết quả cuối cùng, không chỉ phần việc của mình; nhận lỗi và sửa. Ý chính: Theo đuổi tới khi giải pháp chạy ổn; Minh bạch khi có rủi ro.",
         "tags": [
           "ch19"
         ]
@@ -1384,7 +1384,7 @@
         "id": "concept.sah2e.ch19.strategy-execution-with-okrs",
         "kind": "concept",
         "title": "Strategy execution with OKRs",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "OKR (Objectives and Key Results) liên kết chiến lược với thực thi: mục tiêu định tính truyền cảm hứng + kết quả then chốt đo được. Ý chính: 3–5 objective, mỗi objective 2–4 key result; Key result đo kết quả, không đo hoạt động; Xem lại định kỳ.",
         "tags": [
           "ch19"
         ]
@@ -1393,7 +1393,7 @@
         "id": "concept.sah2e.ch19.thinking-big",
         "kind": "concept",
         "title": "Thinking big",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Nghĩ lớn: nhìn vượt yêu cầu trước mắt tới tầm nhìn dài hạn và quy mô tương lai. Ý chính: Thiết kế cho tăng trưởng 10x; Đề xuất cơ hội mới cho business.",
         "tags": [
           "ch19"
         ]
@@ -1402,7 +1402,7 @@
         "id": "concept.sah2e.ch19.being-flexible-and-adaptable",
         "kind": "concept",
         "title": "Being flexible and adaptable",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Linh hoạt và thích nghi: công nghệ và yêu cầu luôn đổi; sẵn sàng điều chỉnh quan điểm khi có dữ liệu mới. Ý chính: Strong opinions, weakly held; Học công nghệ mới có chọn lọc.",
         "tags": [
           "ch19"
         ]
@@ -1411,7 +1411,7 @@
         "id": "concept.sah2e.ch19.design-thinking",
         "kind": "concept",
         "title": "Design thinking",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Design thinking: lấy người dùng làm trung tâm qua 5 bước — thấu cảm, xác định vấn đề, ý tưởng, prototype, kiểm thử. Ý chính: Hiểu người dùng trước khi giải pháp; Prototype nhanh, rẻ; Lặp lại dựa trên phản hồi.",
         "tags": [
           "ch19"
         ]
@@ -1420,7 +1420,7 @@
         "id": "concept.sah2e.ch19.being-a-builder-by-engaging-in-coding-hands-on",
         "kind": "concept",
         "title": "Being a builder by engaging in coding hands-on",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Giữ tay nghề code: SA viết code giúp thiết kế thực tế hơn, được đội tin tưởng hơn và đánh giá công nghệ chính xác hơn. Ý chính: Tự làm PoC; Review code định kỳ; Đóng góp công cụ nội bộ.",
         "tags": [
           "ch19"
         ]
@@ -1429,7 +1429,7 @@
         "id": "concept.sah2e.ch19.becoming-better-with-continuous-learning",
         "kind": "concept",
         "title": "Becoming better with continuous learning",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Học liên tục: công nghệ thay đổi nhanh; duy trì thói quen đọc, thực hành, chứng chỉ, cộng đồng. Ý chính: Phân bổ thời gian học cố định mỗi tuần; Học qua dự án thật; Chứng chỉ cloud như mốc kiểm tra.",
         "tags": [
           "ch19"
         ]
@@ -1438,7 +1438,7 @@
         "id": "concept.sah2e.ch19.being-a-mentor-to-others",
         "kind": "concept",
         "title": "Being a mentor to others",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Làm mentor: chia sẻ kiến thức, phát triển người khác, nhân rộng năng lực đội. Ý chính: Mentoring 1:1, pair design; Tạo cơ hội cho người khác dẫn dắt.",
         "tags": [
           "ch19"
         ]
@@ -1447,7 +1447,7 @@
         "id": "concept.sah2e.ch19.becoming-a-technology-evangelist-and-thought-leader",
         "kind": "concept",
         "title": "Becoming a technology evangelist and thought leader",
-        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "summary": "Trở thành technology evangelist và thought leader: viết blog, nói tại hội thảo, đóng góp open source, định hướng công nghệ trong tổ chức. Ý chính: Chia sẻ bài học thật từ dự án; Xây dựng uy tín qua nội dung nhất quán.",
         "tags": [
           "ch19"
         ]

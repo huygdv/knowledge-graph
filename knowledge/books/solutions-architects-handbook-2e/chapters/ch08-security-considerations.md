@@ -8,7 +8,7 @@ part: P4 - Architecture Pillars
 pages: 229-269
 tags: [solution-architecture, iam, sso, saml, oauth-oidc, jwt, owasp]
 related: [ch03, ch12]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch8. Security Considerations
@@ -21,21 +21,65 @@ Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, 
 `IAM`, `SSO`, `SAML`, `OAuth/OIDC`, `JWT`, `OWASP`, `IDS/IPS`, `encryption at rest/in transit`, `compliance`, `shared responsibility`
 
 ## Cấu trúc chương
-- **Designing principles for architectural security**
-  - AuthN/AuthZ control
-  - Security everywhere
-  - Reducing blast radius
-  - Monitoring & auditing
-  - Automating everything
-  - Protecting data
-  - Responding to incidents
-- **Selecting technology for architectural security**
-  - User identity & access management (Kerberos, AD, SAML, OAuth/OIDC, JWT)
-  - Handling web security
-  - Securing app & infrastructure (hardening, secure code, firewall, IDS/IPS)
-  - Data security (classification, encryption at rest/in transit)
-- **Security and compliance certifications**
-- **The cloud's shared security responsibility model**
+- Designing principles for architectural security
+- Selecting technology for architectural security
+- Security and compliance certifications
+- The cloud's shared security responsibility model
+
+## Nội dung theo mục
+
+### Designing principles for architectural security
+Nguyên tắc bảo mật kiến trúc: kiểm soát xác thực/phân quyền chặt, bảo mật ở mọi lớp, giảm blast radius, giám sát và audit mọi thứ, tự động hóa kiểm soát, bảo vệ dữ liệu, và chuẩn bị ứng phó sự cố.
+
+- Least privilege, phân tách nhiệm vụ
+- Tách tài khoản/môi trường để giới hạn blast radius
+- Log tập trung, không thể sửa
+- Policy as code, kiểm tra tự động
+- Playbook ứng phó sự cố được diễn tập
+
+### Selecting technology for architectural security
+Chọn công nghệ bảo mật theo lớp. Định danh: IAM, SSO, federation (Kerberos, Active Directory, SAML, OAuth 2.0/OpenID Connect, JWT). Web: chống lỗ hổng OWASP Top 10, WAF. Ứng dụng & hạ tầng: hardening, secure coding, firewall, IDS/IPS. Dữ liệu: phân loại, mã hóa khi lưu và khi truyền.
+
+- SAML: SSO doanh nghiệp dựa trên XML; OIDC: định danh trên nền OAuth 2.0 cho web/mobile
+- OAuth 2.0 là ủy quyền, không phải xác thực
+- JWT: token tự chứa, cần ký và kiểm tra hạn
+- Chống XSS, SQL injection, CSRF; WAF + rate limit chống DDoS
+- IDS phát hiện, IPS chặn
+- Mã hóa: TLS khi truyền, KMS quản lý khóa khi lưu
+
+### Security and compliance certifications
+Chứng nhận và tuân thủ: tổ chức phải đáp ứng chuẩn theo ngành và vùng — PCI DSS (thẻ thanh toán), HIPAA (y tế Mỹ), GDPR (dữ liệu cá nhân EU), SOC 2, ISO 27001.
+
+- Xác định chuẩn áp dụng từ giai đoạn yêu cầu
+- Cloud provider có chứng nhận cho hạ tầng, khách hàng vẫn chịu trách nhiệm phần mình
+- Tự động thu thập bằng chứng tuân thủ
+
+### The cloud's shared security responsibility model
+Mô hình trách nhiệm chung: nhà cung cấp cloud bảo mật 'của' cloud (hạ tầng vật lý, ảo hóa); khách hàng bảo mật 'trong' cloud (dữ liệu, IAM, cấu hình, ứng dụng). Ranh giới dịch chuyển theo IaaS/PaaS/SaaS.
+
+- IaaS: khách hàng lo cả hệ điều hành và vá lỗi
+- Managed service: provider lo nhiều hơn
+- Phần lớn sự cố cloud do cấu hình sai phía khách hàng
+
+## Ý chính cần nhớ
+- Defense in depth: không dựa vào một lớp bảo vệ
+- Định danh là vành đai mới trên cloud
+- Trách nhiệm chung — cấu hình sai là rủi ro số một
+
+## Checklist áp dụng
+- [ ] Rà quyền IAM theo least privilege, xóa khóa truy cập lâu năm
+- [ ] Bật mã hóa mặc định cho storage và database
+- [ ] Bật audit log tập trung + cảnh báo hành vi bất thường
+
+## Dịch vụ cloud liên quan
+- IAM, IAM Identity Center, Cognito
+- WAF, Shield, Security Groups/NACL
+- KMS, Secrets Manager, Macie
+- CloudTrail, GuardDuty, Security Hub, Config
+
+## Câu hỏi tự kiểm tra
+1. OAuth 2.0 và OpenID Connect khác nhau thế nào?
+2. Trong IaaS, ai chịu trách nhiệm vá hệ điều hành?
 
 ## Liên kết
 - [[ch03-attributes-of-the-solution-architecture|Ch3. Các thuộc tính của kiến trúc giải pháp]] — Security & compliance → Bảo mật

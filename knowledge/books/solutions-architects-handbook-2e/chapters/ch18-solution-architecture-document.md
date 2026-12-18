@@ -8,7 +8,7 @@ part: P6 - Documentation & Soft Skills
 pages: 497-517
 tags: [solution-architecture, sad, architecture-views, information-application-data-integration-infrastructure-security-architecture, rfp, rfi, rfq]
 related: [ch02]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch18. Solution Architecture Document
@@ -21,17 +21,55 @@ Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ
 `SAD`, `architecture views`, `information/application/data/integration/infrastructure/security architecture`, `RFP`, `RFI`, `RFQ`
 
 ## Cấu trúc chương
-- **Purpose of the SAD**
-- **Views of the SAD**
-- **Structure of the SAD**
-  - Solution overview
-  - Business context
-  - Conceptual solution overview
-  - Solution architecture: information, application, data, integration, infrastructure, security
-  - Solution implementation
-  - Solution management
-  - Appendix
-- **IT procurement documentation**
+- Purpose of the SAD
+- Views of the SAD
+- Structure of the SAD
+- IT procurement documentation
+
+## Nội dung theo mục
+
+### Purpose of the SAD
+SAD (Solution Architecture Document) ghi lại kiến trúc để các bên cùng hiểu, ra quyết định và triển khai nhất quán; cũng là tài liệu tham chiếu cho vận hành và kiểm toán.
+
+- Ngôn ngữ chung giữa business và kỹ thuật
+- Ghi lại quyết định và lý do
+- Tài liệu sống, cập nhật theo thay đổi
+
+### Views of the SAD
+SAD trình bày nhiều góc nhìn (views) cho các đối tượng khác nhau: business, logic, process, deployment, data, security.
+
+- Mô hình 4+1 view (Kruchten)
+- C4 model: context, container, component, code
+- Mỗi view trả lời câu hỏi của một nhóm stakeholder
+
+### Structure of the SAD
+Cấu trúc SAD điển hình: tổng quan giải pháp, bối cảnh kinh doanh, tổng quan khái niệm, kiến trúc giải pháp (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai, quản lý, phụ lục.
+
+- Business context: mục tiêu, phạm vi, yêu cầu, ràng buộc
+- Integration architecture: giao diện, giao thức, luồng dữ liệu
+- Solution management: vận hành, giám sát, hỗ trợ
+- Phụ lục: NFR chi tiết, rủi ro, giả định, ADR
+
+### IT procurement documentation
+Tài liệu mua sắm IT: RFI (thu thập thông tin nhà cung cấp), RFP (đề xuất giải pháp chi tiết), RFQ (báo giá cho yêu cầu đã rõ). SA tham gia viết yêu cầu và đánh giá phản hồi.
+
+- RFI → RFP → RFQ theo mức độ rõ ràng tăng dần
+- Tiêu chí đánh giá có trọng số
+- SA kiểm tra tính khả thi kỹ thuật của đề xuất
+
+## Ý chính cần nhớ
+- SAD phục vụ người đọc — viết theo view của từng stakeholder
+- Ghi lý do quyết định quan trọng hơn mô tả kết quả
+- RFI/RFP/RFQ khác nhau ở mức độ rõ ràng của yêu cầu
+
+## Checklist áp dụng
+- [ ] Tạo template SAD của đội theo cấu trúc trên
+- [ ] Dùng C4 model cho sơ đồ
+- [ ] Gắn ADR vào phụ lục SAD
+
+## Câu hỏi tự kiểm tra
+1. RFP khác RFQ ở đâu?
+2. Vì sao SAD cần nhiều view?
 
 ## Liên kết
 - [[ch02-solution-architects-in-an-organization|Ch2. Solution Architect trong tổ chức]] — Trách nhiệm SA → tài liệu SAD

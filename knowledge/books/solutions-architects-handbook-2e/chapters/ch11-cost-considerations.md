@@ -8,7 +8,7 @@ part: P4 - Architecture Pillars
 pages: 319-341
 tags: [solution-architecture, tco, budget-forecast, service-catalog, cost-tagging, governance, finops]
 related: [ch03]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch11. Cost Considerations
@@ -21,18 +21,55 @@ Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách &
 `TCO`, `budget & forecast`, `service catalog`, `cost tagging`, `governance`, `FinOps`
 
 ## Cấu trúc chương
-- **Design principles for cost optimization**
-  - Total cost of ownership
-  - Budget & forecast
-  - Demand & service catalogs
-  - Tracking expenditure
-  - Continuous cost optimization
-- **Techniques for cost optimization**
-  - Reducing architectural complexity
-  - Increasing IT efficiency
-  - Standardization & governance (resource cost tagging)
-  - Monitoring cost usage & report
-- **Cost optimization in the public cloud**
+- Design principles for cost optimization
+- Techniques for cost optimization
+- Cost optimization in the public cloud
+
+## Nội dung theo mục
+
+### Design principles for cost optimization
+Nguyên tắc tối ưu chi phí: tính tổng chi phí sở hữu (TCO), lập ngân sách và dự báo, quản lý nhu cầu qua danh mục dịch vụ, theo dõi chi tiêu, và tối ưu liên tục.
+
+- TCO gồm cả chi phí ẩn: nhân sự vận hành, license, điện, nâng cấp
+- Dự báo theo xu hướng sử dụng
+- Service catalog: các cấu hình chuẩn đã duyệt
+- Showback/chargeback theo đội
+
+### Techniques for cost optimization
+Kỹ thuật tối ưu: giảm độ phức tạp kiến trúc, tăng hiệu suất sử dụng IT, chuẩn hóa và governance (gắn tag chi phí), giám sát và báo cáo chi phí.
+
+- Right-sizing theo số liệu sử dụng thật
+- Tắt môi trường dev/test ngoài giờ
+- Bắt buộc tag (dự án, môi trường, owner)
+- Cảnh báo vượt ngân sách
+
+### Cost optimization in the public cloud
+Trên public cloud: chọn mô hình giá phù hợp (on-demand, cam kết dài hạn, spot), dùng serverless/managed, chọn lớp lưu trữ theo tần suất truy cập, và áp dụng FinOps.
+
+- Reserved/Savings Plans cho tải ổn định (giảm đáng kể so với on-demand)
+- Spot cho tải chịu gián đoạn
+- Lifecycle policy chuyển dữ liệu sang lớp rẻ
+- Chú ý chi phí truyền dữ liệu ra ngoài
+
+## Ý chính cần nhớ
+- Chi phí là quyết định kiến trúc, không chỉ việc của tài chính
+- Không đo được thì không tối ưu được — tag là nền tảng
+- Tối ưu chi phí là liên tục
+
+## Checklist áp dụng
+- [ ] Bật chính sách tag bắt buộc
+- [ ] Rà 10 tài nguyên tốn nhất, right-size
+- [ ] Đặt budget alert cho từng dự án
+
+## Dịch vụ cloud liên quan
+- Cost Explorer, Budgets, Cost & Usage Report
+- Compute Optimizer, Trusted Advisor
+- Savings Plans, Spot
+- S3 Intelligent-Tiering
+
+## Câu hỏi tự kiểm tra
+1. TCO gồm những thành phần nào ngoài giá hạ tầng?
+2. Khi nào dùng spot instance?
 
 ## Liên kết
 - [[ch03-attributes-of-the-solution-architecture|Ch3. Các thuộc tính của kiến trúc giải pháp]] — Cost & budget → Chi phí

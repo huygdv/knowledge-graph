@@ -8,7 +8,7 @@ part: P5 - Delivery & Emerging Tech
 pages: 341-375
 tags: [solution-architecture, ci-cd, iac, devsecops, blue-green, rolling, immutable-deployment]
 related: [ch08, ch10, ch04]
-status: toc-only   # cập nhật thành reading / done khi đọc
+status: structured   # toc-only → structured → reading → done
 ---
 
 # Ch12. DevOps and Solution Architecture Framework
@@ -21,27 +21,94 @@ DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý c�
 `CI/CD`, `IaC`, `DevSecOps`, `blue-green`, `rolling`, `immutable deployment`, `A/B testing`, `pipeline`
 
 ## Cấu trúc chương
-- **Introducing DevOps**
-  - Benefits
-  - Components: CI/CD, continuous monitoring, IaC, configuration management
-- **Introducing DevSecOps**
-- **Combining DevSecOps and CI/CD**
-- **Implementing a CD strategy**
-  - In-place
-  - Rolling
-  - Blue-green
-  - Red-black
-  - Immutable
-- **Continuous testing in the CI/CD pipeline**
-  - A/B testing
-- **Using DevOps tools for CI/CD**
-  - Code editor
-  - Source code management
-  - CI server
-  - Code deployment
-  - Code pipeline
-- **Implementing DevOps best practices**
-- **Building DevOps and DevSecOps in the cloud**
+- Introducing DevOps
+- Introducing DevSecOps
+- Combining DevSecOps and CI/CD
+- Implementing a CD strategy
+- Continuous testing in the CI/CD pipeline
+- Using DevOps tools for CI/CD
+- Implementing DevOps best practices
+- Building DevOps and DevSecOps in the cloud
+
+## Nội dung theo mục
+
+### Introducing DevOps
+DevOps là văn hóa và thực hành gắn phát triển với vận hành để giao giá trị nhanh, ổn định. Thành phần: CI/CD, giám sát và cải tiến liên tục, Infrastructure as Code, quản lý cấu hình.
+
+- Lợi ích: ra bản nhanh, ít lỗi, hồi phục nhanh
+- Chỉ số DORA: tần suất deploy, lead time, tỷ lệ thay đổi lỗi, thời gian khôi phục
+- IaC: Terraform, CloudFormation; cấu hình: Ansible, Chef, Puppet
+
+### Introducing DevSecOps
+DevSecOps đưa bảo mật vào toàn bộ vòng đời (shift left) thay vì kiểm tra ở cuối.
+
+- Bảo mật là trách nhiệm chung
+- Tự động hóa kiểm tra bảo mật
+- Phản hồi sớm cho developer
+
+### Combining DevSecOps and CI/CD
+Kết hợp DevSecOps với CI/CD: mỗi bước pipeline có cổng bảo mật tự động.
+
+- SAST (quét mã nguồn), SCA (quét thư viện)
+- Quét image container, quét IaC
+- DAST trên môi trường staging
+- Quản lý secret, không để trong mã
+
+### Implementing a CD strategy
+Chiến lược triển khai liên tục: in-place (cập nhật trên máy hiện có), rolling (lần lượt từng nhóm), blue-green (hai môi trường, chuyển traffic), red-black (như blue-green nhưng chuyển toàn bộ ngay và tắt bản cũ), immutable (tạo hạ tầng mới hoàn toàn).
+
+- In-place: rẻ, có downtime/rủi ro
+- Rolling: không downtime, chạy song song hai phiên bản
+- Blue-green: rollback tức thì, tốn gấp đôi tài nguyên tạm thời
+- Immutable: an toàn nhất, chậm hơn
+
+### Continuous testing in the CI/CD pipeline
+Kiểm thử liên tục trong pipeline: unit, integration, performance, security, và A/B testing để so sánh phiên bản với người dùng thật.
+
+- Kim tự tháp test: nhiều unit, ít end-to-end
+- Fail fast: test nhanh chạy trước
+- A/B test cần metric thành công rõ ràng
+
+### Using DevOps tools for CI/CD
+Bộ công cụ CI/CD: code editor/IDE, quản lý mã nguồn (Git), CI server, công cụ deploy, và pipeline điều phối toàn bộ.
+
+- Git + chiến lược nhánh (trunk-based, GitFlow)
+- CI: Jenkins, GitHub Actions, GitLab CI
+- Deploy: CodeDeploy, Argo CD, Spinnaker
+
+### Implementing DevOps best practices
+Thực hành tốt: tự động hóa mọi thứ, version mọi thứ (mã, hạ tầng, cấu hình), thay đổi nhỏ thường xuyên, giám sát sau deploy, rollback tự động.
+
+- Feature flag để tách deploy và release
+- Artifact build một lần, promote qua các môi trường
+- Pipeline cũng là code
+
+### Building DevOps and DevSecOps in the cloud
+Trên cloud, DevOps/DevSecOps dùng dịch vụ CI/CD managed, IaC native và quét bảo mật tích hợp.
+
+- Môi trường tạm theo nhánh
+- Quyền pipeline theo least privilege
+- Giám sát pipeline như một hệ thống production
+
+## Ý chính cần nhớ
+- DevOps đo bằng chỉ số DORA
+- Bảo mật dịch sang trái vào pipeline
+- Chiến lược deploy quyết định rủi ro và tốc độ rollback
+
+## Checklist áp dụng
+- [ ] Đo 4 chỉ số DORA hiện tại của đội
+- [ ] Thêm SAST + SCA vào pipeline
+- [ ] Chuyển 1 dịch vụ sang blue-green hoặc canary
+
+## Dịch vụ cloud liên quan
+- CodePipeline, CodeBuild, CodeDeploy
+- CloudFormation, CDK
+- ECR image scanning, Inspector
+- AppConfig (feature flag)
+
+## Câu hỏi tự kiểm tra
+1. Blue-green khác rolling deployment?
+2. Vì sao nên build artifact một lần?
 
 ## Liên kết
 - [[ch08-security-considerations|Ch8. Bảo mật]] — Security everywhere → DevSecOps
