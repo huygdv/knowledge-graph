@@ -527,7 +527,9 @@
             "Sau kickoff: phân tích tính khả thi, định nghĩa NFR, hiểu ràng buộc, chọn công nghệ qua PoC",
             "Trong phát triển: kèm cặp đội, điều chỉnh theo nhu cầu kỹ thuật và kinh doanh",
             "Sau ra mắt: kiểm tra ứng dụng đạt NFR, xác định vòng lặp tiếp theo từ phản hồi người dùng",
-            "Mô hình trách nhiệm (Hình 2.2) gồm 8 nhóm việc"
+            "Mô hình trách nhiệm (Hình 2.2) gồm 8 nhóm việc",
+            "Vòng đời bàn giao 8 bước (Hình 2.5) là vòng lặp: phản hồi sau go-live sinh yêu cầu mới",
+            "Sau ra mắt: scale, HA, chạy DR theo RTO/RPO, điều chỉnh NFR theo hành vi người dùng"
           ],
           "subs": [
             [
@@ -551,13 +553,25 @@
               "Phần phức tạp nhất của vai trò. SA cần bề rộng lẫn chiều sâu kiến thức; đặt tiêu chí lựa chọn dựa trên yêu cầu chức năng và NFR, xét khả năng tích hợp với framework và API, hiệu năng, bảo mật. Công nghệ được chọn phải đáp ứng hiện tại và mở rộng được cho tương lai."
             ],
             [
-              "Làm PoC và prototype (một phần)",
-              "Phần thú vị nhất của vai trò. PoC đánh giá các stack bằng một tập con chức năng quan trọng để quyết định công nghệ; vòng đời ngắn, chỉ chuyên gia trong đội hoặc tổ chức review. Phần còn lại của mục này ở tr. 40 trở đi, chưa có ảnh."
+              "Làm PoC và prototype",
+              "Phần thú vị nhất của vai trò. PoC đánh giá các stack bằng một tập con chức năng quan trọng để quyết định công nghệ; vòng đời ngắn, chỉ chuyên gia nội bộ review. Sau PoC, SA có thể làm prototype trên stack đã chọn để trình diễn cho khách hàng và xin ngân sách. Cả hai còn xa mới tới mức production-ready vì chức năng hạn chế."
+            ],
+            [
+              "Thiết kế và đồng hành tới bàn giao",
+              "Thiết kế dựa trên yêu cầu chức năng, NFR, ràng buộc và công nghệ đã chọn; trong agile đây là vòng lặp vì yêu cầu thay đổi. Thiết kế phải bền với tương lai: tải tăng 10 lần vẫn scale được mà không đổi lớn kiến trúc; công nghệ mới (ML, blockchain) vẫn gắn thêm được, ví dụ thêm gợi ý sản phẩm bằng AI trên dữ liệu thương mại điện tử sẵn có. Tránh thay đổi yêu cầu quá đột ngột, có kế hoạch giảm rủi ro. Ví dụ thiết kế bền: microservices ghép lỏng qua REST API. SA đi cùng mọi giai đoạn của vòng đời bàn giao (Hình 2.5) và sở hữu chính 8 việc: tài liệu chuẩn giải pháp, thiết kế high-level, tích hợp liên hệ thống, phân giai đoạn, cách triển khai, cách giám sát và cảnh báo, ưu nhược của từng lựa chọn, yêu cầu audit và tuân thủ. Ngoài ra hỗ trợ PM ước lượng nguồn lực, chi phí, mốc, kế hoạch phát hành và hỗ trợ."
+            ],
+            [
+              "Đảm bảo vận hành sau ra mắt",
+              "Biết cách scale khi người dùng tăng và giữ HA mà không ảnh hưởng trải nghiệm. Khi có sự cố, hướng dẫn đội hạ tầng, hỗ trợ IT, triển khai chạy kế hoạch DR và đáp ứng RPO (lượng dữ liệu được phép mất, ví dụ 15 phút dữ liệu) và RTO (thời gian để chạy lại). Khi chậm do tải tăng: scale ngang để gỡ nút cổ chai ứng dụng, scale dọc cho nút cổ chai database. Điều chỉnh NFR theo hành vi người dùng thực tế, ví dụ người dùng rời trang nếu tải quá 3 giây."
+            ],
+            [
+              "Làm technology evangelist",
+              "Phần hào hứng nhất: tăng mức áp dụng sản phẩm qua diễn đàn công khai, blog về cách triển khai, workshop trình diễn lợi ích. Tạo sự ủng hộ rộng và góp phần lập chuẩn; cần đam mê công nghệ, nói trước công chúng và viết tốt."
             ]
           ],
-          "src": "partial",
-          "pages": "32–39",
-          "pending": "Chưa có ảnh tr. 40–43: phần còn lại của PoC/prototype, thiết kế và đồng hành tới bàn giao, vận hành sau ra mắt, vai trò technology evangelist."
+          "src": "book",
+          "pages": "32–43",
+          "pending": ""
         },
         {
           "title": "Solution architects in an agile organization",
@@ -568,37 +582,71 @@
             "Agile versus waterfall",
             "Agile architecture"
           ],
-          "desc": "Trong tổ chức agile, kiến trúc tiến hóa dần thay vì thiết kế toàn bộ trước (big design up front). SA tham gia các nghi thức Scrum, giữ 'đường ray' kiến trúc và để đội tự quyết trong phạm vi đó.",
+          "desc": "Trong thị trường cạnh tranh, tổ chức phải đổi nhanh và giao kết quả sớm; điều đó chỉ khả thi khi mọi bộ phận, kể cả kiến trúc, đều linh hoạt. SA cần tư duy agile và cách bàn giao nhanh bằng việc làm việc liên tục với các bên.",
           "points": [
-            "Agile manifesto: cá nhân & tương tác, phần mềm chạy được, hợp tác khách hàng, đáp ứng thay đổi",
-            "Scrum: sprint planning, daily, review, retrospective",
-            "Waterfall phù hợp khi yêu cầu cố định và chi phí thay đổi rất cao",
-            "Agile architecture: quyết định ở 'thời điểm có trách nhiệm cuối cùng', ghi lại bằng ADR"
+            "Agile làm việc theo timebox, chu kỳ ngắn, lặp dần thay vì giao cả sản phẩm một lần",
+            "Khách hàng và các bên tham gia mọi giai đoạn; phản hồi được đưa ngay vào yêu cầu",
+            "Phá tư duy silo, cả đội hướng một mục tiêu; công cụ phổ biến: JIRA, VersionOne, Rally",
+            "Kiến trúc agile: lặp tái kiến trúc theo nguyên tắc inspect and adapt, không phải nộp toàn bộ thiết kế ngay"
           ],
-          "subs": [],
-          "src": "synth",
-          "pages": "",
+          "subs": [
+            [
+              "Vì sao cần agile",
+              "Doanh nghiệp hướng khách hàng lấy phản hồi thường xuyên để mở rộng tập người dùng, trong khi mọi thứ đều ưu tiên cao. Ban lãnh đạo bỏ vốn cần minh bạch về ngân sách và tiến độ; SA lấy niềm tin bằng cách cho thấy sản phẩm tăng dần qua từng bản demo, với phát triển và kiểm thử trong cùng một chu kỳ."
+            ],
+            [
+              "Bốn giá trị của Agile Manifesto",
+              "Con người và tương tác hơn quy trình và công cụ (công cụ hỗ trợ, nhưng việc giao dự án dựa vào con người và sự cộng tác). Phần mềm chạy được hơn tài liệu đầy đủ (vẫn cần tài liệu, nhưng chỉ phần thiết yếu cho việc giao liên tục). Cộng tác với khách hàng hơn đàm phán hợp đồng (hợp đồng trọn gói hay theo giờ trước đây để khách đứng ngoài, tới lúc ra mắt thì thị trường đã đổi). Đáp ứng thay đổi hơn bám kế hoạch (sprint 1–3 tuần, thay đổi được nhận và thể hiện ở buổi demo)."
+            ],
+            [
+              "Quy trình và vai trò Scrum",
+              "Sprint thường 2 tuần (1–3 tuần): phân tích, phát triển, kiểm thử và giao một tính năng chạy được. Yêu cầu viết thành user story theo persona khách hàng. Scrum team gồm product owner, Scrum Master và đội phát triển (analyst, technical architect, kỹ sư, tester, kỹ sư triển khai). Scrum Master điều phối nghi thức, gỡ vướng và phối hợp với SA cho các trở ngại kỹ thuật. Product owner là người của business đại diện khách hàng, đặt ưu tiên; SA giữ tầm nhìn business khớp với góc nhìn kỹ thuật. Đội phát triển là đội đa chức năng, giao tăng dần."
+            ],
+            [
+              "Nghi thức Scrum",
+              "Backlog grooming: PO, SA và business thảo luận, ưu tiên story và thống nhất phạm vi sprint. Sprint planning: Scrum Master giao story đã grooming theo năng lực đội. Daily standup: khoảng 15 phút, nêu việc hôm qua, kế hoạch hôm nay, vướng mắc; là kênh SA làm việc với đội. Sprint demo: các bên xem kết quả, chấp nhận hoặc từ chối story; SA kiểm tra yêu cầu chức năng và NFR. Sprint retrospective: cuối sprint, nhìn lại điều tốt, điều cần giữ và cần cải thiện."
+            ],
+            [
+              "Công cụ và thuật ngữ",
+              "Planning poker: ước lượng story point bằng so sánh độ phức tạp. Burndown chart: theo dõi phần việc còn lại trong sprint và dùng lại để ước lượng tốt hơn. Product backlog: epic (yêu cầu cấp cao) tách thành user story, rồi đội tách thành task. Sprint board: story của sprint hiện tại, minh bạch tiến độ. Definition of Done do SA và PO đặt cùng các bên: code được review chéo, có unit test, đủ tài liệu về luồng code và thiết kế API, chất lượng và cách viết code đạt chuẩn của đội và tổ chức."
+            ],
+            [
+              "Agile và waterfall",
+              "Waterfall xoay quanh dự án và tài liệu, khách hàng chỉ tham gia cuối; phù hợp khi yêu cầu rõ ràng và thứ tự bàn giao đã biết. Agile hợp với công ty cần theo kịp thị trường, chịu áp lực khách hàng và cần ra bản sớm: giao từng phần nhỏ chất lượng cao, mỗi sprint có bản có thể phát hành, có checkpoint mỗi sprint, khách hàng cùng PO xem sản phẩm liên tục. Waterfall chu kỳ dài, ít chỗ cho thay đổi và thiếu checkpoint nên khó biết có đúng hạn."
+            ],
+            [
+              "Kiến trúc agile",
+              "Ngộ nhận thường gặp: kiến trúc quá phức tạp cho agile, phải nộp thiết kế ngay trong sprint tới, hoặc kiến trúc agile không đủ vững và không kiểm thử được. Thực tế, nền móng của kiến trúc agile là giảm chi phí thay đổi, chất vấn để cắt yêu cầu không cần thiết, và có khung để đảo ngược nhanh yêu cầu sai. SA làm prototype để giảm rủi ro, cân bằng nhu cầu các bên, thiết kế ghép lỏng; ưu tiên interface tách rời và mở rộng được, tự động hóa, triển khai nhanh với pipeline và test tự động, giám sát."
+            ]
+          ],
+          "src": "book",
+          "pages": "43–50",
           "pending": ""
         }
       ],
       "part": "P1",
       "file": "chapters/ch02-solution-architects-in-an-organization.md",
-      "status": "partial",
-      "pages_read": "21–39",
+      "status": "read",
+      "pages_read": "21–51",
       "intro": "SA hiểu nhu cầu và mục tiêu của tổ chức với tư cách một thành viên của đội; bên liên quan, quy trình, các nhóm và ban lãnh đạo đều định hình vai trò này. Ban điều hành dựa vào kinh nghiệm và quyết định của SA để hiểu tầm nhìn kỹ thuật. SA còn phải đánh giá rủi ro, lên kế hoạch giảm thiểu, quản lý chất lượng, có mặt suốt vòng đời từ thu thập yêu cầu tới ra mắt, và sau ra mắt có thể làm evangelist cùng đội sales.",
       "takeaways": [
         "Kiến trúc sư chia hai nhóm: tổng quát (bề rộng) và chuyên sâu (chiều sâu); SA tổng quát phối hợp chuyên gia theo độ phức tạp dự án",
         "SA là cầu nối business và kỹ thuật, có mặt từ trước kickoff tới sau go-live",
         "NFR dễ bị bỏ quên khi đội chỉ lo tính năng; SA phải bảo vệ chúng",
         "8 ràng buộc phụ thuộc lẫn nhau; scope creep là rủi ro lan rộng nhất",
-        "Chọn công nghệ theo tiêu chí rõ ràng; PoC kiểm chứng bằng tập con chức năng quan trọng"
+        "Chọn công nghệ theo tiêu chí rõ ràng; PoC kiểm chứng bằng tập con chức năng quan trọng",
+        "Vòng đời bàn giao là vòng lặp 8 bước; SA sở hữu tài liệu chuẩn, high-level design, tích hợp, giám sát, ưu nhược lựa chọn và yêu cầu tuân thủ",
+        "Kiến trúc agile = giảm chi phí thay đổi + ghép lỏng + tự động hóa, không phải thiết kế qua loa"
       ],
       "apply": [
         "Dùng bộ câu hỏi 8 nhóm NFR (Hình 2.3) làm template cho buổi workshop yêu cầu",
         "Dùng bộ câu hỏi 8 ràng buộc (Hình 2.4) ở buổi kickoff và ghi câu trả lời vào tài liệu kiến trúc",
         "Lập bản đồ stakeholder nội bộ và bên ngoài cho dự án hiện tại",
         "Trong đội nhỏ, xác định rõ ai kiêm vai trò technical architect và ai liên lạc với các vai trò chuyên sâu",
-        "Viết tiêu chí lựa chọn công nghệ trước khi so sánh phương án"
+        "Viết tiêu chí lựa chọn công nghệ trước khi so sánh phương án",
+        "Đưa 8 việc SA sở hữu khi thiết kế (tr. 42) thành checklist cho tài liệu thiết kế của đội",
+        "Viết Definition of Done cho đội theo 5 tiêu chí ở tr. 48 rồi bổ sung tiêu chí NFR (hiệu năng, bảo mật)",
+        "Mỗi sprint demo, kiểm tra cả NFR chứ không chỉ tính năng"
       ],
       "cloud": [],
       "quiz": [
@@ -606,7 +654,10 @@
         "Technical architect chịu trách nhiệm gì về API?",
         "RPO và RTO khác nhau thế nào?",
         "Kể 8 nhóm NFR và một câu hỏi cho mỗi nhóm.",
-        "Vì sao scope creep ảnh hưởng tới mọi ràng buộc khác?"
+        "Vì sao scope creep ảnh hưởng tới mọi ràng buộc khác?",
+        "Bốn giá trị của Agile Manifesto là gì?",
+        "Khi nào waterfall phù hợp hơn agile?",
+        "Kể các tiêu chí Definition of Done mà sách gợi ý."
       ],
       "figures": [
         {
@@ -781,6 +832,59 @@
               ]
             ]
           ]
+        },
+        {
+          "id": "2.5",
+          "title": "Vòng đời bàn giao giải pháp",
+          "kind": "flow",
+          "cycle": true,
+          "items": [
+            "Business Requirement and Vision",
+            "Requirement Analysis and Technical Vision",
+            "Prototyping and Recommendation",
+            "Solution Design",
+            "Development",
+            "Integration and Testing",
+            "Implementation",
+            "Operations and Maintenance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bảng so sánh agile và waterfall (tổng hợp từ tr. 48–49)",
+          "kind": "table",
+          "cols": [
+            "Tiêu chí",
+            "Agile",
+            "Waterfall"
+          ],
+          "rows": [
+            [
+              "Trọng tâm",
+              "Giá trị kinh doanh, cộng tác khách hàng",
+              "Dự án và tài liệu"
+            ],
+            [
+              "Khách hàng tham gia",
+              "Mọi bước, xem demo mỗi sprint",
+              "Chủ yếu ở cuối"
+            ],
+            [
+              "Chu kỳ",
+              "Sprint 1–3 tuần, bản có thể phát hành mỗi sprint",
+              "Dài, sản phẩm cuối mới thấy"
+            ],
+            [
+              "Checkpoint",
+              "Mỗi sprint",
+              "Thưa, khó biết có đúng hạn"
+            ],
+            [
+              "Phù hợp khi",
+              "Thị trường thay đổi, cần ra bản sớm",
+              "Yêu cầu rõ, thứ tự bàn giao cố định"
+            ]
+          ]
         }
       ],
       "highlights": [
@@ -802,7 +906,10 @@
       "errata": [
         "Sách dùng 'RFR (request for response)' cho tài liệu giai đoạn ủ dự án. Thuật ngữ phổ biến là RFI, RFP, RFQ (xem Ch18).",
         "Sách lại viết 'HIPPA'; tên đúng là HIPAA.",
-        "Sách mô tả CI là build và test tự động trước khi merge vào repo trung tâm. Thực tế CI chạy cả trên pull request lẫn sau khi merge vào nhánh chính."
+        "Sách mô tả CI là build và test tự động trước khi merge vào repo trung tâm. Thực tế CI chạy cả trên pull request lẫn sau khi merge vào nhánh chính.",
+        "Tr. 40 dẫn tới 'Figure 4.5' cho vòng đời bàn giao; hình thực tế là Hình 2.5.",
+        "Sách gọi 'sprint retrospect'; thuật ngữ chuẩn của Scrum là sprint retrospective.",
+        "Sách chỉ nêu 4 giá trị của Agile Manifesto; bản gốc còn 12 nguyên tắc đi kèm."
       ]
     },
     {
@@ -834,114 +941,150 @@
             "Server fleet elasticity",
             "Database scaling"
           ],
-          "desc": "Scalability là khả năng tăng năng lực xử lý khi tải tăng; elasticity là tự co giãn theo tải thực tế. Scale-up (máy mạnh hơn) có trần; scale-out (thêm máy) cần hệ thống stateless và phân phối tải.",
+          "desc": "Scalability là khả năng xử lý tải tăng, áp dụng cho nhiều lớp (app server, web, database). Elasticity là co giãn hai chiều: thêm khi cần và bớt để khỏi tốn tiền; với cloud, elasticity đang dần thay cho scalability thuần.",
           "points": [
-            "Capacity dilemma: dự phòng thừa thì lãng phí, thiếu thì sập lúc cao điểm",
-            "Static content: đẩy ra CDN và object storage",
-            "Server fleet: auto-scaling group sau load balancer",
-            "Database: read replica, cache, sharding/partitioning"
+            "Scale ngang: thêm server; ví dụ 2 instance chịu 1.000 req/s, tải lên 2.000 req/s thì tăng lên 4",
+            "Scale dọc: nâng CPU, RAM, storage của cùng một instance; chi phí tăng rất nhanh và có trần; thường dùng cho database quan hệ",
+            "Bài toán capacity: mùa cao điểm có thể gấp 10–20 lần (Black Friday, Cyber Monday, Boxing Day); phần cứng on-prem mất 4–6 tháng mới sẵn sàng",
+            "Auto-scaling theo metric, ví dụ CPU trên 60% thêm 3 server, dưới 30% bớt 2",
+            "SA cân nhắc CDN, load balancer, auto-scaling, cache, object storage, NoSQL, read replica, sharding"
           ],
-          "subs": [],
-          "src": "synth",
-          "pages": "",
+          "subs": [
+            [
+              "Bài toán capacity",
+              "Dự phòng thừa thì hạ tầng nằm không gần cả năm; thiếu thì trải nghiệm kém đúng lúc bán chạy nhất. Cloud cho phép thuê thêm tài nguyên ngay, trong thời gian ngắn, nên SA thiết kế workload co giãn."
+            ],
+            [
+              "Scale kiến trúc 3 tầng (Hình 3.3)",
+              "Kiến trúc thương mại điện tử trên AWS: Route 53 (DNS), CloudFront (CDN), Elastic Load Balancing, EC2 cho web và app trong Auto Scaling group trải trên 2 AZ, RDS với read replica, S3 cho nội dung tĩnh, tất cả trong VPC. Người dùng gọi qua load balancer tới web server; auto-scaling thêm hoặc bớt server ở cả hai tầng theo tải."
+            ],
+            [
+              "Scale nội dung tĩnh",
+              "Ảnh, video sản phẩm làm tầng web nặng về đọc và tốn dung lượng; để trên web server vừa khó scale lưu trữ vừa chậm. Dùng CDN cache ở edge gần người dùng (Akamai, CloudFront, Azure CDN, Google CDN) và object storage như S3 (hoặc custom origin on-prem) để lưu trữ tăng độc lập với compute, rẻ hơn, và phục vụ được cả trang HTML tĩnh."
+            ],
+            [
+              "Co giãn tầng ứng dụng",
+              "Tầng app xử lý nghiệp vụ và nói chuyện với database. Scale ngang mà không xử lý session sẽ làm mất giỏ hàng của người dùng. Bước đầu là tách session khỏi instance, đưa vào lớp riêng như NoSQL key-value (DynamoDB, MongoDB), vốn hợp với dữ liệu bán cấu trúc và scale ngang tốt. Sau đó đặt load balancer phía trước và bật auto-scaling."
+            ],
+            [
+              "Scale database",
+              "Database quan hệ không scale ngang được nếu không sharding và sửa ứng dụng, rất tốn công. Nên giảm tải từ sớm: session ra NoSQL, nội dung tĩnh ra object storage, thêm cache ngoài (Memcached, Redis) cho truy vấn lặp lại; giữ primary cho ghi, đẩy đọc sang read replica (có độ trễ đồng bộ cỡ mili giây). Khi vượt khả năng thì thiết kế lại và chia shard theo partition key; ví dụ theo chữ cái đầu của user_name: A–E vào shard 1, F–I vào shard 2."
+            ]
+          ],
+          "src": "book",
+          "pages": "54–60",
           "pending": ""
         },
         {
           "title": "High availability and resiliency",
           "sub": [],
-          "desc": "High availability là tỷ lệ thời gian hệ thống phục vụ được (ví dụ 99.9% ≈ 8,76 giờ ngừng/năm). Resiliency là khả năng hồi phục sau sự cố. Đạt được bằng cách loại bỏ điểm lỗi đơn và triển khai qua nhiều AZ.",
+          "desc": "Downtime làm mất doanh thu và niềm tin. Mức uptime cần thiết tùy ứng dụng: hệ thống hướng ra ngoài với nhiều người dùng (thương mại điện tử, mạng xã hội) cần gần 100%, còn hệ thống nội bộ (HR, blog) chịu được ngừng ngắn. HA tốn tiền nên phải thiết kế đúng mức, tránh over-architecting.",
           "points": [
-            "99.9% ≈ 43 phút/tháng; 99.99% ≈ 4,3 phút/tháng",
-            "Multi-AZ là mức cơ bản cho production",
-            "Health check + tự thay thế instance lỗi"
+            "Đặt workload ở các vị trí vật lý tách biệt; một nơi sự cố thì bản sao ở nơi khác vẫn chạy",
+            "Hình 3.4: web và app fleet (ECS) trên 2 AZ; load balancer chuyển tải khi AZ 1 mất điện hoặc mạng; database có standby ở AZ 2 đồng bộ liên tục và tự failover",
+            "Resiliency: self-healing, tự hồi phục không cần người can thiệp",
+            "Load balancer theo dõi sức khỏe instance, loại instance hỏng, auto-scaling tạo instance thay thế",
+            "Chủ động thêm instance khi CPU trên 70% hoặc RAM trên 80%",
+            "HA và resiliency cũng giúp tiết kiệm: tải thấp thì bớt server"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "60–62",
           "pending": ""
         },
         {
           "title": "Fault tolerance and redundancy",
           "sub": [],
-          "desc": "Fault tolerance là tiếp tục chạy đúng khi một thành phần hỏng, nhờ redundancy (dư thừa). Khác HA ở chỗ người dùng gần như không nhận ra sự cố.",
+          "desc": "HA là ứng dụng vẫn phục vụ được, có thể với hiệu năng giảm; fault tolerance là giữ nguyên năng lực khi có sự cố. Fault tolerance đầy đủ cần dư thừa nên đắt.",
           "points": [
-            "Redundancy ở mọi lớp: compute, storage, network, nguồn điện",
-            "Active-active cho fault tolerance; active-passive rẻ hơn nhưng có thời gian chuyển",
-            "Chi phí tăng mạnh theo mức chịu lỗi"
+            "Cần 4 server: chia 2+2 ở hai data center, mất một nơi còn 50% năng lực → 100% HA nhưng chỉ 50% FT",
+            "Muốn 100% FT phải nhân đôi: 4+4 (Hình 3.5)",
+            "Thương mại điện tử có thể cần 100% FT vì chậm là mất doanh thu",
+            "Hệ thống bảng lương dùng cuối tháng chịu được chậm một lúc",
+            "Quyết định theo mức độ quan trọng của ứng dụng và người dùng"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "62–64",
           "pending": ""
         },
         {
           "title": "Disaster recovery and business continuity",
           "sub": [],
-          "desc": "Disaster recovery là khôi phục sau thảm họa lớn (mất cả vùng, hỏng dữ liệu). Business continuity rộng hơn: giữ hoạt động kinh doanh, kể cả quy trình và con người. Hai chỉ số: RTO và RPO.",
+          "desc": "Khi cả một vùng sập (mất điện diện rộng, động đất, lũ), doanh nghiệp vẫn phải chạy: cần kế hoạch DR với tài nguyên ở vùng, châu lục hoặc quốc gia khác. Hai chỉ số quyết định: RTO (thời gian ngừng chấp nhận được) và RPO (lượng dữ liệu mất chấp nhận được); giảm hai chỉ số này thì tốn tiền hơn.",
           "points": [
-            "RTO: thời gian tối đa được phép ngừng",
-            "RPO: lượng dữ liệu tối đa được phép mất (tính theo thời gian)",
-            "DR phải được diễn tập định kỳ, không chỉ trên giấy"
+            "Ứng dụng giao dịch chứng khoán không được mất dữ liệu; tín hiệu đường sắt không được ngừng vì liên quan tính mạng",
+            "Hình 3.6: data center chính on-prem ở Ireland, site DR trên AWS (N. Virginia), đồng bộ dữ liệu, Route 53 chuyển hướng; multi-site cho RTO/RPO gần 0",
+            "Bốn chiến lược theo chi phí tăng dần và RTO/RPO giảm dần: backup & restore, pilot light, warm standby, multi-site (xem bảng)",
+            "Tổ chức thường chọn phương án rẻ hơn nhưng phải kiểm thử failover định kỳ, coi đó là checkpoint vận hành"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "64–66",
           "pending": ""
         },
         {
           "title": "Extensibility and reusability",
           "sub": [],
-          "desc": "Extensibility là dễ thêm tính năng mà không phá vỡ cái cũ; reusability là dùng lại thành phần ở nhiều nơi. Đạt được bằng module hóa, API rõ ràng, loose coupling.",
+          "desc": "Doanh nghiệp lớn lên thì vừa phải scale vừa phải thêm tính năng. Thiết kế phải mở rộng được và tái sử dụng được, thường bằng kiến trúc ghép lỏng qua REST hoặc hàng đợi.",
           "points": [
-            "Thiết kế theo interface/contract",
-            "Plugin, event, configuration thay vì sửa lõi",
-            "Thư viện/dịch vụ dùng chung cần owner và versioning"
+            "Hình 3.7: các dịch vụ độc lập (catalog, order, payment, shipping) dùng chung cho app web/mobile và app POS tại cửa hàng",
+            "Đơn tại cửa hàng không cần shipping vì khách nhận tại chỗ; payment service được dùng lại cho cả online và cửa hàng, sau này cho thẻ quà tặng hay dịch vụ ăn uống",
+            "Reward API cho bên thứ ba: giữ chân và thu hút khách bằng ưu đãi",
+            "Ở mức framework API: dùng OOAD (kế thừa, containment) để mở rộng dịch vụ"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "66–67",
           "pending": ""
         },
         {
           "title": "Usability and accessibility",
           "sub": [],
-          "desc": "Usability là dễ dùng, accessibility là dùng được cho mọi người kể cả người khuyết tật. Cả hai ảnh hưởng trực tiếp tới tỷ lệ chấp nhận sản phẩm.",
+          "desc": "Usability là người dùng học được cách điều hướng nhanh, sửa sai nhanh và làm việc hiệu quả; accessibility là ai cũng dùng được, kể cả mạng chậm, thiết bị cũ hay hạn chế thể chất. Sự hài lòng của khách hàng nằm ở giao của hai yếu tố này trong trải nghiệm người dùng (Hình 3.8).",
           "points": [
-            "Tuân thủ WCAG cho ứng dụng web",
-            "Hiệu năng cảm nhận (thời gian phản hồi) là một phần usability",
-            "Hỗ trợ đa ngôn ngữ, đa thiết bị"
+            "Nghiên cứu người dùng trước khi thiết kế: phỏng vấn, khảo sát, lấy phản hồi trên mock giao diện, cùng product owner",
+            "Thành phần accessibility: nhận dạng giọng nói, điều hướng bằng giọng, phóng to màn hình, đọc nội dung",
+            "Localization cho từng vùng (ví dụ tiếng Tây Ban Nha, Quan Thoại, Đức, Hindi, Nhật)",
+            "Có khi phải làm một phiên bản riêng cho mạng chậm hoặc thiết bị yếu",
+            "Sau ra mắt: A/B test với một phần nhỏ traffic, kênh phản hồi liên tục (form, hỗ trợ khách hàng)"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "68–69",
           "pending": ""
         },
         {
           "title": "Portability and interoperability",
           "sub": [],
-          "desc": "Portability là chạy được trên nhiều môi trường; interoperability là trao đổi được với hệ thống khác. Container, chuẩn mở và API chuẩn giúp giảm vendor lock-in.",
+          "desc": "Interoperability là ứng dụng trao đổi được với hệ thống khác qua định dạng hoặc giao thức chuẩn; portability là chạy được ở môi trường khác mà không sửa hoặc sửa rất ít.",
           "points": [
-            "Container + Kubernetes tăng portability",
-            "Chuẩn dữ liệu/giao thức mở: REST, JSON, OpenAPI, SQL",
-            "Đánh đổi: dùng dịch vụ managed độc quyền nhanh hơn nhưng khó chuyển"
+            "Ví dụ chuỗi cung ứng: ERP, quản lý vận tải, hãng vận chuyển, quản lý đơn, kho, nhân lực phải trao đổi trơn tru từ đặt hàng tới giao hàng",
+            "Xác định phụ thuộc hệ thống ngay khi thiết kế; mỗi ngành có chuẩn trao đổi dữ liệu riêng",
+            "JSON hoặc XML; REST và microservices hỗ trợ sẵn cả hai",
+            "Portability: Java chạy trên nhiều hệ điều hành; React Native cho mobile đa nền tảng (iOS, Android)",
+            "Interoperability tăng khả năng mở rộng, portability tăng usability; bỏ qua lúc thiết kế thì chi phí về sau rất lớn"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "69–70",
           "pending": ""
         },
         {
           "title": "Operational excellence and maintainability",
           "sub": [],
-          "desc": "Operational excellence là vận hành, giám sát và cải tiến hệ thống hiệu quả; maintainability là dễ sửa, dễ hiểu, dễ nâng cấp.",
+          "desc": "Vận hành xuất sắc giúp dịch vụ ổn định, ít sự cố và đội hỗ trợ làm việc hiệu quả; khả năng bảo trì đi cùng nó, giảm chi phí và lỗi. SA thiết kế cho vận hành: workload được triển khai, cập nhật và vận hành lâu dài thế nào.",
           "points": [
-            "Infrastructure as Code, CI/CD, runbook",
-            "Logging, metrics, tracing đầy đủ",
-            "Code sạch, tài liệu, giảm nợ kỹ thuật"
+            "Lên kế hoạch logging, giám sát, cảnh báo; tự động hóa cả hạ tầng lẫn thay đổi code để tránh lỗi người",
+            "Đưa phương thức triển khai và chiến lược tự động hóa vào thiết kế để rút ngắn time to market",
+            "Tính cả yếu tố bảo mật và tuân thủ vì quy định thay đổi theo thời gian",
+            "Bảo trì chủ động hoặc bị động; thay đổi nhỏ, có phương án rollback, qua CI/CD; ra mắt bằng A/B hoặc blue-green",
+            "Runbook cho việc thường ngày, playbook cho sự cố, phân tích nguyên nhân gốc sau sự cố",
+            "Mỗi sự cố là cơ hội học và cải tiến"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "70–71",
           "pending": ""
         },
         {
@@ -950,61 +1093,242 @@
             "Authentication & authorization",
             "Web, network, infrastructure, data security"
           ],
-          "desc": "Bảo mật phải có ở mọi lớp: định danh và phân quyền, web, mạng, hạ tầng, dữ liệu. Compliance là đáp ứng chuẩn pháp lý/ngành (PCI DSS, HIPAA, GDPR, ISO 27001).",
+          "desc": "Bảo mật là thuộc tính thiết yếu: vi phạm làm mất niềm tin và uy tín. Chuẩn ngành bắt buộc như PCI (tài chính), HIPAA (y tế), GDPR (EU), SOC; phải tuân thủ luật địa phương. Bảo mật ứng dụng phủ 5 khía cạnh (Hình 3.9).",
           "points": [
-            "Authentication: bạn là ai; Authorization: bạn được làm gì",
-            "Least privilege mặc định",
-            "Mã hóa dữ liệu khi lưu và khi truyền",
-            "Audit log cho mọi thao tác nhạy cảm"
+            "Xác thực và phân quyền: bắt đầu từ quyền tối thiểu rồi mở thêm theo vai trò; nội bộ dùng federation (Active Directory, SAML 2.0, LDAP); ứng dụng đại chúng dùng OAuth 2.0 và OpenID với tài khoản Facebook, Google, Amazon, Twitter; giám sát và audit liên tục",
+            "Web: chống XSS, SQL injection, DDoS; dùng WAF (chặn malware, SQL injection, chặn theo quốc gia hoặc IP xấu), kết hợp WAF với CDN để chống DDoS; có kế hoạch ứng phó sự cố",
+            "Mạng: giảm bề mặt phơi ra internet, đặt sau firewall; web server không ra internet trực tiếp, chỉ load balancer; dùng IDS và IPS",
+            "Hạ tầng: data center riêng thì lo an ninh vật lý; thuê thì nhà cung cấp lo vật lý, mình lo truy cập logic qua firewall",
+            "Dữ liệu: mã hóa khi truyền (SSL/TLS) và khi lưu (đối xứng hoặc bất đối xứng), quản lý khóa bằng HSM hoặc dịch vụ cloud, quyền tối thiểu; phát hiện vi phạm tự động (DevSecOps); audit log mọi giao dịch theo PCI DSS; mã hóa và hạn chế truy cập dữ liệu cá nhân (PII)",
+            "On-prem thì tổ chức tự lo bảo mật và chứng nhận; trên cloud nhà cung cấp lo hạ tầng, khách hàng chia sẻ trách nhiệm phần ứng dụng"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "71–74",
           "pending": ""
         },
         {
           "title": "Cost optimization and budget",
           "sub": [],
-          "desc": "Chi phí là một thuộc tính kiến trúc ngang hàng các thuộc tính khác. Mọi quyết định (HA, hiệu năng, DR) đều có giá; SA phải cân bằng với ngân sách.",
+          "desc": "Mọi giải pháp đều bị giới hạn bởi ngân sách và nhà đầu tư muốn ROI tối đa. Tối ưu chi phí là việc liên tục từ lúc làm pilot tới triển khai và ra mắt; tiết kiệm luôn có đánh đổi với tốc độ bàn giao và hiệu năng.",
           "points": [
-            "Ước lượng chi phí cho từng phương án",
-            "Gắn tag tài nguyên để theo dõi",
-            "Chọn mức HA/DR theo giá trị kinh doanh thật"
+            "Chi phí đội lên do cấp thừa tài nguyên và bỏ sót chi phí mua sắm; tránh tài nguyên dùng dưới mức",
+            "Tự động phát hiện tài nguyên ma (môi trường dev/test bị bỏ quên); kiểm kê IT tự động vào một database trung tâm",
+            "Đánh giá build và mua: dùng công cụ bên thứ ba khi thiếu chuyên môn và tự xây đắt (ví dụ phân tích log, BI); tính cả độ dễ học và độ phức tạp triển khai",
+            "So CapEx và OpEx: data center cần vốn lớn trả trước; chọn public, private, multi-cloud hoặc hybrid",
+            "Tự động hóa cảnh báo theo mức tiêu ngân sách; phân bổ chi phí theo đơn vị và workload; tối ưu dần theo dữ liệu lịch sử"
           ],
           "subs": [],
-          "src": "synth",
-          "pages": "",
+          "src": "book",
+          "pages": "74–75",
           "pending": ""
         }
       ],
       "part": "P2",
       "file": "chapters/ch03-attributes-of-the-solution-architecture.md",
-      "status": "synth",
-      "pages_read": "",
-      "intro": "",
+      "status": "read",
+      "pages_read": "53–76",
+      "intro": "Một thiết kế có thể ảnh hưởng nhiều dự án trong tổ chức, nên SA phải đánh giá kỹ và cân bằng các thuộc tính kiến trúc. Các thuộc tính này chính là yêu cầu phi chức năng (NFR); chương trình bày từng thuộc tính, quan hệ giữa chúng và cách chúng cùng tồn tại trong một thiết kế. Ví dụ xuyên suốt là một website thương mại điện tử trên AWS.",
       "takeaways": [
-        "Các thuộc tính chất lượng luôn đánh đổi lẫn nhau — không tối đa tất cả",
-        "HA ≠ fault tolerance ≠ DR: ba mức bảo vệ khác nhau",
-        "RTO/RPO là ngôn ngữ chung với business khi bàn về DR"
+        "Thuộc tính kiến trúc chính là NFR; chúng ảnh hưởng lẫn nhau và đều có giá, nên phải cân bằng",
+        "Scale ngang rẻ và linh hoạt hơn scale dọc; elasticity nghĩa là co cả hai chiều",
+        "Scale từng lớp: CDN + object storage cho nội dung tĩnh, tách session để tầng app stateless, read replica + cache + sharding cho database",
+        "100% HA vẫn có thể chỉ 50% FT; DR chọn theo RTO/RPO và chi phí, và phải diễn tập",
+        "Bảo mật phủ 5 lớp; chi phí là quyết định liên tục (tài nguyên ma, build hay mua, CapEx hay OpEx)"
       ],
       "apply": [
-        "Lập bảng quality attribute: mục tiêu có số đo + cách kiểm chứng",
-        "Xác định RTO/RPO cho từng hệ thống theo mức độ quan trọng",
-        "Rà điểm lỗi đơn (SPOF) trong kiến trúc hiện tại"
+        "Ghi rõ mức HA và FT của hệ thống hiện tại: mất một AZ thì còn bao nhiêu phần trăm năng lực",
+        "Đưa session ra Redis hoặc DynamoDB trước khi bật auto-scaling cho tầng app",
+        "Đặt ngưỡng auto-scaling cụ thể (thêm khi CPU cao, bớt khi thấp) và kiểm tra trong load test",
+        "Gán RTO/RPO và chọn 1 trong 4 chiến lược DR cho từng hệ thống; lên lịch diễn tập failover",
+        "Quét tài nguyên ma định kỳ ở môi trường dev/test"
       ],
       "cloud": [
-        "Auto Scaling, Elastic Load Balancing",
-        "CloudFront (CDN), S3",
-        "RDS Multi-AZ, Aurora replicas",
-        "AWS Backup"
+        "Amazon EC2, Auto Scaling, Elastic Load Balancing",
+        "Route 53, CloudFront, S3",
+        "RDS/Aurora (read replica, Multi-AZ), DynamoDB",
+        "Amazon ECS, ElastiCache (Redis/Memcached)",
+        "AWS WAF, KMS/CloudHSM"
       ],
       "quiz": [
-        "99.95% availability tương ứng bao nhiêu phút ngừng mỗi tháng?",
-        "Vì sao scale-out đòi hỏi ứng dụng stateless?"
+        "4 server chia đều 2 AZ thì HA và FT là bao nhiêu? Muốn 100% FT cần gì?",
+        "Vì sao phải tách session trước khi scale ngang tầng app?",
+        "Pilot light khác warm standby ở điểm nào?",
+        "Khi nào scale dọc database, khi nào phải shard?",
+        "Ứng dụng nội bộ và ứng dụng đại chúng nên dùng cơ chế xác thực nào?"
       ],
-      "figures": [],
+      "figures": [
+        {
+          "id": "3.1–3.2",
+          "title": "Scale ngang và scale dọc",
+          "kind": "table",
+          "cols": [
+            "",
+            "Scale ngang (horizontal)",
+            "Scale dọc (vertical)"
+          ],
+          "rows": [
+            [
+              "Cách làm",
+              "Thêm server",
+              "Nâng CPU, RAM, storage của cùng server"
+            ],
+            [
+              "Ví dụ trong sách",
+              "2 → 4 instance khi tải từ 1.000 lên 2.000 req/s",
+              "Đổi sang instance lớn hơn"
+            ],
+            [
+              "Chi phí",
+              "Compute ngày càng rẻ",
+              "Tăng rất nhanh theo cấu hình"
+            ],
+            [
+              "Giới hạn",
+              "Cần ứng dụng stateless, xử lý session",
+              "Có trần của một máy"
+            ],
+            [
+              "Hay dùng cho",
+              "Tầng web và ứng dụng",
+              "Database quan hệ (trước khi phải shard)"
+            ]
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Scale kiến trúc 3 tầng trên AWS",
+          "kind": "flow",
+          "cycle": false,
+          "items": [
+            "Route 53 (DNS)",
+            "CloudFront (CDN) + S3 (nội dung tĩnh)",
+            "Elastic Load Balancing",
+            "Auto Scaling: web fleet (EC2, 2 AZ)",
+            "Auto Scaling: app fleet (EC2, 2 AZ)",
+            "RDS primary + read replica"
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "HA và fault tolerance (cần 4 server cho đủ tải)",
+          "kind": "table",
+          "cols": [
+            "Cấu hình",
+            "AZ 1",
+            "AZ 2",
+            "Mất 1 AZ còn",
+            "HA",
+            "FT"
+          ],
+          "rows": [
+            [
+              "Tối thiểu",
+              "2",
+              "2",
+              "2/4 server (50%)",
+              "100%",
+              "50%"
+            ],
+            [
+              "Dư thừa đủ",
+              "4",
+              "4",
+              "4/4 server (100%)",
+              "100%",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bảng bốn chiến lược khôi phục thảm họa (tổng hợp từ tr. 65–66)",
+          "kind": "table",
+          "cols": [
+            "Chiến lược",
+            "Ở site DR",
+            "Khi có thảm họa",
+            "Chi phí",
+            "RTO/RPO"
+          ],
+          "rows": [
+            [
+              "Backup & restore",
+              "Machine image và snapshot database",
+              "Dựng lại từ backup",
+              "Thấp nhất",
+              "Lớn nhất"
+            ],
+            [
+              "Pilot light",
+              "Image sẵn; database nhỏ đồng bộ liên tục; dịch vụ thiết yếu (AD) chạy nhỏ",
+              "Bật server từ image, nâng cấu hình database",
+              "Cao hơn",
+              "Thấp hơn"
+            ],
+            [
+              "Warm standby",
+              "Toàn bộ app server và database chạy ở công suất thấp, đồng bộ",
+              "Scale up tất cả",
+              "Cao hơn nữa",
+              "Thấp hơn nữa"
+            ],
+            [
+              "Multi-site",
+              "Bản sao đủ công suất, đang phục vụ traffic",
+              "Chuyển toàn bộ traffic",
+              "Cao nhất",
+              "Gần 0"
+            ]
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "Kiến trúc API mở rộng được (thương mại điện tử)",
+          "kind": "groups",
+          "groups": [
+            [
+              "Kênh",
+              [
+                "Web and Browser App",
+                "Store Point of Sale App"
+              ]
+            ],
+            [
+              "Dịch vụ",
+              [
+                "Product Catalog Service → Inventory DB",
+                "Order Service → Order DB",
+                "Payment Service → Payment DB",
+                "Shipping Service",
+                "Reward API (bên thứ ba)"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "3.9",
+          "title": "Các khía cạnh bảo mật trong thiết kế",
+          "kind": "mindmap",
+          "center": "Application Security",
+          "items": [
+            "Authentication & Authorization",
+            "Web Security",
+            "Network Security",
+            "Infrastructure Security",
+            "Data Security"
+          ]
+        }
+      ],
       "highlights": [],
-      "errata": []
+      "errata": [
+        "Sách viết 'Amazon Elastic Cloud Compute'; tên đúng là Amazon Elastic Compute Cloud (EC2).",
+        "Sách nói RDS hỗ trợ tối đa 6 read replica. Từ tháng 10/2022, RDS for MySQL, MariaDB và PostgreSQL hỗ trợ tới 15 read replica mỗi instance (gồm tối đa 5 replica khác vùng); hạn mức hiện tại là 15 replica cho mỗi primary.",
+        "Ví dụ sharding theo chữ cái đầu của tên dễ lệch tải vì một số chữ cái phổ biến hơn nhiều; thực tế thường dùng hash của khóa hoặc chia khoảng có cân bằng lại.",
+        "Sách gọi 'Backup and Store' và 'Pilot Lite'; thuật ngữ phổ biến (và cách mục lục Ch9 dùng) là Backup and Restore, Pilot Light.",
+        "Sách hẹn chi tiết các kế hoạch DR ở Ch12, nhưng theo mục lục, phần RTO/RPO và lập kế hoạch DR nằm ở Ch9.",
+        "Sách viết 'matrix-like CPU utilization'; ý đúng là metric (chỉ số) như mức dùng CPU."
+      ]
     },
     {
       "n": 4,
@@ -1203,9 +1527,9 @@
       ],
       "part": "P2",
       "file": "chapters/ch04-principles-of-solution-architecture-design.md",
-      "status": "synth",
-      "pages_read": "",
-      "intro": "",
+      "status": "partial",
+      "pages_read": "77",
+      "intro": "Chương 3 nêu các thuộc tính mà thiết kế phải có; chương này trình bày các nguyên tắc thiết kế giúp đưa những thuộc tính đó vào giải pháp. Đây là những nguyên tắc quan trọng và phổ biến nhất; tùy độ phức tạp sản phẩm và lĩnh vực còn có thêm. Các nguyên tắc này sẽ được dùng để dựng các design pattern ở Ch6. (Mới có ảnh trang mở đầu; nội dung từng mục bên dưới vẫn là tổng hợp.)",
       "takeaways": [
         "Thiết kế giả định lỗi sẽ xảy ra",
         "Thay thế thay vì sửa (immutable)",

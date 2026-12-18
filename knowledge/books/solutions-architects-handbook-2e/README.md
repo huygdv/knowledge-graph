@@ -12,7 +12,7 @@ format: print (bản giấy)
 domain: software-architecture
 tags: [solution-architecture, cloud, aws, system-design, career]
 status: reading
-chapters_from_book: 2/19
+chapters_read: 3/19
 ---
 
 # Solutions Architect's Handbook — Second Edition
@@ -62,9 +62,9 @@ mindmap
 | # | Chương | Tiếng Việt | Phần | Trang | Ghi chú |
 |---|---|---|---|---|---|
 | 1 | [[chapters/ch01-the-meaning-of-solution-architecture\|The Meaning of Solution Architecture]] | Ý nghĩa của kiến trúc giải pháp | P1 | 1–20 | Đã có ghi chú từ sách |
-| 2 | [[chapters/ch02-solution-architects-in-an-organization\|Solution Architects in an Organization]] | Solution Architect trong tổ chức | P1 | 21–53 | Ghi chú từ sách một phần |
-| 3 | [[chapters/ch03-attributes-of-the-solution-architecture\|Attributes of the Solution Architecture]] | Các thuộc tính của kiến trúc giải pháp | P2 | 53–77 | Tổng hợp theo mục lục |
-| 4 | [[chapters/ch04-principles-of-solution-architecture-design\|Principles of Solution Architecture Design]] | Nguyên tắc thiết kế kiến trúc | P2 | 77–103 | Tổng hợp theo mục lục |
+| 2 | [[chapters/ch02-solution-architects-in-an-organization\|Solution Architects in an Organization]] | Solution Architect trong tổ chức | P1 | 21–53 | Đã có ghi chú từ sách |
+| 3 | [[chapters/ch03-attributes-of-the-solution-architecture\|Attributes of the Solution Architecture]] | Các thuộc tính của kiến trúc giải pháp | P2 | 53–77 | Đã có ghi chú từ sách |
+| 4 | [[chapters/ch04-principles-of-solution-architecture-design\|Principles of Solution Architecture Design]] | Nguyên tắc thiết kế kiến trúc | P2 | 77–103 | Ghi chú từ sách một phần |
 | 5 | [[chapters/ch05-cloud-migration-and-hybrid-cloud-architecture-design\|Cloud Migration and Hybrid Cloud Architecture Design]] | Di chuyển lên cloud & kiến trúc hybrid | P3 | 103–145 | Tổng hợp theo mục lục |
 | 6 | [[chapters/ch06-solution-architecture-design-patterns\|Solution Architecture Design Patterns]] | Các mẫu thiết kế kiến trúc | P3 | 145–199 | Tổng hợp theo mục lục |
 | 7 | [[chapters/ch07-performance-considerations\|Performance Considerations]] | Hiệu năng | P4 | 199–229 | Tổng hợp theo mục lục |
@@ -272,4 +272,4 @@ graph LR
 
 
 ## Mở trên canvas
-File `solutions-architects-handbook-2e.kg.json` là Knowledge Pack v1.0 (169 node, 200 cạnh): sách → 6 phần → 19 chương → mục chính (mỗi mục có giải thích và ý chính) → khái niệm từ sách ở Ch1–2 (vai trò kiến trúc sư, NFR, ràng buộc, mô hình cloud). Có 17 cạnh `relates_to` giữa các chương và 15 cạnh từ khái niệm tới chương đào sâu chủ đề đó (phần lớn theo chỗ sách trỏ tới). Import qua Workspace → Manage packs → Import pack.
+File `solutions-architects-handbook-2e.kg.json` là Knowledge Pack v1.0 (189 node, 235 cạnh): sách → 6 phần → 19 chương → mục chính (mỗi mục có giải thích và ý chính) → 41 khái niệm từ sách ở Ch1–3 (vai trò kiến trúc sư, NFR, ràng buộc, mô hình cloud, agile, các thuộc tính kiến trúc, chiến lược DR). Có 17 cạnh `relates_to` giữa các chương và 30 cạnh từ khái niệm tới chương đào sâu chủ đề đó (phần lớn theo chỗ sách trỏ tới). Import qua Workspace → Manage packs → Import pack.

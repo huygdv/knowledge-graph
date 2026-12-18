@@ -8,16 +8,17 @@ part: P2 - Attributes & Principles
 pages: 77-103
 tags: [solution-architecture, predictive-reactive-scaling, immutable-infrastructure, canary, loose-coupling, mvp, automation]
 related: [ch06, ch12]
-status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
+status: partial   # ghi chú từ sách tr. 77, phần còn lại là tổng hợp
+pages_read: 77
 ---
 
 # Ch4. Principles of Solution Architecture Design
 *Nguyên tắc thiết kế kiến trúc* · trang 77–103 · Thuộc tính & nguyên tắc thiết kế
 
-> **Tổng hợp theo mục lục**.
+> **Ghi chú từ sách một phần** (tr. 77).
 
 ## Tóm tắt
-Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi.
+Chương 3 nêu các thuộc tính mà thiết kế phải có; chương này trình bày các nguyên tắc thiết kế giúp đưa những thuộc tính đó vào giải pháp. Đây là những nguyên tắc quan trọng và phổ biến nhất; tùy độ phức tạp sản phẩm và lĩnh vực còn có thêm. Các nguyên tắc này sẽ được dùng để dựng các design pattern ở Ch6. (Mới có ảnh trang mở đầu; nội dung từng mục bên dưới vẫn là tổng hợp.)
 
 ## Khái niệm chính
 `predictive/reactive scaling`, `immutable infrastructure`, `canary`, `loose coupling`, `MVP`, `automation`

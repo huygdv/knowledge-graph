@@ -186,10 +186,10 @@
         "id": "capability.sah2e.ch02",
         "kind": "capability",
         "title": "Ch2. Solution Architects in an Organization",
-        "summary": "Solution Architect trong tổ chức (tr. 21–53). [Ghi chú từ sách một phần, tr. 21–39] SA hiểu nhu cầu và mục tiêu của tổ chức với tư cách một thành viên của đội; bên liên quan, quy trình, các nhóm và ban lãnh đạo đều định hình vai trò này. Ban điều hành dựa vào kinh nghiệm và quyết định của SA để hiểu tầm nhìn kỹ thuật. SA còn phải đánh giá rủi ro, lên kế hoạch giảm thiểu, quản lý chất lượng, có mặt suốt vòng đời từ thu thập yêu cầu tới ra mắt, và sau ra mắt có thể làm evangelist cùng đội sales. Cần nhớ: Kiến trúc sư chia hai nhóm: tổng quát (bề rộng) và chuyên sâu (chiều sâu); SA tổng quát phối hợp chuyên gia theo độ phức tạp dự án; SA là cầu nối business và kỹ thuật, có mặt từ trước kickoff tới sau go-live; NFR dễ bị bỏ quên khi đội chỉ lo tính năng; SA phải bảo vệ chúng; 8 ràng buộc phụ thuộc lẫn nhau; scope creep là rủi ro lan rộng nhất; Chọn công nghệ theo tiêu chí rõ ràng; PoC kiểm chứng bằng tập con chức năng quan trọng.",
+        "summary": "Solution Architect trong tổ chức (tr. 21–53). [Đã có ghi chú từ sách, tr. 21–51] SA hiểu nhu cầu và mục tiêu của tổ chức với tư cách một thành viên của đội; bên liên quan, quy trình, các nhóm và ban lãnh đạo đều định hình vai trò này. Ban điều hành dựa vào kinh nghiệm và quyết định của SA để hiểu tầm nhìn kỹ thuật. SA còn phải đánh giá rủi ro, lên kế hoạch giảm thiểu, quản lý chất lượng, có mặt suốt vòng đời từ thu thập yêu cầu tới ra mắt, và sau ra mắt có thể làm evangelist cùng đội sales. Cần nhớ: Kiến trúc sư chia hai nhóm: tổng quát (bề rộng) và chuyên sâu (chiều sâu); SA tổng quát phối hợp chuyên gia theo độ phức tạp dự án; SA là cầu nối business và kỹ thuật, có mặt từ trước kickoff tới sau go-live; NFR dễ bị bỏ quên khi đội chỉ lo tính năng; SA phải bảo vệ chúng; 8 ràng buộc phụ thuộc lẫn nhau; scope creep là rủi ro lan rộng nhất; Chọn công nghệ theo tiêu chí rõ ràng; PoC kiểm chứng bằng tập con chức năng quan trọng; Vòng đời bàn giao là vòng lặp 8 bước; SA sở hữu tài liệu chuẩn, high-level design, tích hợp, giám sát, ưu nhược lựa chọn và yêu cầu tuân thủ; Kiến trúc agile = giảm chi phí thay đổi + ghép lỏng + tự động hóa, không phải thiết kế qua loa.",
         "tags": [
           "chapter",
-          "status-partial",
+          "status-read",
           "enterprise-solution-technical-cloud-architect",
           "specialist-architect",
           "stakeholder",
@@ -211,20 +211,20 @@
         "id": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities",
         "kind": "concept",
         "title": "Understanding a solution architect's responsibilities",
-        "summary": "[Từ sách (một phần), tr. 32–39] SA là lãnh đạo kỹ thuật trong vai trò tiếp xúc khách hàng; nhiệm vụ chính là biến tầm nhìn kinh doanh thành giải pháp kỹ thuật và làm cầu nối giữa business và kỹ thuật. Ở công ty tư vấn, SA thường gắn với một dự án và khách hàng; ở công ty sản phẩm, SA làm với nhiều khách hàng để hướng dẫn và review thiết kế. Ý chính: Trước kickoff: cùng business chuẩn bị và đánh giá tài liệu đề xuất (sách gọi là RFR – request for response); Sau kickoff: phân tích tính khả thi, định nghĩa NFR, hiểu ràng buộc, chọn công nghệ qua PoC; Trong phát triển: kèm cặp đội, điều chỉnh theo nhu cầu kỹ thuật và kinh doanh; Sau ra mắt: kiểm tra ứng dụng đạt NFR, xác định vòng lặp tiếp theo từ phản hồi người dùng; Mô hình trách nhiệm (Hình 2.2) gồm 8 nhóm việc. Chi tiết: Phân tích yêu cầu người dùng: Yêu cầu kinh doanh là trung tâm và lúc đầu thường còn thô. Nên có SA tham gia ngay khi viết tài liệu yêu cầu để tiết kiệm công sức. Phân tích yêu cầu là kỹ năng then chốt: SA cần kỹ năng của business analyst, hiểu miền nghiệp vụ, làm việc với product manager và giúp phát hiện yêu cầu ẩn mà người không làm kỹ thuật bỏ sót. Định nghĩa yêu cầu phi chức năng: NFR không hiện ra trực tiếp nhưng thiếu chúng thì trải nghiệm và kinh doanh bị ảnh hưởng. Hình 2.3 có 8 nhóm: hiệu năng, bảo mật và tuân thủ, khả năng khôi phục, khả năng bảo trì, độ tin cậy, tính sẵn sàng, scalability, usability; mỗi nhóm đi kèm câu hỏi cụ thể (xem mục Hình). Dự án có thể có NFR riêng, ví dụ độ rõ giọng cho call center. NFR dễ bị trôi khi đội chỉ lo tính năng; SA phải truyền đạt tầm quan trọng của NFR và đảm bảo chúng được hiện thực. Làm việc với các bên liên quan: Stakeholder là bất kỳ ai có lợi ích trực tiếp hay gián tiếp: nội bộ (đội dự án, nhà tài trợ, nhân viên, lãnh đạo) và bên ngoài (khách hàng, nhà cung cấp, đối tác, cổ đông, kiểm toán, cơ quan nhà nước). Mỗi bên hiểu cùng vấn đề theo ngữ cảnh riêng (developer nhìn theo mã, kiểm toán nhìn theo tuân thủ). SA cần kỹ năng giao tiếp và đàm phán, lấp khoảng cách giữa business (nhìn tính năng) và đội kỹ thuật (nghiêng về phi chức năng), vì khoảng cách này thường là nguyên nhân thất bại. Xử lý ràng buộc kiến trúc: Tám ràng buộc ở Hình 2.4 (chi phí, chất lượng, thời gian, phạm vi, công nghệ, rủi ro, nguồn lực, tuân thủ) phụ thuộc lẫn nhau: nhấn mạnh một cái sẽ đẩy cái khác lên. Ví dụ: cắt nguồn lực để tiết kiệm làm chậm tiến độ; ép lịch với ít người làm giảm chất lượng, kéo theo chi phí sửa lỗi. Scope creep là tình huống khó nhất vì ảnh hưởng mọi ràng buộc; kiểm soát được nó giúp giao đúng hạn. Có thể có ràng buộc riêng như nơi lưu trữ dữ liệu theo luật quốc gia. Lựa chọn công nghệ: Phần phức tạp nhất của vai trò. SA cần bề rộng lẫn chiều sâu kiến thức; đặt tiêu chí lựa chọn dựa trên yêu cầu chức năng và NFR, xét khả năng tích hợp với framework và API, hiệu năng, bảo mật. Công nghệ được chọn phải đáp ứng hiện tại và mở rộng được cho tương lai. Làm PoC và prototype (một phần): Phần thú vị nhất của vai trò. PoC đánh giá các stack bằng một tập con chức năng quan trọng để quyết định công nghệ; vòng đời ngắn, chỉ chuyên gia trong đội hoặc tổ chức review. Phần còn lại của mục này ở tr. 40 trở đi, chưa có ảnh. Chưa có ảnh tr. 40–43: phần còn lại của PoC/prototype, thiết kế và đồng hành tới bàn giao, vận hành sau ra mắt, vai trò technology evangelist.",
+        "summary": "[Từ sách, tr. 32–43] SA là lãnh đạo kỹ thuật trong vai trò tiếp xúc khách hàng; nhiệm vụ chính là biến tầm nhìn kinh doanh thành giải pháp kỹ thuật và làm cầu nối giữa business và kỹ thuật. Ở công ty tư vấn, SA thường gắn với một dự án và khách hàng; ở công ty sản phẩm, SA làm với nhiều khách hàng để hướng dẫn và review thiết kế. Ý chính: Trước kickoff: cùng business chuẩn bị và đánh giá tài liệu đề xuất (sách gọi là RFR – request for response); Sau kickoff: phân tích tính khả thi, định nghĩa NFR, hiểu ràng buộc, chọn công nghệ qua PoC; Trong phát triển: kèm cặp đội, điều chỉnh theo nhu cầu kỹ thuật và kinh doanh; Sau ra mắt: kiểm tra ứng dụng đạt NFR, xác định vòng lặp tiếp theo từ phản hồi người dùng; Mô hình trách nhiệm (Hình 2.2) gồm 8 nhóm việc; Vòng đời bàn giao 8 bước (Hình 2.5) là vòng lặp: phản hồi sau go-live sinh yêu cầu mới; Sau ra mắt: scale, HA, chạy DR theo RTO/RPO, điều chỉnh NFR theo hành vi người dùng. Chi tiết: Phân tích yêu cầu người dùng: Yêu cầu kinh doanh là trung tâm và lúc đầu thường còn thô. Nên có SA tham gia ngay khi viết tài liệu yêu cầu để tiết kiệm công sức. Phân tích yêu cầu là kỹ năng then chốt: SA cần kỹ năng của business analyst, hiểu miền nghiệp vụ, làm việc với product manager và giúp phát hiện yêu cầu ẩn mà người không làm kỹ thuật bỏ sót. Định nghĩa yêu cầu phi chức năng: NFR không hiện ra trực tiếp nhưng thiếu chúng thì trải nghiệm và kinh doanh bị ảnh hưởng. Hình 2.3 có 8 nhóm: hiệu năng, bảo mật và tuân thủ, khả năng khôi phục, khả năng bảo trì, độ tin cậy, tính sẵn sàng, scalability, usability; mỗi nhóm đi kèm câu hỏi cụ thể (xem mục Hình). Dự án có thể có NFR riêng, ví dụ độ rõ giọng cho call center. NFR dễ bị trôi khi đội chỉ lo tính năng; SA phải truyền đạt tầm quan trọng của NFR và đảm bảo chúng được hiện thực. Làm việc với các bên liên quan: Stakeholder là bất kỳ ai có lợi ích trực tiếp hay gián tiếp: nội bộ (đội dự án, nhà tài trợ, nhân viên, lãnh đạo) và bên ngoài (khách hàng, nhà cung cấp, đối tác, cổ đông, kiểm toán, cơ quan nhà nước). Mỗi bên hiểu cùng vấn đề theo ngữ cảnh riêng (developer nhìn theo mã, kiểm toán nhìn theo tuân thủ). SA cần kỹ năng giao tiếp và đàm phán, lấp khoảng cách giữa business (nhìn tính năng) và đội kỹ thuật (nghiêng về phi chức năng), vì khoảng cách này thường là nguyên nhân thất bại. Xử lý ràng buộc kiến trúc: Tám ràng buộc ở Hình 2.4 (chi phí, chất lượng, thời gian, phạm vi, công nghệ, rủi ro, nguồn lực, tuân thủ) phụ thuộc lẫn nhau: nhấn mạnh một cái sẽ đẩy cái khác lên. Ví dụ: cắt nguồn lực để tiết kiệm làm chậm tiến độ; ép lịch với ít người làm giảm chất lượng, kéo theo chi phí sửa lỗi. Scope creep là tình huống khó nhất vì ảnh hưởng mọi ràng buộc; kiểm soát được nó giúp giao đúng hạn. Có thể có ràng buộc riêng như nơi lưu trữ dữ liệu theo luật quốc gia. Lựa chọn công nghệ: Phần phức tạp nhất của vai trò. SA cần bề rộng lẫn chiều sâu kiến thức; đặt tiêu chí lựa chọn dựa trên yêu cầu chức năng và NFR, xét khả năng tích hợp với framework và API, hiệu năng, bảo mật. Công nghệ được chọn phải đáp ứng hiện tại và mở rộng được cho tương lai. Làm PoC và prototype: Phần thú vị nhất của vai trò. PoC đánh giá các stack bằng một tập con chức năng quan trọng để quyết định công nghệ; vòng đời ngắn, chỉ chuyên gia nội bộ review. Sau PoC, SA có thể làm prototype trên stack đã chọn để trình diễn cho khách hàng và xin ngân sách. Cả hai còn xa mới tới mức production-ready vì chức năng hạn chế. Thiết kế và đồng hành tới bàn giao: Thiết kế dựa trên yêu cầu chức năng, NFR, ràng buộc và công nghệ đã chọn; trong agile đây là vòng lặp vì yêu cầu thay đổi. Thiết kế phải bền với tương lai: tải tăng 10 lần vẫn scale được mà không đổi lớn kiến trúc; công nghệ mới (ML, blockchain) vẫn gắn thêm được, ví dụ thêm gợi ý sản phẩm bằng AI trên dữ liệu thương mại điện tử sẵn có. Tránh thay đổi yêu cầu quá đột ngột, có kế hoạch giảm rủi ro. Ví dụ thiết kế bền: microservices ghép lỏng qua REST API. SA đi cùng mọi giai đoạn của vòng đời bàn giao (Hình 2.5) và sở hữu chính 8 việc: tài liệu chuẩn giải pháp, thiết kế high-level, tích hợp liên hệ thống, phân giai đoạn, cách triển khai, cách giám sát và cảnh báo, ưu nhược của từng lựa chọn, yêu cầu audit và tuân thủ. Ngoài ra hỗ trợ PM ước lượng nguồn lực, chi phí, mốc, kế hoạch phát hành và hỗ trợ. Đảm bảo vận hành sau ra mắt: Biết cách scale khi người dùng tăng và giữ HA mà không ảnh hưởng trải nghiệm. Khi có sự cố, hướng dẫn đội hạ tầng, hỗ trợ IT, triển khai chạy kế hoạch DR và đáp ứng RPO (lượng dữ liệu được phép mất, ví dụ 15 phút dữ liệu) và RTO (thời gian để chạy lại). Khi chậm do tải tăng: scale ngang để gỡ nút cổ chai ứng dụng, scale dọc cho nút cổ chai database. Điều chỉnh NFR theo hành vi người dùng thực tế, ví dụ người dùng rời trang nếu tải quá 3 giây. Làm technology evangelist: Phần hào hứng nhất: tăng mức áp dụng sản phẩm qua diễn đàn công khai, blog về cách triển khai, workshop trình diễn lợi ích. Tạo sự ủng hộ rộng và góp phần lập chuẩn; cần đam mê công nghệ, nói trước công chúng và viết tốt.",
         "tags": [
           "ch02",
-          "src-partial"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
         "kind": "concept",
         "title": "Solution architects in an agile organization",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Trong tổ chức agile, kiến trúc tiến hóa dần thay vì thiết kế toàn bộ trước (big design up front). SA tham gia các nghi thức Scrum, giữ 'đường ray' kiến trúc và để đội tự quyết trong phạm vi đó. Ý chính: Agile manifesto: cá nhân & tương tác, phần mềm chạy được, hợp tác khách hàng, đáp ứng thay đổi; Scrum: sprint planning, daily, review, retrospective; Waterfall phù hợp khi yêu cầu cố định và chi phí thay đổi rất cao; Agile architecture: quyết định ở 'thời điểm có trách nhiệm cuối cùng', ghi lại bằng ADR.",
+        "summary": "[Từ sách, tr. 43–50] Trong thị trường cạnh tranh, tổ chức phải đổi nhanh và giao kết quả sớm; điều đó chỉ khả thi khi mọi bộ phận, kể cả kiến trúc, đều linh hoạt. SA cần tư duy agile và cách bàn giao nhanh bằng việc làm việc liên tục với các bên. Ý chính: Agile làm việc theo timebox, chu kỳ ngắn, lặp dần thay vì giao cả sản phẩm một lần; Khách hàng và các bên tham gia mọi giai đoạn; phản hồi được đưa ngay vào yêu cầu; Phá tư duy silo, cả đội hướng một mục tiêu; công cụ phổ biến: JIRA, VersionOne, Rally; Kiến trúc agile: lặp tái kiến trúc theo nguyên tắc inspect and adapt, không phải nộp toàn bộ thiết kế ngay. Chi tiết: Vì sao cần agile: Doanh nghiệp hướng khách hàng lấy phản hồi thường xuyên để mở rộng tập người dùng, trong khi mọi thứ đều ưu tiên cao. Ban lãnh đạo bỏ vốn cần minh bạch về ngân sách và tiến độ; SA lấy niềm tin bằng cách cho thấy sản phẩm tăng dần qua từng bản demo, với phát triển và kiểm thử trong cùng một chu kỳ. Bốn giá trị của Agile Manifesto: Con người và tương tác hơn quy trình và công cụ (công cụ hỗ trợ, nhưng việc giao dự án dựa vào con người và sự cộng tác). Phần mềm chạy được hơn tài liệu đầy đủ (vẫn cần tài liệu, nhưng chỉ phần thiết yếu cho việc giao liên tục). Cộng tác với khách hàng hơn đàm phán hợp đồng (hợp đồng trọn gói hay theo giờ trước đây để khách đứng ngoài, tới lúc ra mắt thì thị trường đã đổi). Đáp ứng thay đổi hơn bám kế hoạch (sprint 1–3 tuần, thay đổi được nhận và thể hiện ở buổi demo). Quy trình và vai trò Scrum: Sprint thường 2 tuần (1–3 tuần): phân tích, phát triển, kiểm thử và giao một tính năng chạy được. Yêu cầu viết thành user story theo persona khách hàng. Scrum team gồm product owner, Scrum Master và đội phát triển (analyst, technical architect, kỹ sư, tester, kỹ sư triển khai). Scrum Master điều phối nghi thức, gỡ vướng và phối hợp với SA cho các trở ngại kỹ thuật. Product owner là người của business đại diện khách hàng, đặt ưu tiên; SA giữ tầm nhìn business khớp với góc nhìn kỹ thuật. Đội phát triển là đội đa chức năng, giao tăng dần. Nghi thức Scrum: Backlog grooming: PO, SA và business thảo luận, ưu tiên story và thống nhất phạm vi sprint. Sprint planning: Scrum Master giao story đã grooming theo năng lực đội. Daily standup: khoảng 15 phút, nêu việc hôm qua, kế hoạch hôm nay, vướng mắc; là kênh SA làm việc với đội. Sprint demo: các bên xem kết quả, chấp nhận hoặc từ chối story; SA kiểm tra yêu cầu chức năng và NFR. Sprint retrospective: cuối sprint, nhìn lại điều tốt, điều cần giữ và cần cải thiện. Công cụ và thuật ngữ: Planning poker: ước lượng story point bằng so sánh độ phức tạp. Burndown chart: theo dõi phần việc còn lại trong sprint và dùng lại để ước lượng tốt hơn. Product backlog: epic (yêu cầu cấp cao) tách thành user story, rồi đội tách thành task. Sprint board: story của sprint hiện tại, minh bạch tiến độ. Definition of Done do SA và PO đặt cùng các bên: code được review chéo, có unit test, đủ tài liệu về luồng code và thiết kế API, chất lượng và cách viết code đạt chuẩn của đội và tổ chức. Agile và waterfall: Waterfall xoay quanh dự án và tài liệu, khách hàng chỉ tham gia cuối; phù hợp khi yêu cầu rõ ràng và thứ tự bàn giao đã biết. Agile hợp với công ty cần theo kịp thị trường, chịu áp lực khách hàng và cần ra bản sớm: giao từng phần nhỏ chất lượng cao, mỗi sprint có bản có thể phát hành, có checkpoint mỗi sprint, khách hàng cùng PO xem sản phẩm liên tục. Waterfall chu kỳ dài, ít chỗ cho thay đổi và thiếu checkpoint nên khó biết có đúng hạn. Kiến trúc agile: Ngộ nhận thường gặp: kiến trúc quá phức tạp cho agile, phải nộp thiết kế ngay trong sprint tới, hoặc kiến trúc agile không đủ vững và không kiểm thử được. Thực tế, nền móng của kiến trúc agile là giảm chi phí thay đổi, chất vấn để cắt yêu cầu không cần thiết, và có khung để đảo ngược nhanh yêu cầu sai. SA làm prototype để giảm rủi ro, cân bằng nhu cầu các bên, thiết kế ghép lỏng; ưu tiên interface tách rời và mở rộng được, tự động hóa, triển khai nhanh với pipeline và test tự động, giám sát.",
         "tags": [
           "ch02",
-          "src-synth"
+          "src-book"
         ]
       },
       {
@@ -368,6 +368,66 @@
         ]
       },
       {
+        "id": "concept.sah2e.ch02.solution-delivery-lifecycle",
+        "kind": "concept",
+        "title": "Vòng đời bàn giao giải pháp (Hình 2.5)",
+        "summary": "8 bước từ yêu cầu và tầm nhìn tới vận hành và bảo trì, lặp lại theo phản hồi; SA có mặt ở mọi bước. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.sa-design-ownership",
+        "kind": "concept",
+        "title": "8 việc SA sở hữu khi thiết kế",
+        "summary": "Chuẩn giải pháp, high-level design, tích hợp liên hệ thống, phân giai đoạn, cách triển khai, giám sát và cảnh báo, ưu nhược lựa chọn, yêu cầu audit và tuân thủ. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.agile-manifesto",
+        "kind": "concept",
+        "title": "4 giá trị Agile Manifesto",
+        "summary": "Con người hơn quy trình, phần mềm chạy được hơn tài liệu, cộng tác khách hàng hơn hợp đồng, đáp ứng thay đổi hơn bám kế hoạch. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.scrum-framework",
+        "kind": "concept",
+        "title": "Scrum: vai trò, nghi thức, công cụ",
+        "summary": "PO, Scrum Master, đội phát triển; grooming, planning, standup, demo, retrospective; planning poker, burndown, backlog, sprint board. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.definition-of-done",
+        "kind": "concept",
+        "title": "Definition of Done",
+        "summary": "Review chéo, unit test, tài liệu luồng code và API, chuẩn chất lượng và cách viết code. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.agile-architecture",
+        "kind": "concept",
+        "title": "Kiến trúc agile",
+        "summary": "Giảm chi phí thay đổi, chất vấn yêu cầu, prototype giảm rủi ro, ghép lỏng, tự động hóa, triển khai nhanh, giám sát. [Từ sách]",
+        "tags": [
+          "ch02",
+          "src-book"
+        ]
+      },
+      {
         "id": "capability.sah2e.p2-attributes-principles",
         "kind": "capability",
         "title": "P2 · Thuộc tính & nguyên tắc thiết kế",
@@ -381,10 +441,10 @@
         "id": "capability.sah2e.ch03",
         "kind": "capability",
         "title": "Ch3. Attributes of the Solution Architecture",
-        "summary": "Các thuộc tính của kiến trúc giải pháp (tr. 53–77). [Tổng hợp theo mục lục] Các thuộc tính chất lượng (quality attributes) mà một kiến trúc tốt phải cân bằng: mở rộng, sẵn sàng, chịu lỗi, DR, mở rộng tính năng, khả dụng, khả chuyển, vận hành, bảo mật và chi phí. Cần nhớ: Các thuộc tính chất lượng luôn đánh đổi lẫn nhau — không tối đa tất cả; HA ≠ fault tolerance ≠ DR: ba mức bảo vệ khác nhau; RTO/RPO là ngôn ngữ chung với business khi bàn về DR.",
+        "summary": "Các thuộc tính của kiến trúc giải pháp (tr. 53–77). [Đã có ghi chú từ sách, tr. 53–76] Một thiết kế có thể ảnh hưởng nhiều dự án trong tổ chức, nên SA phải đánh giá kỹ và cân bằng các thuộc tính kiến trúc. Các thuộc tính này chính là yêu cầu phi chức năng (NFR); chương trình bày từng thuộc tính, quan hệ giữa chúng và cách chúng cùng tồn tại trong một thiết kế. Ví dụ xuyên suốt là một website thương mại điện tử trên AWS. Cần nhớ: Thuộc tính kiến trúc chính là NFR; chúng ảnh hưởng lẫn nhau và đều có giá, nên phải cân bằng; Scale ngang rẻ và linh hoạt hơn scale dọc; elasticity nghĩa là co cả hai chiều; Scale từng lớp: CDN + object storage cho nội dung tĩnh, tách session để tầng app stateless, read replica + cache + sharding cho database; 100% HA vẫn có thể chỉ 50% FT; DR chọn theo RTO/RPO và chi phí, và phải diễn tập; Bảo mật phủ 5 lớp; chi phí là quyết định liên tục (tài nguyên ma, build hay mua, CapEx hay OpEx).",
         "tags": [
           "chapter",
-          "status-synth",
+          "status-read",
           "scalability",
           "elasticity",
           "ha",
@@ -396,110 +456,250 @@
         "id": "concept.sah2e.ch03.scalability-and-elasticity",
         "kind": "concept",
         "title": "Scalability and elasticity",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Scalability là khả năng tăng năng lực xử lý khi tải tăng; elasticity là tự co giãn theo tải thực tế. Scale-up (máy mạnh hơn) có trần; scale-out (thêm máy) cần hệ thống stateless và phân phối tải. Ý chính: Capacity dilemma: dự phòng thừa thì lãng phí, thiếu thì sập lúc cao điểm; Static content: đẩy ra CDN và object storage; Server fleet: auto-scaling group sau load balancer; Database: read replica, cache, sharding/partitioning.",
+        "summary": "[Từ sách, tr. 54–60] Scalability là khả năng xử lý tải tăng, áp dụng cho nhiều lớp (app server, web, database). Elasticity là co giãn hai chiều: thêm khi cần và bớt để khỏi tốn tiền; với cloud, elasticity đang dần thay cho scalability thuần. Ý chính: Scale ngang: thêm server; ví dụ 2 instance chịu 1.000 req/s, tải lên 2.000 req/s thì tăng lên 4; Scale dọc: nâng CPU, RAM, storage của cùng một instance; chi phí tăng rất nhanh và có trần; thường dùng cho database quan hệ; Bài toán capacity: mùa cao điểm có thể gấp 10–20 lần (Black Friday, Cyber Monday, Boxing Day); phần cứng on-prem mất 4–6 tháng mới sẵn sàng; Auto-scaling theo metric, ví dụ CPU trên 60% thêm 3 server, dưới 30% bớt 2; SA cân nhắc CDN, load balancer, auto-scaling, cache, object storage, NoSQL, read replica, sharding. Chi tiết: Bài toán capacity: Dự phòng thừa thì hạ tầng nằm không gần cả năm; thiếu thì trải nghiệm kém đúng lúc bán chạy nhất. Cloud cho phép thuê thêm tài nguyên ngay, trong thời gian ngắn, nên SA thiết kế workload co giãn. Scale kiến trúc 3 tầng (Hình 3.3): Kiến trúc thương mại điện tử trên AWS: Route 53 (DNS), CloudFront (CDN), Elastic Load Balancing, EC2 cho web và app trong Auto Scaling group trải trên 2 AZ, RDS với read replica, S3 cho nội dung tĩnh, tất cả trong VPC. Người dùng gọi qua load balancer tới web server; auto-scaling thêm hoặc bớt server ở cả hai tầng theo tải. Scale nội dung tĩnh: Ảnh, video sản phẩm làm tầng web nặng về đọc và tốn dung lượng; để trên web server vừa khó scale lưu trữ vừa chậm. Dùng CDN cache ở edge gần người dùng (Akamai, CloudFront, Azure CDN, Google CDN) và object storage như S3 (hoặc custom origin on-prem) để lưu trữ tăng độc lập với compute, rẻ hơn, và phục vụ được cả trang HTML tĩnh. Co giãn tầng ứng dụng: Tầng app xử lý nghiệp vụ và nói chuyện với database. Scale ngang mà không xử lý session sẽ làm mất giỏ hàng của người dùng. Bước đầu là tách session khỏi instance, đưa vào lớp riêng như NoSQL key-value (DynamoDB, MongoDB), vốn hợp với dữ liệu bán cấu trúc và scale ngang tốt. Sau đó đặt load balancer phía trước và bật auto-scaling. Scale database: Database quan hệ không scale ngang được nếu không sharding và sửa ứng dụng, rất tốn công. Nên giảm tải từ sớm: session ra NoSQL, nội dung tĩnh ra object storage, thêm cache ngoài (Memcached, Redis) cho truy vấn lặp lại; giữ primary cho ghi, đẩy đọc sang read replica (có độ trễ đồng bộ cỡ mili giây). Khi vượt khả năng thì thiết kế lại và chia shard theo partition key; ví dụ theo chữ cái đầu của user_name: A–E vào shard 1, F–I vào shard 2.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.high-availability-and-resiliency",
         "kind": "concept",
         "title": "High availability and resiliency",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] High availability là tỷ lệ thời gian hệ thống phục vụ được (ví dụ 99.9% ≈ 8,76 giờ ngừng/năm). Resiliency là khả năng hồi phục sau sự cố. Đạt được bằng cách loại bỏ điểm lỗi đơn và triển khai qua nhiều AZ. Ý chính: 99.9% ≈ 43 phút/tháng; 99.99% ≈ 4,3 phút/tháng; Multi-AZ là mức cơ bản cho production; Health check + tự thay thế instance lỗi.",
+        "summary": "[Từ sách, tr. 60–62] Downtime làm mất doanh thu và niềm tin. Mức uptime cần thiết tùy ứng dụng: hệ thống hướng ra ngoài với nhiều người dùng (thương mại điện tử, mạng xã hội) cần gần 100%, còn hệ thống nội bộ (HR, blog) chịu được ngừng ngắn. HA tốn tiền nên phải thiết kế đúng mức, tránh over-architecting. Ý chính: Đặt workload ở các vị trí vật lý tách biệt; một nơi sự cố thì bản sao ở nơi khác vẫn chạy; Hình 3.4: web và app fleet (ECS) trên 2 AZ; load balancer chuyển tải khi AZ 1 mất điện hoặc mạng; database có standby ở AZ 2 đồng bộ liên tục và tự failover; Resiliency: self-healing, tự hồi phục không cần người can thiệp; Load balancer theo dõi sức khỏe instance, loại instance hỏng, auto-scaling tạo instance thay thế; Chủ động thêm instance khi CPU trên 70% hoặc RAM trên 80%; HA và resiliency cũng giúp tiết kiệm: tải thấp thì bớt server.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.fault-tolerance-and-redundancy",
         "kind": "concept",
         "title": "Fault tolerance and redundancy",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Fault tolerance là tiếp tục chạy đúng khi một thành phần hỏng, nhờ redundancy (dư thừa). Khác HA ở chỗ người dùng gần như không nhận ra sự cố. Ý chính: Redundancy ở mọi lớp: compute, storage, network, nguồn điện; Active-active cho fault tolerance; active-passive rẻ hơn nhưng có thời gian chuyển; Chi phí tăng mạnh theo mức chịu lỗi.",
+        "summary": "[Từ sách, tr. 62–64] HA là ứng dụng vẫn phục vụ được, có thể với hiệu năng giảm; fault tolerance là giữ nguyên năng lực khi có sự cố. Fault tolerance đầy đủ cần dư thừa nên đắt. Ý chính: Cần 4 server: chia 2+2 ở hai data center, mất một nơi còn 50% năng lực → 100% HA nhưng chỉ 50% FT; Muốn 100% FT phải nhân đôi: 4+4 (Hình 3.5); Thương mại điện tử có thể cần 100% FT vì chậm là mất doanh thu; Hệ thống bảng lương dùng cuối tháng chịu được chậm một lúc; Quyết định theo mức độ quan trọng của ứng dụng và người dùng.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.disaster-recovery-and-business-continuity",
         "kind": "concept",
         "title": "Disaster recovery and business continuity",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Disaster recovery là khôi phục sau thảm họa lớn (mất cả vùng, hỏng dữ liệu). Business continuity rộng hơn: giữ hoạt động kinh doanh, kể cả quy trình và con người. Hai chỉ số: RTO và RPO. Ý chính: RTO: thời gian tối đa được phép ngừng; RPO: lượng dữ liệu tối đa được phép mất (tính theo thời gian); DR phải được diễn tập định kỳ, không chỉ trên giấy.",
+        "summary": "[Từ sách, tr. 64–66] Khi cả một vùng sập (mất điện diện rộng, động đất, lũ), doanh nghiệp vẫn phải chạy: cần kế hoạch DR với tài nguyên ở vùng, châu lục hoặc quốc gia khác. Hai chỉ số quyết định: RTO (thời gian ngừng chấp nhận được) và RPO (lượng dữ liệu mất chấp nhận được); giảm hai chỉ số này thì tốn tiền hơn. Ý chính: Ứng dụng giao dịch chứng khoán không được mất dữ liệu; tín hiệu đường sắt không được ngừng vì liên quan tính mạng; Hình 3.6: data center chính on-prem ở Ireland, site DR trên AWS (N. Virginia), đồng bộ dữ liệu, Route 53 chuyển hướng; multi-site cho RTO/RPO gần 0; Bốn chiến lược theo chi phí tăng dần và RTO/RPO giảm dần: backup & restore, pilot light, warm standby, multi-site (xem bảng); Tổ chức thường chọn phương án rẻ hơn nhưng phải kiểm thử failover định kỳ, coi đó là checkpoint vận hành.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.extensibility-and-reusability",
         "kind": "concept",
         "title": "Extensibility and reusability",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Extensibility là dễ thêm tính năng mà không phá vỡ cái cũ; reusability là dùng lại thành phần ở nhiều nơi. Đạt được bằng module hóa, API rõ ràng, loose coupling. Ý chính: Thiết kế theo interface/contract; Plugin, event, configuration thay vì sửa lõi; Thư viện/dịch vụ dùng chung cần owner và versioning.",
+        "summary": "[Từ sách, tr. 66–67] Doanh nghiệp lớn lên thì vừa phải scale vừa phải thêm tính năng. Thiết kế phải mở rộng được và tái sử dụng được, thường bằng kiến trúc ghép lỏng qua REST hoặc hàng đợi. Ý chính: Hình 3.7: các dịch vụ độc lập (catalog, order, payment, shipping) dùng chung cho app web/mobile và app POS tại cửa hàng; Đơn tại cửa hàng không cần shipping vì khách nhận tại chỗ; payment service được dùng lại cho cả online và cửa hàng, sau này cho thẻ quà tặng hay dịch vụ ăn uống; Reward API cho bên thứ ba: giữ chân và thu hút khách bằng ưu đãi; Ở mức framework API: dùng OOAD (kế thừa, containment) để mở rộng dịch vụ.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.usability-and-accessibility",
         "kind": "concept",
         "title": "Usability and accessibility",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Usability là dễ dùng, accessibility là dùng được cho mọi người kể cả người khuyết tật. Cả hai ảnh hưởng trực tiếp tới tỷ lệ chấp nhận sản phẩm. Ý chính: Tuân thủ WCAG cho ứng dụng web; Hiệu năng cảm nhận (thời gian phản hồi) là một phần usability; Hỗ trợ đa ngôn ngữ, đa thiết bị.",
+        "summary": "[Từ sách, tr. 68–69] Usability là người dùng học được cách điều hướng nhanh, sửa sai nhanh và làm việc hiệu quả; accessibility là ai cũng dùng được, kể cả mạng chậm, thiết bị cũ hay hạn chế thể chất. Sự hài lòng của khách hàng nằm ở giao của hai yếu tố này trong trải nghiệm người dùng (Hình 3.8). Ý chính: Nghiên cứu người dùng trước khi thiết kế: phỏng vấn, khảo sát, lấy phản hồi trên mock giao diện, cùng product owner; Thành phần accessibility: nhận dạng giọng nói, điều hướng bằng giọng, phóng to màn hình, đọc nội dung; Localization cho từng vùng (ví dụ tiếng Tây Ban Nha, Quan Thoại, Đức, Hindi, Nhật); Có khi phải làm một phiên bản riêng cho mạng chậm hoặc thiết bị yếu; Sau ra mắt: A/B test với một phần nhỏ traffic, kênh phản hồi liên tục (form, hỗ trợ khách hàng).",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.portability-and-interoperability",
         "kind": "concept",
         "title": "Portability and interoperability",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Portability là chạy được trên nhiều môi trường; interoperability là trao đổi được với hệ thống khác. Container, chuẩn mở và API chuẩn giúp giảm vendor lock-in. Ý chính: Container + Kubernetes tăng portability; Chuẩn dữ liệu/giao thức mở: REST, JSON, OpenAPI, SQL; Đánh đổi: dùng dịch vụ managed độc quyền nhanh hơn nhưng khó chuyển.",
+        "summary": "[Từ sách, tr. 69–70] Interoperability là ứng dụng trao đổi được với hệ thống khác qua định dạng hoặc giao thức chuẩn; portability là chạy được ở môi trường khác mà không sửa hoặc sửa rất ít. Ý chính: Ví dụ chuỗi cung ứng: ERP, quản lý vận tải, hãng vận chuyển, quản lý đơn, kho, nhân lực phải trao đổi trơn tru từ đặt hàng tới giao hàng; Xác định phụ thuộc hệ thống ngay khi thiết kế; mỗi ngành có chuẩn trao đổi dữ liệu riêng; JSON hoặc XML; REST và microservices hỗ trợ sẵn cả hai; Portability: Java chạy trên nhiều hệ điều hành; React Native cho mobile đa nền tảng (iOS, Android); Interoperability tăng khả năng mở rộng, portability tăng usability; bỏ qua lúc thiết kế thì chi phí về sau rất lớn.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.operational-excellence-and-maintainability",
         "kind": "concept",
         "title": "Operational excellence and maintainability",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Operational excellence là vận hành, giám sát và cải tiến hệ thống hiệu quả; maintainability là dễ sửa, dễ hiểu, dễ nâng cấp. Ý chính: Infrastructure as Code, CI/CD, runbook; Logging, metrics, tracing đầy đủ; Code sạch, tài liệu, giảm nợ kỹ thuật.",
+        "summary": "[Từ sách, tr. 70–71] Vận hành xuất sắc giúp dịch vụ ổn định, ít sự cố và đội hỗ trợ làm việc hiệu quả; khả năng bảo trì đi cùng nó, giảm chi phí và lỗi. SA thiết kế cho vận hành: workload được triển khai, cập nhật và vận hành lâu dài thế nào. Ý chính: Lên kế hoạch logging, giám sát, cảnh báo; tự động hóa cả hạ tầng lẫn thay đổi code để tránh lỗi người; Đưa phương thức triển khai và chiến lược tự động hóa vào thiết kế để rút ngắn time to market; Tính cả yếu tố bảo mật và tuân thủ vì quy định thay đổi theo thời gian; Bảo trì chủ động hoặc bị động; thay đổi nhỏ, có phương án rollback, qua CI/CD; ra mắt bằng A/B hoặc blue-green; Runbook cho việc thường ngày, playbook cho sự cố, phân tích nguyên nhân gốc sau sự cố; Mỗi sự cố là cơ hội học và cải tiến.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.security-and-compliance",
         "kind": "concept",
         "title": "Security and compliance",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Bảo mật phải có ở mọi lớp: định danh và phân quyền, web, mạng, hạ tầng, dữ liệu. Compliance là đáp ứng chuẩn pháp lý/ngành (PCI DSS, HIPAA, GDPR, ISO 27001). Ý chính: Authentication: bạn là ai; Authorization: bạn được làm gì; Least privilege mặc định; Mã hóa dữ liệu khi lưu và khi truyền; Audit log cho mọi thao tác nhạy cảm.",
+        "summary": "[Từ sách, tr. 71–74] Bảo mật là thuộc tính thiết yếu: vi phạm làm mất niềm tin và uy tín. Chuẩn ngành bắt buộc như PCI (tài chính), HIPAA (y tế), GDPR (EU), SOC; phải tuân thủ luật địa phương. Bảo mật ứng dụng phủ 5 khía cạnh (Hình 3.9). Ý chính: Xác thực và phân quyền: bắt đầu từ quyền tối thiểu rồi mở thêm theo vai trò; nội bộ dùng federation (Active Directory, SAML 2.0, LDAP); ứng dụng đại chúng dùng OAuth 2.0 và OpenID với tài khoản Facebook, Google, Amazon, Twitter; giám sát và audit liên tục; Web: chống XSS, SQL injection, DDoS; dùng WAF (chặn malware, SQL injection, chặn theo quốc gia hoặc IP xấu), kết hợp WAF với CDN để chống DDoS; có kế hoạch ứng phó sự cố; Mạng: giảm bề mặt phơi ra internet, đặt sau firewall; web server không ra internet trực tiếp, chỉ load balancer; dùng IDS và IPS; Hạ tầng: data center riêng thì lo an ninh vật lý; thuê thì nhà cung cấp lo vật lý, mình lo truy cập logic qua firewall; Dữ liệu: mã hóa khi truyền (SSL/TLS) và khi lưu (đối xứng hoặc bất đối xứng), quản lý khóa bằng HSM hoặc dịch vụ cloud, quyền tối thiểu; phát hiện vi phạm tự động (DevSecOps); audit log mọi giao dịch theo PCI DSS; mã hóa và hạn chế truy cập dữ liệu cá nhân (PII); On-prem thì tổ chức tự lo bảo mật và chứng nhận; trên cloud nhà cung cấp lo hạ tầng, khách hàng chia sẻ trách nhiệm phần ứng dụng.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
         ]
       },
       {
         "id": "concept.sah2e.ch03.cost-optimization-and-budget",
         "kind": "concept",
         "title": "Cost optimization and budget",
-        "summary": "[Tổng hợp, chưa đối chiếu sách] Chi phí là một thuộc tính kiến trúc ngang hàng các thuộc tính khác. Mọi quyết định (HA, hiệu năng, DR) đều có giá; SA phải cân bằng với ngân sách. Ý chính: Ước lượng chi phí cho từng phương án; Gắn tag tài nguyên để theo dõi; Chọn mức HA/DR theo giá trị kinh doanh thật.",
+        "summary": "[Từ sách, tr. 74–75] Mọi giải pháp đều bị giới hạn bởi ngân sách và nhà đầu tư muốn ROI tối đa. Tối ưu chi phí là việc liên tục từ lúc làm pilot tới triển khai và ra mắt; tiết kiệm luôn có đánh đổi với tốc độ bàn giao và hiệu năng. Ý chính: Chi phí đội lên do cấp thừa tài nguyên và bỏ sót chi phí mua sắm; tránh tài nguyên dùng dưới mức; Tự động phát hiện tài nguyên ma (môi trường dev/test bị bỏ quên); kiểm kê IT tự động vào một database trung tâm; Đánh giá build và mua: dùng công cụ bên thứ ba khi thiếu chuyên môn và tự xây đắt (ví dụ phân tích log, BI); tính cả độ dễ học và độ phức tạp triển khai; So CapEx và OpEx: data center cần vốn lớn trả trước; chọn public, private, multi-cloud hoặc hybrid; Tự động hóa cảnh báo theo mức tiêu ngân sách; phân bổ chi phí theo đơn vị và workload; tối ưu dần theo dữ liệu lịch sử.",
         "tags": [
           "ch03",
-          "src-synth"
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.horizontal-vertical-scaling",
+        "kind": "concept",
+        "title": "Scale ngang và scale dọc",
+        "summary": "Thêm server so với nâng cấu hình một server; scale dọc đắt nhanh và có trần, hay dùng cho database quan hệ. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.capacity-dilemma",
+        "kind": "concept",
+        "title": "Bài toán capacity mùa cao điểm",
+        "summary": "Tải gấp 10–20 lần mùa mua sắm; phần cứng on-prem mất 4–6 tháng; cloud cho thuê co giãn theo nhu cầu. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.static-content-cdn",
+        "kind": "concept",
+        "title": "Nội dung tĩnh: CDN + object storage",
+        "summary": "Cache ở edge gần người dùng, lưu trên S3 để scale độc lập với compute. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.session-externalization",
+        "kind": "concept",
+        "title": "Tách session khỏi app server",
+        "summary": "Lưu session ở NoSQL key-value (DynamoDB, MongoDB) để scale ngang không mất giỏ hàng. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.database-scaling",
+        "kind": "concept",
+        "title": "Scale database: read replica, cache, sharding",
+        "summary": "Giảm tải sớm, primary cho ghi, replica cho đọc, Redis/Memcached cho truy vấn lặp, shard theo partition key khi vượt trần. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.multi-az-self-healing",
+        "kind": "concept",
+        "title": "HA đa AZ và self-healing",
+        "summary": "Workload trên 2 AZ sau load balancer, standby database tự failover, instance hỏng được thay tự động. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.ha-vs-fault-tolerance",
+        "kind": "concept",
+        "title": "HA khác fault tolerance (Hình 3.5)",
+        "summary": "HA là còn phục vụ; FT là giữ nguyên năng lực; 2+2 server = 100% HA, 50% FT; 4+4 = 100% FT. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.dr-strategies",
+        "kind": "concept",
+        "title": "4 chiến lược DR",
+        "summary": "Backup & restore → pilot light → warm standby → multi-site: chi phí tăng, RTO/RPO giảm. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.api-extensibility",
+        "kind": "concept",
+        "title": "Kiến trúc API mở rộng được (Hình 3.7)",
+        "summary": "Dịch vụ độc lập dùng chung cho nhiều kênh; payment service tái sử dụng; Reward API cho bên thứ ba. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.usability-accessibility",
+        "kind": "concept",
+        "title": "Usability, accessibility, localization",
+        "summary": "Nghiên cứu người dùng, hỗ trợ giọng nói và phóng to, bản địa hóa, A/B test và kênh phản hồi. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.portability-interoperability",
+        "kind": "concept",
+        "title": "Portability và interoperability",
+        "summary": "Chuẩn trao đổi (JSON, XML, REST), xác định phụ thuộc sớm; công nghệ đa nền tảng như Java, React Native. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.design-for-operation",
+        "kind": "concept",
+        "title": "Thiết kế cho vận hành",
+        "summary": "Logging, giám sát, tự động hóa, CI/CD, rollback, A/B hoặc blue-green, runbook, playbook, RCA. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.security-five-layers",
+        "kind": "concept",
+        "title": "5 lớp bảo mật (Hình 3.9)",
+        "summary": "Xác thực và phân quyền, web, mạng, hạ tầng, dữ liệu; tuân thủ PCI, HIPAA, GDPR, SOC. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.cost-ghost-resources",
+        "kind": "concept",
+        "title": "Tài nguyên ma, build hay mua, CapEx hay OpEx",
+        "summary": "Tự động phát hiện tài nguyên bị bỏ quên, kiểm kê IT, đánh giá build và mua, cảnh báo theo ngân sách. [Từ sách]",
+        "tags": [
+          "ch03",
+          "src-book"
         ]
       },
       {
         "id": "capability.sah2e.ch04",
         "kind": "capability",
         "title": "Ch4. Principles of Solution Architecture Design",
-        "summary": "Nguyên tắc thiết kế kiến trúc (tr. 77–103). [Tổng hợp theo mục lục] Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi. Cần nhớ: Thiết kế giả định lỗi sẽ xảy ra; Thay thế thay vì sửa (immutable); Ưu tiên dịch vụ managed và tự động hóa để đội tập trung vào giá trị.",
+        "summary": "Nguyên tắc thiết kế kiến trúc (tr. 77–103). [Ghi chú từ sách một phần, tr. 77] Chương 3 nêu các thuộc tính mà thiết kế phải có; chương này trình bày các nguyên tắc thiết kế giúp đưa những thuộc tính đó vào giải pháp. Đây là những nguyên tắc quan trọng và phổ biến nhất; tùy độ phức tạp sản phẩm và lĩnh vực còn có thêm. Các nguyên tắc này sẽ được dùng để dựng các design pattern ở Ch6. (Mới có ảnh trang mở đầu; nội dung từng mục bên dưới vẫn là tổng hợp.) Cần nhớ: Thiết kế giả định lỗi sẽ xảy ra; Thay thế thay vì sửa (immutable); Ưu tiên dịch vụ managed và tự động hóa để đội tập trung vào giá trị.",
         "tags": [
           "chapter",
-          "status-synth",
+          "status-partial",
           "predictive-reactive-scaling",
           "immutable-infrastructure",
           "canary",
@@ -2005,1004 +2205,1214 @@
       {
         "id": "e34",
         "kind": "contains",
-        "source": "domain.sah2e",
-        "target": "capability.sah2e.p2-attributes-principles"
+        "source": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities",
+        "target": "concept.sah2e.ch02.solution-delivery-lifecycle"
       },
       {
         "id": "e35",
         "kind": "contains",
-        "source": "capability.sah2e.p2-attributes-principles",
-        "target": "capability.sah2e.ch03"
+        "source": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities",
+        "target": "concept.sah2e.ch02.sa-design-ownership"
       },
       {
         "id": "e36",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.scalability-and-elasticity"
+        "source": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
+        "target": "concept.sah2e.ch02.agile-manifesto"
       },
       {
         "id": "e37",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.high-availability-and-resiliency"
+        "source": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
+        "target": "concept.sah2e.ch02.scrum-framework"
       },
       {
         "id": "e38",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.fault-tolerance-and-redundancy"
+        "source": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
+        "target": "concept.sah2e.ch02.definition-of-done"
       },
       {
         "id": "e39",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.disaster-recovery-and-business-continuity"
+        "source": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
+        "target": "concept.sah2e.ch02.agile-architecture"
       },
       {
         "id": "e40",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.extensibility-and-reusability"
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p2-attributes-principles"
       },
       {
         "id": "e41",
         "kind": "contains",
-        "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.usability-and-accessibility"
+        "source": "capability.sah2e.p2-attributes-principles",
+        "target": "capability.sah2e.ch03"
       },
       {
         "id": "e42",
         "kind": "contains",
         "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.portability-and-interoperability"
+        "target": "concept.sah2e.ch03.scalability-and-elasticity"
       },
       {
         "id": "e43",
         "kind": "contains",
         "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.operational-excellence-and-maintainability"
+        "target": "concept.sah2e.ch03.high-availability-and-resiliency"
       },
       {
         "id": "e44",
         "kind": "contains",
         "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.security-and-compliance"
+        "target": "concept.sah2e.ch03.fault-tolerance-and-redundancy"
       },
       {
         "id": "e45",
         "kind": "contains",
         "source": "capability.sah2e.ch03",
-        "target": "concept.sah2e.ch03.cost-optimization-and-budget"
+        "target": "concept.sah2e.ch03.disaster-recovery-and-business-continuity"
       },
       {
         "id": "e46",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.extensibility-and-reusability"
+      },
+      {
+        "id": "e47",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.usability-and-accessibility"
+      },
+      {
+        "id": "e48",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.portability-and-interoperability"
+      },
+      {
+        "id": "e49",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.operational-excellence-and-maintainability"
+      },
+      {
+        "id": "e50",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.security-and-compliance"
+      },
+      {
+        "id": "e51",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.cost-optimization-and-budget"
+      },
+      {
+        "id": "e52",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.scalability-and-elasticity",
+        "target": "concept.sah2e.ch03.horizontal-vertical-scaling"
+      },
+      {
+        "id": "e53",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.scalability-and-elasticity",
+        "target": "concept.sah2e.ch03.capacity-dilemma"
+      },
+      {
+        "id": "e54",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.scalability-and-elasticity",
+        "target": "concept.sah2e.ch03.static-content-cdn"
+      },
+      {
+        "id": "e55",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.scalability-and-elasticity",
+        "target": "concept.sah2e.ch03.session-externalization"
+      },
+      {
+        "id": "e56",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.scalability-and-elasticity",
+        "target": "concept.sah2e.ch03.database-scaling"
+      },
+      {
+        "id": "e57",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.high-availability-and-resiliency",
+        "target": "concept.sah2e.ch03.multi-az-self-healing"
+      },
+      {
+        "id": "e58",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.fault-tolerance-and-redundancy",
+        "target": "concept.sah2e.ch03.ha-vs-fault-tolerance"
+      },
+      {
+        "id": "e59",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.disaster-recovery-and-business-continuity",
+        "target": "concept.sah2e.ch03.dr-strategies"
+      },
+      {
+        "id": "e60",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.extensibility-and-reusability",
+        "target": "concept.sah2e.ch03.api-extensibility"
+      },
+      {
+        "id": "e61",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.usability-and-accessibility",
+        "target": "concept.sah2e.ch03.usability-accessibility"
+      },
+      {
+        "id": "e62",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.portability-and-interoperability",
+        "target": "concept.sah2e.ch03.portability-interoperability"
+      },
+      {
+        "id": "e63",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.operational-excellence-and-maintainability",
+        "target": "concept.sah2e.ch03.design-for-operation"
+      },
+      {
+        "id": "e64",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.security-and-compliance",
+        "target": "concept.sah2e.ch03.security-five-layers"
+      },
+      {
+        "id": "e65",
+        "kind": "contains",
+        "source": "concept.sah2e.ch03.cost-optimization-and-budget",
+        "target": "concept.sah2e.ch03.cost-ghost-resources"
+      },
+      {
+        "id": "e66",
         "kind": "contains",
         "source": "capability.sah2e.p2-attributes-principles",
         "target": "capability.sah2e.ch04"
       },
       {
-        "id": "e47",
+        "id": "e67",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.scaling-workloads"
       },
       {
-        "id": "e48",
+        "id": "e68",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.building-a-resilient-architecture"
       },
       {
-        "id": "e49",
+        "id": "e69",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.design-for-performance"
       },
       {
-        "id": "e50",
+        "id": "e70",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.using-replaceable-resources"
       },
       {
-        "id": "e51",
+        "id": "e71",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.think-loose-coupling"
       },
       {
-        "id": "e52",
+        "id": "e72",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.think-service-not-server"
       },
       {
-        "id": "e53",
+        "id": "e73",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.right-storage-for-the-right-requirements"
       },
       {
-        "id": "e54",
+        "id": "e74",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.think-data-driven-design"
       },
       {
-        "id": "e55",
+        "id": "e75",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.overcoming-architectural-constraints"
       },
       {
-        "id": "e56",
+        "id": "e76",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.minimum-viable-product-approach"
       },
       {
-        "id": "e57",
+        "id": "e77",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.adding-security-everywhere"
       },
       {
-        "id": "e58",
+        "id": "e78",
         "kind": "contains",
         "source": "capability.sah2e.ch04",
         "target": "technique.sah2e.ch04.applying-automation-everywhere"
       },
       {
-        "id": "e59",
+        "id": "e79",
         "kind": "contains",
         "source": "domain.sah2e",
         "target": "capability.sah2e.p3-cloud-patterns"
       },
       {
-        "id": "e60",
+        "id": "e80",
         "kind": "contains",
         "source": "capability.sah2e.p3-cloud-patterns",
         "target": "capability.sah2e.ch05"
       },
       {
-        "id": "e61",
+        "id": "e81",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.benefits-of-cloud-native-architecture"
       },
       {
-        "id": "e62",
+        "id": "e82",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.popular-public-cloud-choices"
       },
       {
-        "id": "e63",
+        "id": "e83",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.creating-a-cloud-migration-strategy"
       },
       {
-        "id": "e64",
+        "id": "e84",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.steps-for-cloud-migration"
       },
       {
-        "id": "e65",
+        "id": "e85",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.creating-hybrid-cloud-architecture"
       },
       {
-        "id": "e66",
+        "id": "e86",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.taking-a-multi-cloud-approach"
       },
       {
-        "id": "e67",
+        "id": "e87",
         "kind": "contains",
         "source": "capability.sah2e.ch05",
         "target": "technique.sah2e.ch05.designing-cloud-native-architecture"
       },
       {
-        "id": "e68",
+        "id": "e88",
         "kind": "contains",
         "source": "capability.sah2e.p3-cloud-patterns",
         "target": "capability.sah2e.ch06"
       },
       {
-        "id": "e69",
+        "id": "e89",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.building-an-n-tier-layered-architecture"
       },
       {
-        "id": "e70",
+        "id": "e90",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.creating-a-multi-tenant-saas-based-architecture"
       },
       {
-        "id": "e71",
+        "id": "e91",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.building-stateless-and-stateful-architecture-designs"
       },
       {
-        "id": "e72",
+        "id": "e92",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.understanding-service-oriented-architecture"
       },
       {
-        "id": "e73",
+        "id": "e93",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.building-a-serverless-architecture"
       },
       {
-        "id": "e74",
+        "id": "e94",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.creating-a-microservice-architecture"
       },
       {
-        "id": "e75",
+        "id": "e95",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.building-a-queue-based-architecture"
       },
       {
-        "id": "e76",
+        "id": "e96",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.creating-an-event-driven-architecture"
       },
       {
-        "id": "e77",
+        "id": "e97",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.building-a-cache-based-architecture"
       },
       {
-        "id": "e78",
+        "id": "e98",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.circuit-breaker-pattern"
       },
       {
-        "id": "e79",
+        "id": "e99",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.bulkheads-pattern"
       },
       {
-        "id": "e80",
+        "id": "e100",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.floating-ip-pattern"
       },
       {
-        "id": "e81",
+        "id": "e101",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.deploying-an-application-with-a-container"
       },
       {
-        "id": "e82",
+        "id": "e102",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.database-handling-in-application-architecture"
       },
       {
-        "id": "e83",
+        "id": "e103",
         "kind": "contains",
         "source": "capability.sah2e.ch06",
         "target": "pattern.sah2e.ch06.avoiding-anti-patterns-in-solution-architecture"
       },
       {
-        "id": "e84",
+        "id": "e104",
         "kind": "contains",
         "source": "domain.sah2e",
         "target": "capability.sah2e.p4-architecture-pillars"
       },
       {
-        "id": "e85",
+        "id": "e105",
         "kind": "contains",
         "source": "capability.sah2e.p4-architecture-pillars",
         "target": "capability.sah2e.ch07"
       },
       {
-        "id": "e86",
+        "id": "e106",
         "kind": "contains",
         "source": "capability.sah2e.ch07",
         "target": "concept.sah2e.ch07.design-principles-for-architecture-performance"
       },
       {
-        "id": "e87",
+        "id": "e107",
         "kind": "contains",
         "source": "capability.sah2e.ch07",
         "target": "concept.sah2e.ch07.technology-selection-for-performance-optimization"
       },
       {
-        "id": "e88",
+        "id": "e108",
         "kind": "contains",
         "source": "capability.sah2e.ch07",
         "target": "concept.sah2e.ch07.managing-performance-monitoring"
       },
       {
-        "id": "e89",
+        "id": "e109",
         "kind": "contains",
         "source": "capability.sah2e.p4-architecture-pillars",
         "target": "capability.sah2e.ch08"
       },
       {
-        "id": "e90",
+        "id": "e110",
         "kind": "contains",
         "source": "capability.sah2e.ch08",
         "target": "concept.sah2e.ch08.designing-principles-for-architectural-security"
       },
       {
-        "id": "e91",
+        "id": "e111",
         "kind": "contains",
         "source": "capability.sah2e.ch08",
         "target": "concept.sah2e.ch08.selecting-technology-for-architectural-security"
       },
       {
-        "id": "e92",
+        "id": "e112",
         "kind": "contains",
         "source": "capability.sah2e.ch08",
         "target": "concept.sah2e.ch08.security-and-compliance-certifications"
       },
       {
-        "id": "e93",
+        "id": "e113",
         "kind": "contains",
         "source": "capability.sah2e.ch08",
         "target": "concept.sah2e.ch08.the-cloud-s-shared-security-responsibility-model"
       },
       {
-        "id": "e94",
+        "id": "e114",
         "kind": "contains",
         "source": "capability.sah2e.p4-architecture-pillars",
         "target": "capability.sah2e.ch09"
       },
       {
-        "id": "e95",
+        "id": "e115",
         "kind": "contains",
         "source": "capability.sah2e.ch09",
         "target": "technique.sah2e.ch09.design-principles-for-architectural-reliability"
       },
       {
-        "id": "e96",
+        "id": "e116",
         "kind": "contains",
         "source": "capability.sah2e.ch09",
         "target": "technique.sah2e.ch09.technology-selection-for-architectural-reliability"
       },
       {
-        "id": "e97",
+        "id": "e117",
         "kind": "contains",
         "source": "capability.sah2e.ch09",
         "target": "technique.sah2e.ch09.improving-reliability-with-the-cloud"
       },
       {
-        "id": "e98",
+        "id": "e118",
         "kind": "contains",
         "source": "capability.sah2e.p4-architecture-pillars",
         "target": "capability.sah2e.ch10"
       },
       {
-        "id": "e99",
+        "id": "e119",
         "kind": "contains",
         "source": "capability.sah2e.ch10",
         "target": "concept.sah2e.ch10.designing-principles-for-operational-excellence"
       },
       {
-        "id": "e100",
+        "id": "e120",
         "kind": "contains",
         "source": "capability.sah2e.ch10",
         "target": "concept.sah2e.ch10.selecting-technologies-for-operational-excellence"
       },
       {
-        "id": "e101",
+        "id": "e121",
         "kind": "contains",
         "source": "capability.sah2e.ch10",
         "target": "concept.sah2e.ch10.achieving-operational-excellence-in-the-public-cloud"
       },
       {
-        "id": "e102",
+        "id": "e122",
         "kind": "contains",
         "source": "capability.sah2e.p4-architecture-pillars",
         "target": "capability.sah2e.ch11"
       },
       {
-        "id": "e103",
+        "id": "e123",
         "kind": "contains",
         "source": "capability.sah2e.ch11",
         "target": "concept.sah2e.ch11.design-principles-for-cost-optimization"
       },
       {
-        "id": "e104",
+        "id": "e124",
         "kind": "contains",
         "source": "capability.sah2e.ch11",
         "target": "concept.sah2e.ch11.techniques-for-cost-optimization"
       },
       {
-        "id": "e105",
+        "id": "e125",
         "kind": "contains",
         "source": "capability.sah2e.ch11",
         "target": "concept.sah2e.ch11.cost-optimization-in-the-public-cloud"
       },
       {
-        "id": "e106",
+        "id": "e126",
         "kind": "contains",
         "source": "domain.sah2e",
         "target": "capability.sah2e.p5-delivery-emerging-tech"
       },
       {
-        "id": "e107",
+        "id": "e127",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch12"
       },
       {
-        "id": "e108",
+        "id": "e128",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.introducing-devops"
       },
       {
-        "id": "e109",
+        "id": "e129",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.introducing-devsecops"
       },
       {
-        "id": "e110",
+        "id": "e130",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.combining-devsecops-and-ci-cd"
       },
       {
-        "id": "e111",
+        "id": "e131",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.implementing-a-cd-strategy"
       },
       {
-        "id": "e112",
+        "id": "e132",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.continuous-testing-in-the-ci-cd-pipeline"
       },
       {
-        "id": "e113",
+        "id": "e133",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.using-devops-tools-for-ci-cd"
       },
       {
-        "id": "e114",
+        "id": "e134",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.implementing-devops-best-practices"
       },
       {
-        "id": "e115",
+        "id": "e135",
         "kind": "contains",
         "source": "capability.sah2e.ch12",
         "target": "technique.sah2e.ch12.building-devops-and-devsecops-in-the-cloud"
       },
       {
-        "id": "e116",
+        "id": "e136",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch13"
       },
       {
-        "id": "e117",
+        "id": "e137",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.what-is-big-data-architecture"
       },
       {
-        "id": "e118",
+        "id": "e138",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.designing-big-data-processing-pipelines"
       },
       {
-        "id": "e119",
+        "id": "e139",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.data-ingestion"
       },
       {
-        "id": "e120",
+        "id": "e140",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.storing-data"
       },
       {
-        "id": "e121",
+        "id": "e141",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.processing-data-and-performing-analytics"
       },
       {
-        "id": "e122",
+        "id": "e142",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.visualizing-data"
       },
       {
-        "id": "e123",
+        "id": "e143",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.designing-big-data-architectures"
       },
       {
-        "id": "e124",
+        "id": "e144",
         "kind": "contains",
         "source": "capability.sah2e.ch13",
         "target": "concept.sah2e.ch13.big-data-architecture-best-practices"
       },
       {
-        "id": "e125",
+        "id": "e145",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch14"
       },
       {
-        "id": "e126",
+        "id": "e146",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.what-is-machine-learning"
       },
       {
-        "id": "e127",
+        "id": "e147",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.working-with-data-science-and-ml"
       },
       {
-        "id": "e128",
+        "id": "e148",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.machine-learning-in-the-cloud"
       },
       {
-        "id": "e129",
+        "id": "e149",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.building-machine-learning-architecture"
       },
       {
-        "id": "e130",
+        "id": "e150",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.machine-learning-reference-architecture"
       },
       {
-        "id": "e131",
+        "id": "e151",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.machine-learning-operations"
       },
       {
-        "id": "e132",
+        "id": "e152",
         "kind": "contains",
         "source": "capability.sah2e.ch14",
         "target": "concept.sah2e.ch14.deep-learning"
       },
       {
-        "id": "e133",
+        "id": "e153",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch15"
       },
       {
-        "id": "e134",
+        "id": "e154",
         "kind": "contains",
         "source": "capability.sah2e.ch15",
         "target": "concept.sah2e.ch15.what-is-the-internet-of-things"
       },
       {
-        "id": "e135",
+        "id": "e155",
         "kind": "contains",
         "source": "capability.sah2e.ch15",
         "target": "concept.sah2e.ch15.components-of-iot-architecture"
       },
       {
-        "id": "e136",
+        "id": "e156",
         "kind": "contains",
         "source": "capability.sah2e.ch15",
         "target": "concept.sah2e.ch15.iot-in-the-cloud"
       },
       {
-        "id": "e137",
+        "id": "e157",
         "kind": "contains",
         "source": "capability.sah2e.ch15",
         "target": "concept.sah2e.ch15.building-an-industrial-iot-solution"
       },
       {
-        "id": "e138",
+        "id": "e158",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch16"
       },
       {
-        "id": "e139",
+        "id": "e159",
         "kind": "contains",
         "source": "capability.sah2e.ch16",
         "target": "concept.sah2e.ch16.building-blocks-of-quantum-computers"
       },
       {
-        "id": "e140",
+        "id": "e160",
         "kind": "contains",
         "source": "capability.sah2e.ch16",
         "target": "concept.sah2e.ch16.working-mechanism-of-quantum-computers"
       },
       {
-        "id": "e141",
+        "id": "e161",
         "kind": "contains",
         "source": "capability.sah2e.ch16",
         "target": "concept.sah2e.ch16.types-of-quantum-computers"
       },
       {
-        "id": "e142",
+        "id": "e162",
         "kind": "contains",
         "source": "capability.sah2e.ch16",
         "target": "concept.sah2e.ch16.quantum-computing-in-real-life"
       },
       {
-        "id": "e143",
+        "id": "e163",
         "kind": "contains",
         "source": "capability.sah2e.ch16",
         "target": "concept.sah2e.ch16.quantum-computing-in-the-cloud"
       },
       {
-        "id": "e144",
+        "id": "e164",
         "kind": "contains",
         "source": "capability.sah2e.p5-delivery-emerging-tech",
         "target": "capability.sah2e.ch17"
       },
       {
-        "id": "e145",
+        "id": "e165",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.challenges-of-legacy-systems"
       },
       {
-        "id": "e146",
+        "id": "e166",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.benefits-of-system-modernization"
       },
       {
-        "id": "e147",
+        "id": "e167",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.defining-a-strategy-for-system-modernization"
       },
       {
-        "id": "e148",
+        "id": "e168",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.legacy-system-modernization-techniques"
       },
       {
-        "id": "e149",
+        "id": "e169",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.cloud-migration-strategy-for-legacy-systems"
       },
       {
-        "id": "e150",
+        "id": "e170",
         "kind": "contains",
         "source": "capability.sah2e.ch17",
         "target": "technique.sah2e.ch17.mainframe-migration-with-the-public-cloud"
       },
       {
-        "id": "e151",
+        "id": "e171",
         "kind": "contains",
         "source": "domain.sah2e",
         "target": "capability.sah2e.p6-documentation-soft-skills"
       },
       {
-        "id": "e152",
+        "id": "e172",
         "kind": "contains",
         "source": "capability.sah2e.p6-documentation-soft-skills",
         "target": "capability.sah2e.ch18"
       },
       {
-        "id": "e153",
+        "id": "e173",
         "kind": "contains",
         "source": "capability.sah2e.ch18",
         "target": "concept.sah2e.ch18.purpose-of-the-sad"
       },
       {
-        "id": "e154",
+        "id": "e174",
         "kind": "contains",
         "source": "capability.sah2e.ch18",
         "target": "concept.sah2e.ch18.views-of-the-sad"
       },
       {
-        "id": "e155",
+        "id": "e175",
         "kind": "contains",
         "source": "capability.sah2e.ch18",
         "target": "concept.sah2e.ch18.structure-of-the-sad"
       },
       {
-        "id": "e156",
+        "id": "e176",
         "kind": "contains",
         "source": "capability.sah2e.ch18",
         "target": "concept.sah2e.ch18.it-procurement-documentation"
       },
       {
-        "id": "e157",
+        "id": "e177",
         "kind": "contains",
         "source": "capability.sah2e.p6-documentation-soft-skills",
         "target": "capability.sah2e.ch19"
       },
       {
-        "id": "e158",
+        "id": "e178",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.acquiring-pre-sales-skills"
       },
       {
-        "id": "e159",
+        "id": "e179",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.presenting-to-c-level-executives"
       },
       {
-        "id": "e160",
+        "id": "e180",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.taking-ownership-and-accountability"
       },
       {
-        "id": "e161",
+        "id": "e181",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.strategy-execution-with-okrs"
       },
       {
-        "id": "e162",
+        "id": "e182",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.thinking-big"
       },
       {
-        "id": "e163",
+        "id": "e183",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.being-flexible-and-adaptable"
       },
       {
-        "id": "e164",
+        "id": "e184",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.design-thinking"
       },
       {
-        "id": "e165",
+        "id": "e185",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.being-a-builder-by-engaging-in-coding-hands-on"
       },
       {
-        "id": "e166",
+        "id": "e186",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.becoming-better-with-continuous-learning"
       },
       {
-        "id": "e167",
+        "id": "e187",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.being-a-mentor-to-others"
       },
       {
-        "id": "e168",
+        "id": "e188",
         "kind": "contains",
         "source": "capability.sah2e.ch19",
         "target": "concept.sah2e.ch19.becoming-a-technology-evangelist-and-thought-leader"
       },
       {
-        "id": "e169",
+        "id": "e189",
         "kind": "relates_to",
         "source": "capability.sah2e.ch03",
         "target": "capability.sah2e.ch07"
       },
       {
-        "id": "e170",
+        "id": "e190",
         "kind": "relates_to",
         "source": "capability.sah2e.ch03",
         "target": "capability.sah2e.ch08"
       },
       {
-        "id": "e171",
+        "id": "e191",
         "kind": "relates_to",
         "source": "capability.sah2e.ch03",
         "target": "capability.sah2e.ch09"
       },
       {
-        "id": "e172",
+        "id": "e192",
         "kind": "relates_to",
         "source": "capability.sah2e.ch03",
         "target": "capability.sah2e.ch10"
       },
       {
-        "id": "e173",
+        "id": "e193",
         "kind": "relates_to",
         "source": "capability.sah2e.ch03",
         "target": "capability.sah2e.ch11"
       },
       {
-        "id": "e174",
+        "id": "e194",
         "kind": "relates_to",
         "source": "capability.sah2e.ch04",
         "target": "capability.sah2e.ch06"
       },
       {
-        "id": "e175",
+        "id": "e195",
         "kind": "relates_to",
         "source": "capability.sah2e.ch01",
         "target": "capability.sah2e.ch05"
       },
       {
-        "id": "e176",
+        "id": "e196",
         "kind": "relates_to",
         "source": "capability.sah2e.ch05",
         "target": "capability.sah2e.ch17"
       },
       {
-        "id": "e177",
+        "id": "e197",
         "kind": "relates_to",
         "source": "capability.sah2e.ch08",
         "target": "capability.sah2e.ch12"
       },
       {
-        "id": "e178",
+        "id": "e198",
         "kind": "relates_to",
         "source": "capability.sah2e.ch10",
         "target": "capability.sah2e.ch12"
       },
       {
-        "id": "e179",
+        "id": "e199",
         "kind": "relates_to",
         "source": "capability.sah2e.ch04",
         "target": "capability.sah2e.ch12"
       },
       {
-        "id": "e180",
+        "id": "e200",
         "kind": "relates_to",
         "source": "capability.sah2e.ch13",
         "target": "capability.sah2e.ch14"
       },
       {
-        "id": "e181",
+        "id": "e201",
         "kind": "relates_to",
         "source": "capability.sah2e.ch13",
         "target": "capability.sah2e.ch15"
       },
       {
-        "id": "e182",
+        "id": "e202",
         "kind": "relates_to",
         "source": "capability.sah2e.ch02",
         "target": "capability.sah2e.ch18"
       },
       {
-        "id": "e183",
+        "id": "e203",
         "kind": "relates_to",
         "source": "capability.sah2e.ch02",
         "target": "capability.sah2e.ch19"
       },
       {
-        "id": "e184",
+        "id": "e204",
         "kind": "relates_to",
         "source": "capability.sah2e.ch06",
         "target": "capability.sah2e.ch07"
       },
       {
-        "id": "e185",
+        "id": "e205",
         "kind": "relates_to",
         "source": "capability.sah2e.ch06",
         "target": "capability.sah2e.ch09"
       },
       {
-        "id": "e186",
+        "id": "e206",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.global-compliance",
         "target": "capability.sah2e.ch08"
       },
       {
-        "id": "e187",
+        "id": "e207",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.soa-to-microservices",
         "target": "capability.sah2e.ch06"
       },
       {
-        "id": "e188",
+        "id": "e208",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.ch1-nfr",
         "target": "capability.sah2e.ch03"
       },
       {
-        "id": "e189",
+        "id": "e209",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.cloud-deployment-models",
         "target": "capability.sah2e.ch05"
       },
       {
-        "id": "e190",
+        "id": "e210",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.cloud-service-models",
         "target": "capability.sah2e.ch06"
       },
       {
-        "id": "e191",
+        "id": "e211",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.cloud-native-thinking",
         "target": "capability.sah2e.ch05"
       },
       {
-        "id": "e192",
+        "id": "e212",
         "kind": "relates_to",
         "source": "concept.sah2e.ch01.cloud-native-thinking",
         "target": "capability.sah2e.ch06"
       },
       {
-        "id": "e193",
+        "id": "e213",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.cloud-architect",
         "target": "capability.sah2e.ch05"
       },
       {
-        "id": "e194",
+        "id": "e214",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.architect-evangelist",
         "target": "capability.sah2e.ch19"
       },
       {
-        "id": "e195",
+        "id": "e215",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.network-architect",
         "target": "capability.sah2e.ch08"
       },
       {
-        "id": "e196",
+        "id": "e216",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.data-architect",
         "target": "capability.sah2e.ch13"
       },
       {
-        "id": "e197",
+        "id": "e217",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.ml-architect",
         "target": "capability.sah2e.ch14"
       },
       {
-        "id": "e198",
+        "id": "e218",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.security-architect",
         "target": "capability.sah2e.ch08"
       },
       {
-        "id": "e199",
+        "id": "e219",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.devops-architect",
         "target": "capability.sah2e.ch12"
       },
       {
-        "id": "e200",
+        "id": "e220",
         "kind": "relates_to",
         "source": "concept.sah2e.ch02.ch2-nfr-questions",
         "target": "capability.sah2e.ch03"
+      },
+      {
+        "id": "e221",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch02.sa-design-ownership",
+        "target": "capability.sah2e.ch18"
+      },
+      {
+        "id": "e222",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch02.agile-architecture",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e223",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.horizontal-vertical-scaling",
+        "target": "capability.sah2e.ch07"
+      },
+      {
+        "id": "e224",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.static-content-cdn",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e225",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.session-externalization",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e226",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.database-scaling",
+        "target": "capability.sah2e.ch07"
+      },
+      {
+        "id": "e227",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.multi-az-self-healing",
+        "target": "capability.sah2e.ch09"
+      },
+      {
+        "id": "e228",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.ha-vs-fault-tolerance",
+        "target": "capability.sah2e.ch09"
+      },
+      {
+        "id": "e229",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.dr-strategies",
+        "target": "capability.sah2e.ch09"
+      },
+      {
+        "id": "e230",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.dr-strategies",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e231",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.api-extensibility",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e232",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.design-for-operation",
+        "target": "capability.sah2e.ch10"
+      },
+      {
+        "id": "e233",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.design-for-operation",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e234",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.security-five-layers",
+        "target": "capability.sah2e.ch08"
+      },
+      {
+        "id": "e235",
+        "kind": "relates_to",
+        "source": "concept.sah2e.ch03.cost-ghost-resources",
+        "target": "capability.sah2e.ch11"
       }
     ]
   },

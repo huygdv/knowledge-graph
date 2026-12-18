@@ -10,4 +10,4 @@ Workspace → **Manage packs** → **Import pack** → chọn file `.kg.json`.
 
 | Loại | Mục | Trạng thái |
 |---|---|---|
-| Sách | [Solutions Architect's Handbook (2nd ed.)](books/solutions-architects-handbook-2e/README.md) | reading: Ch1 đủ, Ch2 tới tr. 39 có ghi chú từ sách; các chương khác tổng hợp |
+| Sách | [Solutions Architect's Handbook (2nd ed.)](books/solutions-architects-handbook-2e/README.md) | reading: Ch1–3 có ghi chú từ sách, Ch4 mới có trang mở đầu; các chương khác tổng hợp |
