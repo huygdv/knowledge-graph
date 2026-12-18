@@ -1,0 +1,1325 @@
+{
+  "book": {
+    "slug": "solutions-architects-handbook-2e",
+    "title": "Solutions Architect's Handbook",
+    "edition": "Second Edition",
+    "subtitle": "Kick-start your career as a solutions architect by learning architecture design principles and strategies",
+    "authors": [
+      "Saurabh Shrivastava",
+      "Neelanjali Srivastav"
+    ],
+    "foreword": [
+      "Rajesh Sheth (GM, Messaging and Streaming, AWS)",
+      "Rohan Karmarkar (Director, Solutions Architecture, AWS)"
+    ],
+    "publisher": "Packt (Expert Insight)",
+    "year": 2022,
+    "isbn": "9781801816618",
+    "pages": 539,
+    "audience": "Lập trình viên, system engineer, DevOps engineer, kiến trúc sư và trưởng nhóm muốn trở thành Solutions Architect",
+    "prereq": "Kinh nghiệm thiết kế kiến trúc phần mềm; hiểu cơ bản một public cloud (ví dụ AWS). Không phụ thuộc ngôn ngữ/framework cụ thể.",
+    "summary": "Sách đi từ định nghĩa và vai trò của Solution Architect, qua các thuộc tính và nguyên tắc thiết kế, cloud migration và design pattern, rồi đào sâu 5 trụ cột (hiệu năng, bảo mật, độ tin cậy, vận hành, chi phí). Phần sau mở rộng sang DevOps, data, ML, IoT, quantum, hiện đại hoá hệ thống cũ, tài liệu kiến trúc (SAD) và kỹ năng mềm."
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Nền tảng & vai trò",
+      "en": "Foundations & Role",
+      "color": "#E8833A",
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Thuộc tính & nguyên tắc thiết kế",
+      "en": "Attributes & Principles",
+      "color": "#D4A72C",
+      "chapters": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Cloud & mẫu kiến trúc",
+      "en": "Cloud & Patterns",
+      "color": "#4C9F70",
+      "chapters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "5 trụ cột kiến trúc",
+      "en": "Architecture Pillars",
+      "color": "#3B82C4",
+      "chapters": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Thực thi & công nghệ mở rộng",
+      "en": "Delivery & Emerging Tech",
+      "color": "#8E6BC9",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Tài liệu & kỹ năng mềm",
+      "en": "Documentation & Soft Skills",
+      "color": "#C2577A",
+      "chapters": [
+        18,
+        19
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Meaning of Solution Architecture",
+      "vi": "Ý nghĩa của kiến trúc giải pháp",
+      "pages": [
+        1,
+        20
+      ],
+      "summary": "Định nghĩa solution architecture, vì sao cần nó và những lợi ích khi có kiến trúc rõ ràng; giới thiệu cách tư duy kiến trúc trên public cloud.",
+      "keywords": [
+        "solution architecture",
+        "NFR",
+        "public/private/hybrid cloud",
+        "cloud-native"
+      ],
+      "sections": [
+        {
+          "title": "What is solution architecture?",
+          "sub": []
+        },
+        {
+          "title": "The evolution of solution architecture",
+          "sub": []
+        },
+        {
+          "title": "Why is solution architecture important?",
+          "sub": []
+        },
+        {
+          "title": "The benefits of solution architecture",
+          "sub": [
+            "Business needs & quality of delivery",
+            "Selecting the best technology platform",
+            "Solution constraints and issues",
+            "Resource and cost management",
+            "Solution delivery & project life cycle",
+            "Non-functional requirements"
+          ]
+        },
+        {
+          "title": "Solution architecture in the public cloud",
+          "sub": [
+            "What is the public cloud?",
+            "Public, private, and hybrid clouds",
+            "The public cloud architecture",
+            "Thinking cloud-native architecture",
+            "Public cloud providers & service offerings"
+          ]
+        }
+      ],
+      "part": "P1",
+      "file": "chapters/ch01-the-meaning-of-solution-architecture.md"
+    },
+    {
+      "n": 2,
+      "title": "Solution Architects in an Organization",
+      "vi": "Solution Architect trong tổ chức",
+      "pages": [
+        21,
+        53
+      ],
+      "summary": "Phân loại vai trò kiến trúc sư (tổng quát và chuyên sâu), trách nhiệm cụ thể của SA từ phân tích yêu cầu tới vận hành sau go-live, và cách SA hoạt động trong tổ chức agile.",
+      "keywords": [
+        "enterprise/solution/technical/cloud architect",
+        "specialist architect",
+        "stakeholder",
+        "PoC",
+        "agile",
+        "scrum"
+      ],
+      "sections": [
+        {
+          "title": "Types of roles for a solution architect",
+          "sub": [
+            "Generalist: Enterprise, Solution, Technical, Cloud architect, Architect evangelist",
+            "Specialist: Infrastructure, Network, Data, ML, Security, DevOps architect"
+          ]
+        },
+        {
+          "title": "Understanding a solution architect's responsibilities",
+          "sub": [
+            "Analyzing user requirements",
+            "Defining non-functional requirements",
+            "Engaging stakeholders",
+            "Handling architecture constraints",
+            "Making technology selections",
+            "Proof of concept & prototype",
+            "Designing solutions and staying through delivery",
+            "Post-launch operability and maintenance",
+            "Working as a technology evangelist"
+          ]
+        },
+        {
+          "title": "Solution architects in an agile organization",
+          "sub": [
+            "Why agile?",
+            "Agile manifesto",
+            "Agile process & terminology (Scrum ceremonies, tools)",
+            "Agile versus waterfall",
+            "Agile architecture"
+          ]
+        }
+      ],
+      "part": "P1",
+      "file": "chapters/ch02-solution-architects-in-an-organization.md"
+    },
+    {
+      "n": 3,
+      "title": "Attributes of the Solution Architecture",
+      "vi": "Các thuộc tính của kiến trúc giải pháp",
+      "pages": [
+        53,
+        77
+      ],
+      "summary": "Các thuộc tính chất lượng (quality attributes) mà một kiến trúc tốt phải cân bằng: mở rộng, sẵn sàng, chịu lỗi, DR, mở rộng tính năng, khả dụng, khả chuyển, vận hành, bảo mật và chi phí.",
+      "keywords": [
+        "scalability",
+        "elasticity",
+        "HA",
+        "fault tolerance",
+        "DR",
+        "portability",
+        "maintainability",
+        "security",
+        "cost"
+      ],
+      "sections": [
+        {
+          "title": "Scalability and elasticity",
+          "sub": [
+            "The capacity dilemma in scaling",
+            "Static content scaling",
+            "Server fleet elasticity",
+            "Database scaling"
+          ]
+        },
+        {
+          "title": "High availability and resiliency",
+          "sub": []
+        },
+        {
+          "title": "Fault tolerance and redundancy",
+          "sub": []
+        },
+        {
+          "title": "Disaster recovery and business continuity",
+          "sub": []
+        },
+        {
+          "title": "Extensibility and reusability",
+          "sub": []
+        },
+        {
+          "title": "Usability and accessibility",
+          "sub": []
+        },
+        {
+          "title": "Portability and interoperability",
+          "sub": []
+        },
+        {
+          "title": "Operational excellence and maintainability",
+          "sub": []
+        },
+        {
+          "title": "Security and compliance",
+          "sub": [
+            "Authentication & authorization",
+            "Web, network, infrastructure, data security"
+          ]
+        },
+        {
+          "title": "Cost optimization and budget",
+          "sub": []
+        }
+      ],
+      "part": "P2",
+      "file": "chapters/ch03-attributes-of-the-solution-architecture.md"
+    },
+    {
+      "n": 4,
+      "title": "Principles of Solution Architecture Design",
+      "vi": "Nguyên tắc thiết kế kiến trúc",
+      "pages": [
+        77,
+        103
+      ],
+      "summary": "Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi.",
+      "keywords": [
+        "predictive/reactive scaling",
+        "immutable infrastructure",
+        "canary",
+        "loose coupling",
+        "MVP",
+        "automation"
+      ],
+      "sections": [
+        {
+          "title": "Scaling workloads",
+          "sub": [
+            "Predictive scaling",
+            "Reactive scaling"
+          ]
+        },
+        {
+          "title": "Building a resilient architecture",
+          "sub": []
+        },
+        {
+          "title": "Design for performance",
+          "sub": []
+        },
+        {
+          "title": "Using replaceable resources",
+          "sub": [
+            "Immutable infrastructure",
+            "Canary testing"
+          ]
+        },
+        {
+          "title": "Think loose coupling",
+          "sub": []
+        },
+        {
+          "title": "Think service not server",
+          "sub": []
+        },
+        {
+          "title": "Right storage for the right requirements",
+          "sub": []
+        },
+        {
+          "title": "Think data-driven design",
+          "sub": []
+        },
+        {
+          "title": "Overcoming architectural constraints",
+          "sub": []
+        },
+        {
+          "title": "Minimum viable product approach",
+          "sub": []
+        },
+        {
+          "title": "Adding security everywhere",
+          "sub": []
+        },
+        {
+          "title": "Applying automation everywhere",
+          "sub": []
+        }
+      ],
+      "part": "P2",
+      "file": "chapters/ch04-principles-of-solution-architecture-design.md"
+    },
+    {
+      "n": 5,
+      "title": "Cloud Migration and Hybrid Cloud Architecture Design",
+      "vi": "Di chuyển lên cloud & kiến trúc hybrid",
+      "pages": [
+        103,
+        145
+      ],
+      "summary": "Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud.",
+      "keywords": [
+        "7R",
+        "lift and shift",
+        "migration plan",
+        "cutover",
+        "hybrid cloud",
+        "multi-cloud"
+      ],
+      "sections": [
+        {
+          "title": "Benefits of cloud native architecture",
+          "sub": []
+        },
+        {
+          "title": "Popular public cloud choices",
+          "sub": []
+        },
+        {
+          "title": "Creating a cloud migration strategy",
+          "sub": [
+            "Lift & Shift: Rehost, Replatform, Relocate",
+            "Cloud native: Refactor, Repurchase",
+            "Retain or Retire"
+          ]
+        },
+        {
+          "title": "Steps for cloud migration",
+          "sub": [
+            "Discovering your workload",
+            "Analyzing the information",
+            "Creating a migration plan",
+            "Designing the application",
+            "Performing migration (data, server)",
+            "Integration, validation, cutover (live cutover)",
+            "Operating the cloud application",
+            "Application optimization in the cloud"
+          ]
+        },
+        {
+          "title": "Creating hybrid cloud architecture",
+          "sub": []
+        },
+        {
+          "title": "Taking a multi-cloud approach",
+          "sub": []
+        },
+        {
+          "title": "Designing cloud native architecture",
+          "sub": []
+        }
+      ],
+      "part": "P3",
+      "file": "chapters/ch05-cloud-migration-and-hybrid-cloud-architecture-design.md"
+    },
+    {
+      "n": 6,
+      "title": "Solution Architecture Design Patterns",
+      "vi": "Các mẫu thiết kế kiến trúc",
+      "pages": [
+        145,
+        199
+      ],
+      "summary": "Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh.",
+      "keywords": [
+        "n-tier",
+        "SaaS multi-tenant",
+        "SOA",
+        "microservices",
+        "event-driven",
+        "pub/sub",
+        "cache",
+        "circuit breaker",
+        "bulkhead",
+        "container",
+        "anti-patterns"
+      ],
+      "sections": [
+        {
+          "title": "Building an n-tier layered architecture",
+          "sub": [
+            "Web layer",
+            "Application layer",
+            "Database layer"
+          ]
+        },
+        {
+          "title": "Creating a multi-tenant SaaS-based architecture",
+          "sub": []
+        },
+        {
+          "title": "Building stateless and stateful architecture designs",
+          "sub": []
+        },
+        {
+          "title": "Understanding service-oriented architecture",
+          "sub": [
+            "SOAP",
+            "RESTful",
+            "SOA-based e-commerce example"
+          ]
+        },
+        {
+          "title": "Building a serverless architecture",
+          "sub": []
+        },
+        {
+          "title": "Creating a microservice architecture",
+          "sub": [
+            "Real-time voting app reference"
+          ]
+        },
+        {
+          "title": "Building a queue-based architecture",
+          "sub": [
+            "Queuing chain pattern",
+            "Job observer pattern"
+          ]
+        },
+        {
+          "title": "Creating an event-driven architecture",
+          "sub": [
+            "Publisher/subscriber",
+            "Event stream"
+          ]
+        },
+        {
+          "title": "Building a cache-based architecture",
+          "sub": [
+            "Cache distribution (3-tier)",
+            "Rename distribution",
+            "Cache proxy",
+            "Rewrite proxy",
+            "App caching",
+            "Memcached vs Redis"
+          ]
+        },
+        {
+          "title": "Circuit breaker pattern",
+          "sub": []
+        },
+        {
+          "title": "Bulkheads pattern",
+          "sub": []
+        },
+        {
+          "title": "Floating IP pattern",
+          "sub": []
+        },
+        {
+          "title": "Deploying an application with a container",
+          "sub": [
+            "Benefits",
+            "Deployment",
+            "Container-based architecture"
+          ]
+        },
+        {
+          "title": "Database handling in application architecture",
+          "sub": [
+            "High-availability database pattern"
+          ]
+        },
+        {
+          "title": "Avoiding anti-patterns in solution architecture",
+          "sub": []
+        }
+      ],
+      "part": "P3",
+      "file": "chapters/ch06-solution-architecture-design-patterns.md"
+    },
+    {
+      "n": 7,
+      "title": "Performance Considerations",
+      "vi": "Hiệu năng",
+      "pages": [
+        199,
+        229
+      ],
+      "summary": "Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng.",
+      "keywords": [
+        "latency",
+        "throughput",
+        "concurrency",
+        "caching",
+        "serverless",
+        "block/file/object storage",
+        "OLTP/OLAP",
+        "DNS routing",
+        "load balancer",
+        "auto-scaling"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for architecture performance",
+          "sub": [
+            "Reducing latency",
+            "Improving throughput",
+            "Handling concurrency",
+            "Applying caching"
+          ]
+        },
+        {
+          "title": "Technology selection for performance optimization",
+          "sub": [
+            "Compute: server instance, containers, serverless",
+            "Storage: block/SAN, file/NAS, object",
+            "Database: OLTP, NoSQL, OLAP, search",
+            "Network: DNS routing, load balancer, auto-scaling"
+          ]
+        },
+        {
+          "title": "Managing performance monitoring",
+          "sub": []
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch07-performance-considerations.md"
+    },
+    {
+      "n": 8,
+      "title": "Security Considerations",
+      "vi": "Bảo mật",
+      "pages": [
+        229,
+        269
+      ],
+      "summary": "Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud.",
+      "keywords": [
+        "IAM",
+        "SSO",
+        "SAML",
+        "OAuth/OIDC",
+        "JWT",
+        "OWASP",
+        "IDS/IPS",
+        "encryption at rest/in transit",
+        "compliance",
+        "shared responsibility"
+      ],
+      "sections": [
+        {
+          "title": "Designing principles for architectural security",
+          "sub": [
+            "AuthN/AuthZ control",
+            "Security everywhere",
+            "Reducing blast radius",
+            "Monitoring & auditing",
+            "Automating everything",
+            "Protecting data",
+            "Responding to incidents"
+          ]
+        },
+        {
+          "title": "Selecting technology for architectural security",
+          "sub": [
+            "User identity & access management (Kerberos, AD, SAML, OAuth/OIDC, JWT)",
+            "Handling web security",
+            "Securing app & infrastructure (hardening, secure code, firewall, IDS/IPS)",
+            "Data security (classification, encryption at rest/in transit)"
+          ]
+        },
+        {
+          "title": "Security and compliance certifications",
+          "sub": []
+        },
+        {
+          "title": "The cloud's shared security responsibility model",
+          "sub": []
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch08-security-considerations.md"
+    },
+    {
+      "n": 9,
+      "title": "Architectural Reliability Considerations",
+      "vi": "Độ tin cậy",
+      "pages": [
+        269,
+        291
+      ],
+      "summary": "Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site.",
+      "keywords": [
+        "self-healing",
+        "RTO",
+        "RPO",
+        "replication",
+        "backup & restore",
+        "pilot light",
+        "warm standby",
+        "multi-site"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for architectural reliability",
+          "sub": [
+            "Self-healing",
+            "Automation",
+            "Distributed system",
+            "Monitoring & adding capacity",
+            "Recovery validation"
+          ]
+        },
+        {
+          "title": "Technology selection for architectural reliability",
+          "sub": [
+            "Planning RTO & RPO",
+            "Replicating data (sync vs async, methods)",
+            "Planning DR: Backup & restore → Pilot light → Warm standby → Multi-site",
+            "DR best practices"
+          ]
+        },
+        {
+          "title": "Improving reliability with the cloud",
+          "sub": []
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch09-architectural-reliability-considerations.md"
+    },
+    {
+      "n": 10,
+      "title": "Operational Excellence Considerations",
+      "vi": "Vận hành xuất sắc",
+      "pages": [
+        291,
+        319
+      ],
+      "summary": "Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit.",
+      "keywords": [
+        "runbook",
+        "IT asset management",
+        "configuration management",
+        "monitoring",
+        "incident response",
+        "RCA",
+        "IT operations analytics"
+      ],
+      "sections": [
+        {
+          "title": "Designing principles for operational excellence",
+          "sub": [
+            "Automating manual tasks",
+            "Incremental & reversible changes",
+            "Predicting failures",
+            "Learning from mistakes",
+            "Keeping the runbook updated"
+          ]
+        },
+        {
+          "title": "Selecting technologies for operational excellence",
+          "sub": [
+            "Planning: IT asset mgmt, configuration mgmt",
+            "Functioning: system health monitoring, alerts & incident response",
+            "Improving: ITOA, root cause analysis, auditing & reporting"
+          ]
+        },
+        {
+          "title": "Achieving operational excellence in the public cloud",
+          "sub": []
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch10-operational-excellence-considerations.md"
+    },
+    {
+      "n": 11,
+      "title": "Cost Considerations",
+      "vi": "Chi phí",
+      "pages": [
+        319,
+        341
+      ],
+      "summary": "Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách & dự báo, service catalog, theo dõi chi tiêu; giảm độ phức tạp, tăng hiệu suất IT, chuẩn hoá & governance (cost tagging) và cost optimization trên cloud.",
+      "keywords": [
+        "TCO",
+        "budget & forecast",
+        "service catalog",
+        "cost tagging",
+        "governance",
+        "FinOps"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for cost optimization",
+          "sub": [
+            "Total cost of ownership",
+            "Budget & forecast",
+            "Demand & service catalogs",
+            "Tracking expenditure",
+            "Continuous cost optimization"
+          ]
+        },
+        {
+          "title": "Techniques for cost optimization",
+          "sub": [
+            "Reducing architectural complexity",
+            "Increasing IT efficiency",
+            "Standardization & governance (resource cost tagging)",
+            "Monitoring cost usage & report"
+          ]
+        },
+        {
+          "title": "Cost optimization in the public cloud",
+          "sub": []
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch11-cost-considerations.md"
+    },
+    {
+      "n": 12,
+      "title": "DevOps and Solution Architecture Framework",
+      "vi": "DevOps & khung kiến trúc",
+      "pages": [
+        341,
+        375
+      ],
+      "summary": "DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline.",
+      "keywords": [
+        "CI/CD",
+        "IaC",
+        "DevSecOps",
+        "blue-green",
+        "rolling",
+        "immutable deployment",
+        "A/B testing",
+        "pipeline"
+      ],
+      "sections": [
+        {
+          "title": "Introducing DevOps",
+          "sub": [
+            "Benefits",
+            "Components: CI/CD, continuous monitoring, IaC, configuration management"
+          ]
+        },
+        {
+          "title": "Introducing DevSecOps",
+          "sub": []
+        },
+        {
+          "title": "Combining DevSecOps and CI/CD",
+          "sub": []
+        },
+        {
+          "title": "Implementing a CD strategy",
+          "sub": [
+            "In-place",
+            "Rolling",
+            "Blue-green",
+            "Red-black",
+            "Immutable"
+          ]
+        },
+        {
+          "title": "Continuous testing in the CI/CD pipeline",
+          "sub": [
+            "A/B testing"
+          ]
+        },
+        {
+          "title": "Using DevOps tools for CI/CD",
+          "sub": [
+            "Code editor",
+            "Source code management",
+            "CI server",
+            "Code deployment",
+            "Code pipeline"
+          ]
+        },
+        {
+          "title": "Implementing DevOps best practices",
+          "sub": []
+        },
+        {
+          "title": "Building DevOps and DevSecOps in the cloud",
+          "sub": []
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch12-devops-and-solution-architecture-framework.md"
+    },
+    {
+      "n": 13,
+      "title": "Data Engineering for Solution Architecture",
+      "vi": "Kỹ thuật dữ liệu",
+      "pages": [
+        375,
+        415
+      ],
+      "summary": "Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming.",
+      "keywords": [
+        "big data pipeline",
+        "ingestion",
+        "NoSQL",
+        "object storage",
+        "data lake",
+        "lakehouse",
+        "data mesh",
+        "streaming"
+      ],
+      "sections": [
+        {
+          "title": "What is big data architecture?",
+          "sub": []
+        },
+        {
+          "title": "Designing big data processing pipelines",
+          "sub": []
+        },
+        {
+          "title": "Data ingestion",
+          "sub": [
+            "Technology choices",
+            "Ingesting data to the cloud"
+          ]
+        },
+        {
+          "title": "Storing data",
+          "sub": [
+            "Structured, NoSQL, search, unstructured, object, blockchain, streaming data stores"
+          ]
+        },
+        {
+          "title": "Processing data and performing analytics",
+          "sub": []
+        },
+        {
+          "title": "Visualizing data",
+          "sub": []
+        },
+        {
+          "title": "Designing big data architectures",
+          "sub": [
+            "Data lake",
+            "Lakehouse",
+            "Data mesh",
+            "Streaming data architecture"
+          ]
+        },
+        {
+          "title": "Big data architecture best practices",
+          "sub": []
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch13-data-engineering-for-solution-architecture.md"
+    },
+    {
+      "n": 14,
+      "title": "Machine Learning Architecture",
+      "vi": "Kiến trúc Machine Learning",
+      "pages": [
+        415,
+        437
+      ],
+      "summary": "Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning.",
+      "keywords": [
+        "supervised/unsupervised",
+        "overfitting",
+        "ML lifecycle",
+        "reference architecture",
+        "MLOps",
+        "deep learning"
+      ],
+      "sections": [
+        {
+          "title": "What is machine learning?",
+          "sub": []
+        },
+        {
+          "title": "Working with data science and ML",
+          "sub": [
+            "Overfitting vs underfitting",
+            "Supervised & unsupervised algorithms"
+          ]
+        },
+        {
+          "title": "Machine learning in the cloud",
+          "sub": []
+        },
+        {
+          "title": "Building machine learning architecture",
+          "sub": [
+            "Prepare & label",
+            "Select & build",
+            "Train & tune",
+            "Deploy & manage"
+          ]
+        },
+        {
+          "title": "Machine learning reference architecture",
+          "sub": []
+        },
+        {
+          "title": "Machine learning operations",
+          "sub": [
+            "MLOps principles",
+            "MLOps best practices"
+          ]
+        },
+        {
+          "title": "Deep learning",
+          "sub": []
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch14-machine-learning-architecture.md"
+    },
+    {
+      "n": 15,
+      "title": "The Internet of Things Architecture",
+      "vi": "Kiến trúc IoT",
+      "pages": [
+        437,
+        457
+      ],
+      "summary": "Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi xử lý), kết nối & điều khiển, phân tích dữ liệu IoT, IoT trên cloud, IoT công nghiệp với connected factory và digital twin.",
+      "keywords": [
+        "IoT device management",
+        "MQTT",
+        "edge",
+        "IIoT",
+        "connected factory",
+        "digital twin"
+      ],
+      "sections": [
+        {
+          "title": "What is the Internet of Things?",
+          "sub": []
+        },
+        {
+          "title": "Components of IoT architecture",
+          "sub": [
+            "Managing IoT devices (microcontroller, microprocessor)",
+            "Connecting & controlling devices",
+            "Analytics on IoT data"
+          ]
+        },
+        {
+          "title": "IoT in the cloud",
+          "sub": []
+        },
+        {
+          "title": "Building an industrial IoT solution",
+          "sub": [
+            "Connected Factory architecture",
+            "Implementing a digital twin"
+          ]
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch15-the-internet-of-things-architecture.md"
+    },
+    {
+      "n": 16,
+      "title": "Quantum Computing",
+      "vi": "Điện toán lượng tử",
+      "pages": [
+        457,
+        473
+      ],
+      "summary": "Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud.",
+      "keywords": [
+        "qubit",
+        "superposition",
+        "entanglement",
+        "quantum gates",
+        "quantum circuits"
+      ],
+      "sections": [
+        {
+          "title": "Building blocks of quantum computers",
+          "sub": [
+            "Qubits",
+            "Superposition",
+            "Entanglement"
+          ]
+        },
+        {
+          "title": "Working mechanism of quantum computers",
+          "sub": [
+            "Quantum gates (Pauli, Hadamard, others)",
+            "Quantum circuits"
+          ]
+        },
+        {
+          "title": "Types of quantum computers",
+          "sub": []
+        },
+        {
+          "title": "Quantum computing in real life",
+          "sub": []
+        },
+        {
+          "title": "Quantum computing in the cloud",
+          "sub": []
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch16-quantum-computing.md"
+    },
+    {
+      "n": 17,
+      "title": "Rearchitecting Legacy Systems",
+      "vi": "Tái kiến trúc hệ thống cũ",
+      "pages": [
+        473,
+        497
+      ],
+      "summary": "Thách thức của hệ thống legacy và động lực hiện đại hoá; đánh giá ứng dụng, chọn cách tiếp cận (encapsulate/rehost/replatform, refactor/rearchitect, redesign/replace), chiến lược lên cloud và di chuyển mainframe, tách ứng dụng dùng chung code.",
+      "keywords": [
+        "legacy modernization",
+        "encapsulation",
+        "rearchitecting",
+        "mainframe migration",
+        "decoupling",
+        "message queue"
+      ],
+      "sections": [
+        {
+          "title": "Challenges of legacy systems",
+          "sub": [
+            "Keeping up with user demand",
+            "Higher maintenance cost",
+            "Skills & documentation shortage",
+            "Security vulnerabilities",
+            "Incompatibility"
+          ]
+        },
+        {
+          "title": "Benefits of system modernization",
+          "sub": []
+        },
+        {
+          "title": "Defining a strategy for system modernization",
+          "sub": [
+            "Assessment of a legacy application",
+            "Defining the modernization approach"
+          ]
+        },
+        {
+          "title": "Legacy system modernization techniques",
+          "sub": [
+            "Encapsulation, rehosting, replatforming",
+            "Refactoring & rearchitecting",
+            "Redesigning & replacing"
+          ]
+        },
+        {
+          "title": "Cloud migration strategy for legacy systems",
+          "sub": [
+            "Documentation & support"
+          ]
+        },
+        {
+          "title": "Mainframe migration with the public cloud",
+          "sub": [
+            "Standalone apps",
+            "Shared code apps: decouple via standalone API, shared library, message queues"
+          ]
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch17-rearchitecting-legacy-systems.md"
+    },
+    {
+      "n": 18,
+      "title": "Solution Architecture Document",
+      "vi": "Tài liệu kiến trúc giải pháp (SAD)",
+      "pages": [
+        497,
+        517
+      ],
+      "summary": "Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ.",
+      "keywords": [
+        "SAD",
+        "architecture views",
+        "information/application/data/integration/infrastructure/security architecture",
+        "RFP",
+        "RFI",
+        "RFQ"
+      ],
+      "sections": [
+        {
+          "title": "Purpose of the SAD",
+          "sub": []
+        },
+        {
+          "title": "Views of the SAD",
+          "sub": []
+        },
+        {
+          "title": "Structure of the SAD",
+          "sub": [
+            "Solution overview",
+            "Business context",
+            "Conceptual solution overview",
+            "Solution architecture: information, application, data, integration, infrastructure, security",
+            "Solution implementation",
+            "Solution management",
+            "Appendix"
+          ]
+        },
+        {
+          "title": "IT procurement documentation",
+          "sub": []
+        }
+      ],
+      "part": "P6",
+      "file": "chapters/ch18-solution-architecture-document.md"
+    },
+    {
+      "n": 19,
+      "title": "Learning Soft Skills to Become a Better Solution Architect",
+      "vi": "Kỹ năng mềm của Solution Architect",
+      "pages": [
+        517,
+        535
+      ],
+      "summary": "Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ.",
+      "keywords": [
+        "pre-sales",
+        "C-level communication",
+        "ownership",
+        "OKR",
+        "design thinking",
+        "mentoring",
+        "thought leadership"
+      ],
+      "sections": [
+        {
+          "title": "Acquiring pre-sales skills",
+          "sub": []
+        },
+        {
+          "title": "Presenting to C-level executives",
+          "sub": []
+        },
+        {
+          "title": "Taking ownership and accountability",
+          "sub": []
+        },
+        {
+          "title": "Strategy execution with OKRs",
+          "sub": []
+        },
+        {
+          "title": "Thinking big",
+          "sub": []
+        },
+        {
+          "title": "Being flexible and adaptable",
+          "sub": []
+        },
+        {
+          "title": "Design thinking",
+          "sub": []
+        },
+        {
+          "title": "Being a builder by engaging in coding hands-on",
+          "sub": []
+        },
+        {
+          "title": "Becoming better with continuous learning",
+          "sub": []
+        },
+        {
+          "title": "Being a mentor to others",
+          "sub": []
+        },
+        {
+          "title": "Becoming a technology evangelist and thought leader",
+          "sub": []
+        }
+      ],
+      "part": "P6",
+      "file": "chapters/ch19-learning-soft-skills-to-become-a-better-solution-architect.md"
+    }
+  ],
+  "links": [
+    {
+      "from": 3,
+      "to": 7,
+      "label": "Scalability → đào sâu ở Hiệu năng"
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "label": "Security & compliance → Bảo mật"
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "label": "HA, fault tolerance, DR → Độ tin cậy"
+    },
+    {
+      "from": 3,
+      "to": 10,
+      "label": "Maintainability → Vận hành"
+    },
+    {
+      "from": 3,
+      "to": 11,
+      "label": "Cost & budget → Chi phí"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": "Nguyên tắc → hiện thực bằng pattern"
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Tư duy cloud-native → migration"
+    },
+    {
+      "from": 5,
+      "to": 17,
+      "label": "Chiến lược R → hiện đại hoá legacy"
+    },
+    {
+      "from": 8,
+      "to": 12,
+      "label": "Security everywhere → DevSecOps"
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "label": "Automation → CI/CD, IaC"
+    },
+    {
+      "from": 4,
+      "to": 12,
+      "label": "Immutable infra, canary → chiến lược deploy"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "label": "Data pipeline → ML"
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "label": "Analytics → dữ liệu IoT"
+    },
+    {
+      "from": 2,
+      "to": 18,
+      "label": "Trách nhiệm SA → tài liệu SAD"
+    },
+    {
+      "from": 2,
+      "to": 19,
+      "label": "Vai trò SA → kỹ năng mềm"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": "Cache pattern ↔ caching hiệu năng"
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "label": "Circuit breaker, bulkhead → reliability"
+    }
+  ]
+}

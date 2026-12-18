@@ -1,0 +1,2455 @@
+{
+  "schemaVersion": "1.0",
+  "manifest": {
+    "id": "book.solutions-architects-handbook-2e",
+    "title": "Solutions Architect's Handbook (2nd ed.)",
+    "description": "Bản đồ cấu trúc sách: 6 phần, 19 chương và các mục chính, kèm liên kết chéo giữa các chương. Dựng từ mục lục bản in.",
+    "author": "huygdv",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z"
+  },
+  "graph": {
+    "version": 2,
+    "meta": {
+      "id": "book.solutions-architects-handbook-2e",
+      "title": "Solutions Architect's Handbook (2nd ed.)",
+      "description": "Saurabh Shrivastava & Neelanjali Srivastav — Packt"
+    },
+    "nodes": [
+      {
+        "id": "domain.sah2e",
+        "kind": "domain",
+        "title": "Solutions Architect's Handbook (2nd ed.)",
+        "summary": "Sách đi từ định nghĩa và vai trò của Solution Architect, qua các thuộc tính và nguyên tắc thiết kế, cloud migration và design pattern, rồi đào sâu 5 trụ cột (hiệu năng, bảo mật, độ tin cậy, vận hành, chi phí). Phần sau mở rộng sang DevOps, data, ML, IoT, quantum, hiện đại hoá hệ thống cũ, tài liệu kiến trúc (SAD) và kỹ năng mềm.",
+        "tags": [
+          "book",
+          "solution-architecture",
+          "cloud",
+          "aws"
+        ]
+      },
+      {
+        "id": "artifact.sah2e-print",
+        "kind": "artifact",
+        "title": "Nguồn: bản in (mục lục + lời nói đầu)",
+        "summary": "Saurabh Shrivastava, Neelanjali Srivastav. Packt (Expert Insight), 2022. ISBN 9781801816618. Cấu trúc lấy từ mục lục; tóm tắt chương là diễn giải riêng, chưa đọc chi tiết.",
+        "tags": [
+          "source",
+          "provenance"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p1-foundations-role",
+        "kind": "capability",
+        "title": "P1 · Nền tảng & vai trò",
+        "summary": "Foundations & Role — gồm Ch1, Ch2.",
+        "tags": [
+          "part",
+          "foundations-role"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch01",
+        "kind": "capability",
+        "title": "Ch1. The Meaning of Solution Architecture",
+        "summary": "Ý nghĩa của kiến trúc giải pháp (tr. 1–20). Định nghĩa solution architecture, vì sao cần nó và những lợi ích khi có kiến trúc rõ ràng; giới thiệu cách tư duy kiến trúc trên public cloud.",
+        "tags": [
+          "chapter",
+          "solution-architecture",
+          "nfr",
+          "public-private-hybrid-cloud",
+          "cloud-native"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch01.what-is-solution-architecture",
+        "kind": "concept",
+        "title": "What is solution architecture?",
+        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "tags": [
+          "ch01"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch01.the-evolution-of-solution-architecture",
+        "kind": "concept",
+        "title": "The evolution of solution architecture",
+        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "tags": [
+          "ch01"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch01.why-is-solution-architecture-important",
+        "kind": "concept",
+        "title": "Why is solution architecture important?",
+        "summary": "Một mục của chương 1 — Ý nghĩa của kiến trúc giải pháp.",
+        "tags": [
+          "ch01"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch01.the-benefits-of-solution-architecture",
+        "kind": "concept",
+        "title": "The benefits of solution architecture",
+        "summary": "Gồm: Business needs & quality of delivery; Selecting the best technology platform; Solution constraints and issues; Resource and cost management; Solution delivery & project life cycle; Non-functional requirements.",
+        "tags": [
+          "ch01"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch01.solution-architecture-in-the-public-cloud",
+        "kind": "concept",
+        "title": "Solution architecture in the public cloud",
+        "summary": "Gồm: What is the public cloud?; Public, private, and hybrid clouds; The public cloud architecture; Thinking cloud-native architecture; Public cloud providers & service offerings.",
+        "tags": [
+          "ch01"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch02",
+        "kind": "capability",
+        "title": "Ch2. Solution Architects in an Organization",
+        "summary": "Solution Architect trong tổ chức (tr. 21–53). Phân loại vai trò kiến trúc sư (tổng quát và chuyên sâu), trách nhiệm cụ thể của SA từ phân tích yêu cầu tới vận hành sau go-live, và cách SA hoạt động trong tổ chức agile.",
+        "tags": [
+          "chapter",
+          "enterprise-solution-technical-cloud-architect",
+          "specialist-architect",
+          "stakeholder",
+          "poc",
+          "agile"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.types-of-roles-for-a-solution-architect",
+        "kind": "concept",
+        "title": "Types of roles for a solution architect",
+        "summary": "Gồm: Generalist: Enterprise, Solution, Technical, Cloud architect, Architect evangelist; Specialist: Infrastructure, Network, Data, ML, Security, DevOps architect.",
+        "tags": [
+          "ch02"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities",
+        "kind": "concept",
+        "title": "Understanding a solution architect's responsibilities",
+        "summary": "Gồm: Analyzing user requirements; Defining non-functional requirements; Engaging stakeholders; Handling architecture constraints; Making technology selections; Proof of concept & prototype; Designing solutions and staying through delivery; Post-launch operability and maintenance; Working as a technology evangelist.",
+        "tags": [
+          "ch02"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch02.solution-architects-in-an-agile-organization",
+        "kind": "concept",
+        "title": "Solution architects in an agile organization",
+        "summary": "Gồm: Why agile?; Agile manifesto; Agile process & terminology (Scrum ceremonies, tools); Agile versus waterfall; Agile architecture.",
+        "tags": [
+          "ch02"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p2-attributes-principles",
+        "kind": "capability",
+        "title": "P2 · Thuộc tính & nguyên tắc thiết kế",
+        "summary": "Attributes & Principles — gồm Ch3, Ch4.",
+        "tags": [
+          "part",
+          "attributes-principles"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch03",
+        "kind": "capability",
+        "title": "Ch3. Attributes of the Solution Architecture",
+        "summary": "Các thuộc tính của kiến trúc giải pháp (tr. 53–77). Các thuộc tính chất lượng (quality attributes) mà một kiến trúc tốt phải cân bằng: mở rộng, sẵn sàng, chịu lỗi, DR, mở rộng tính năng, khả dụng, khả chuyển, vận hành, bảo mật và chi phí.",
+        "tags": [
+          "chapter",
+          "scalability",
+          "elasticity",
+          "ha",
+          "fault-tolerance",
+          "dr"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.scalability-and-elasticity",
+        "kind": "concept",
+        "title": "Scalability and elasticity",
+        "summary": "Gồm: The capacity dilemma in scaling; Static content scaling; Server fleet elasticity; Database scaling.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.high-availability-and-resiliency",
+        "kind": "concept",
+        "title": "High availability and resiliency",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.fault-tolerance-and-redundancy",
+        "kind": "concept",
+        "title": "Fault tolerance and redundancy",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.disaster-recovery-and-business-continuity",
+        "kind": "concept",
+        "title": "Disaster recovery and business continuity",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.extensibility-and-reusability",
+        "kind": "concept",
+        "title": "Extensibility and reusability",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.usability-and-accessibility",
+        "kind": "concept",
+        "title": "Usability and accessibility",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.portability-and-interoperability",
+        "kind": "concept",
+        "title": "Portability and interoperability",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.operational-excellence-and-maintainability",
+        "kind": "concept",
+        "title": "Operational excellence and maintainability",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.security-and-compliance",
+        "kind": "concept",
+        "title": "Security and compliance",
+        "summary": "Gồm: Authentication & authorization; Web, network, infrastructure, data security.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch03.cost-optimization-and-budget",
+        "kind": "concept",
+        "title": "Cost optimization and budget",
+        "summary": "Một mục của chương 3 — Các thuộc tính của kiến trúc giải pháp.",
+        "tags": [
+          "ch03"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch04",
+        "kind": "capability",
+        "title": "Ch4. Principles of Solution Architecture Design",
+        "summary": "Nguyên tắc thiết kế kiến trúc (tr. 77–103). Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi.",
+        "tags": [
+          "chapter",
+          "predictive-reactive-scaling",
+          "immutable-infrastructure",
+          "canary",
+          "loose-coupling",
+          "mvp"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.scaling-workloads",
+        "kind": "technique",
+        "title": "Scaling workloads",
+        "summary": "Gồm: Predictive scaling; Reactive scaling.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.building-a-resilient-architecture",
+        "kind": "technique",
+        "title": "Building a resilient architecture",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.design-for-performance",
+        "kind": "technique",
+        "title": "Design for performance",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.using-replaceable-resources",
+        "kind": "technique",
+        "title": "Using replaceable resources",
+        "summary": "Gồm: Immutable infrastructure; Canary testing.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.think-loose-coupling",
+        "kind": "technique",
+        "title": "Think loose coupling",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.think-service-not-server",
+        "kind": "technique",
+        "title": "Think service not server",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.right-storage-for-the-right-requirements",
+        "kind": "technique",
+        "title": "Right storage for the right requirements",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.think-data-driven-design",
+        "kind": "technique",
+        "title": "Think data-driven design",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.overcoming-architectural-constraints",
+        "kind": "technique",
+        "title": "Overcoming architectural constraints",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.minimum-viable-product-approach",
+        "kind": "technique",
+        "title": "Minimum viable product approach",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.adding-security-everywhere",
+        "kind": "technique",
+        "title": "Adding security everywhere",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch04.applying-automation-everywhere",
+        "kind": "technique",
+        "title": "Applying automation everywhere",
+        "summary": "Một mục của chương 4 — Nguyên tắc thiết kế kiến trúc.",
+        "tags": [
+          "ch04"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p3-cloud-patterns",
+        "kind": "capability",
+        "title": "P3 · Cloud & mẫu kiến trúc",
+        "summary": "Cloud & Patterns — gồm Ch5, Ch6.",
+        "tags": [
+          "part",
+          "cloud-patterns"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch05",
+        "kind": "capability",
+        "title": "Ch5. Cloud Migration and Hybrid Cloud Architecture Design",
+        "summary": "Di chuyển lên cloud & kiến trúc hybrid (tr. 103–145). Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud.",
+        "tags": [
+          "chapter",
+          "7r",
+          "lift-and-shift",
+          "migration-plan",
+          "cutover",
+          "hybrid-cloud"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.benefits-of-cloud-native-architecture",
+        "kind": "technique",
+        "title": "Benefits of cloud native architecture",
+        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.popular-public-cloud-choices",
+        "kind": "technique",
+        "title": "Popular public cloud choices",
+        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.creating-a-cloud-migration-strategy",
+        "kind": "technique",
+        "title": "Creating a cloud migration strategy",
+        "summary": "Gồm: Lift & Shift: Rehost, Replatform, Relocate; Cloud native: Refactor, Repurchase; Retain or Retire.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.steps-for-cloud-migration",
+        "kind": "technique",
+        "title": "Steps for cloud migration",
+        "summary": "Gồm: Discovering your workload; Analyzing the information; Creating a migration plan; Designing the application; Performing migration (data, server); Integration, validation, cutover (live cutover); Operating the cloud application; Application optimization in the cloud.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.creating-hybrid-cloud-architecture",
+        "kind": "technique",
+        "title": "Creating hybrid cloud architecture",
+        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.taking-a-multi-cloud-approach",
+        "kind": "technique",
+        "title": "Taking a multi-cloud approach",
+        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch05.designing-cloud-native-architecture",
+        "kind": "technique",
+        "title": "Designing cloud native architecture",
+        "summary": "Một mục của chương 5 — Di chuyển lên cloud & kiến trúc hybrid.",
+        "tags": [
+          "ch05"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch06",
+        "kind": "capability",
+        "title": "Ch6. Solution Architecture Design Patterns",
+        "summary": "Các mẫu thiết kế kiến trúc (tr. 145–199). Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh.",
+        "tags": [
+          "chapter",
+          "n-tier",
+          "saas-multi-tenant",
+          "soa",
+          "microservices",
+          "event-driven"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.building-an-n-tier-layered-architecture",
+        "kind": "pattern",
+        "title": "Building an n-tier layered architecture",
+        "summary": "Gồm: Web layer; Application layer; Database layer.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.creating-a-multi-tenant-saas-based-architecture",
+        "kind": "pattern",
+        "title": "Creating a multi-tenant SaaS-based architecture",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.building-stateless-and-stateful-architecture-designs",
+        "kind": "pattern",
+        "title": "Building stateless and stateful architecture designs",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.understanding-service-oriented-architecture",
+        "kind": "pattern",
+        "title": "Understanding service-oriented architecture",
+        "summary": "Gồm: SOAP; RESTful; SOA-based e-commerce example.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.building-a-serverless-architecture",
+        "kind": "pattern",
+        "title": "Building a serverless architecture",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.creating-a-microservice-architecture",
+        "kind": "pattern",
+        "title": "Creating a microservice architecture",
+        "summary": "Gồm: Real-time voting app reference.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.building-a-queue-based-architecture",
+        "kind": "pattern",
+        "title": "Building a queue-based architecture",
+        "summary": "Gồm: Queuing chain pattern; Job observer pattern.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.creating-an-event-driven-architecture",
+        "kind": "pattern",
+        "title": "Creating an event-driven architecture",
+        "summary": "Gồm: Publisher/subscriber; Event stream.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.building-a-cache-based-architecture",
+        "kind": "pattern",
+        "title": "Building a cache-based architecture",
+        "summary": "Gồm: Cache distribution (3-tier); Rename distribution; Cache proxy; Rewrite proxy; App caching; Memcached vs Redis.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.circuit-breaker-pattern",
+        "kind": "pattern",
+        "title": "Circuit breaker pattern",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.bulkheads-pattern",
+        "kind": "pattern",
+        "title": "Bulkheads pattern",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.floating-ip-pattern",
+        "kind": "pattern",
+        "title": "Floating IP pattern",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.deploying-an-application-with-a-container",
+        "kind": "pattern",
+        "title": "Deploying an application with a container",
+        "summary": "Gồm: Benefits; Deployment; Container-based architecture.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.database-handling-in-application-architecture",
+        "kind": "pattern",
+        "title": "Database handling in application architecture",
+        "summary": "Gồm: High-availability database pattern.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "pattern.sah2e.ch06.avoiding-anti-patterns-in-solution-architecture",
+        "kind": "pattern",
+        "title": "Avoiding anti-patterns in solution architecture",
+        "summary": "Một mục của chương 6 — Các mẫu thiết kế kiến trúc.",
+        "tags": [
+          "ch06"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p4-architecture-pillars",
+        "kind": "capability",
+        "title": "P4 · 5 trụ cột kiến trúc",
+        "summary": "Architecture Pillars — gồm Ch7, Ch8, Ch9, Ch10, Ch11.",
+        "tags": [
+          "part",
+          "architecture-pillars"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch07",
+        "kind": "capability",
+        "title": "Ch7. Performance Considerations",
+        "summary": "Hiệu năng (tr. 199–229). Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng.",
+        "tags": [
+          "chapter",
+          "latency",
+          "throughput",
+          "concurrency",
+          "caching",
+          "serverless"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch07.design-principles-for-architecture-performance",
+        "kind": "concept",
+        "title": "Design principles for architecture performance",
+        "summary": "Gồm: Reducing latency; Improving throughput; Handling concurrency; Applying caching.",
+        "tags": [
+          "ch07"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch07.technology-selection-for-performance-optimization",
+        "kind": "concept",
+        "title": "Technology selection for performance optimization",
+        "summary": "Gồm: Compute: server instance, containers, serverless; Storage: block/SAN, file/NAS, object; Database: OLTP, NoSQL, OLAP, search; Network: DNS routing, load balancer, auto-scaling.",
+        "tags": [
+          "ch07"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch07.managing-performance-monitoring",
+        "kind": "concept",
+        "title": "Managing performance monitoring",
+        "summary": "Một mục của chương 7 — Hiệu năng.",
+        "tags": [
+          "ch07"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch08",
+        "kind": "capability",
+        "title": "Ch8. Security Considerations",
+        "summary": "Bảo mật (tr. 229–269). Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud.",
+        "tags": [
+          "chapter",
+          "iam",
+          "sso",
+          "saml",
+          "oauth-oidc",
+          "jwt"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch08.designing-principles-for-architectural-security",
+        "kind": "concept",
+        "title": "Designing principles for architectural security",
+        "summary": "Gồm: AuthN/AuthZ control; Security everywhere; Reducing blast radius; Monitoring & auditing; Automating everything; Protecting data; Responding to incidents.",
+        "tags": [
+          "ch08"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch08.selecting-technology-for-architectural-security",
+        "kind": "concept",
+        "title": "Selecting technology for architectural security",
+        "summary": "Gồm: User identity & access management (Kerberos, AD, SAML, OAuth/OIDC, JWT); Handling web security; Securing app & infrastructure (hardening, secure code, firewall, IDS/IPS); Data security (classification, encryption at rest/in transit).",
+        "tags": [
+          "ch08"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch08.security-and-compliance-certifications",
+        "kind": "concept",
+        "title": "Security and compliance certifications",
+        "summary": "Một mục của chương 8 — Bảo mật.",
+        "tags": [
+          "ch08"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch08.the-cloud-s-shared-security-responsibility-model",
+        "kind": "concept",
+        "title": "The cloud's shared security responsibility model",
+        "summary": "Một mục của chương 8 — Bảo mật.",
+        "tags": [
+          "ch08"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch09",
+        "kind": "capability",
+        "title": "Ch9. Architectural Reliability Considerations",
+        "summary": "Độ tin cậy (tr. 269–291). Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site.",
+        "tags": [
+          "chapter",
+          "self-healing",
+          "rto",
+          "rpo",
+          "replication",
+          "backup-restore"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch09.design-principles-for-architectural-reliability",
+        "kind": "technique",
+        "title": "Design principles for architectural reliability",
+        "summary": "Gồm: Self-healing; Automation; Distributed system; Monitoring & adding capacity; Recovery validation.",
+        "tags": [
+          "ch09"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch09.technology-selection-for-architectural-reliability",
+        "kind": "technique",
+        "title": "Technology selection for architectural reliability",
+        "summary": "Gồm: Planning RTO & RPO; Replicating data (sync vs async, methods); Planning DR: Backup & restore → Pilot light → Warm standby → Multi-site; DR best practices.",
+        "tags": [
+          "ch09"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch09.improving-reliability-with-the-cloud",
+        "kind": "technique",
+        "title": "Improving reliability with the cloud",
+        "summary": "Một mục của chương 9 — Độ tin cậy.",
+        "tags": [
+          "ch09"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch10",
+        "kind": "capability",
+        "title": "Ch10. Operational Excellence Considerations",
+        "summary": "Vận hành xuất sắc (tr. 291–319). Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit.",
+        "tags": [
+          "chapter",
+          "runbook",
+          "it-asset-management",
+          "configuration-management",
+          "monitoring",
+          "incident-response"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch10.designing-principles-for-operational-excellence",
+        "kind": "concept",
+        "title": "Designing principles for operational excellence",
+        "summary": "Gồm: Automating manual tasks; Incremental & reversible changes; Predicting failures; Learning from mistakes; Keeping the runbook updated.",
+        "tags": [
+          "ch10"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch10.selecting-technologies-for-operational-excellence",
+        "kind": "concept",
+        "title": "Selecting technologies for operational excellence",
+        "summary": "Gồm: Planning: IT asset mgmt, configuration mgmt; Functioning: system health monitoring, alerts & incident response; Improving: ITOA, root cause analysis, auditing & reporting.",
+        "tags": [
+          "ch10"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch10.achieving-operational-excellence-in-the-public-cloud",
+        "kind": "concept",
+        "title": "Achieving operational excellence in the public cloud",
+        "summary": "Một mục của chương 10 — Vận hành xuất sắc.",
+        "tags": [
+          "ch10"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch11",
+        "kind": "capability",
+        "title": "Ch11. Cost Considerations",
+        "summary": "Chi phí (tr. 319–341). Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách & dự báo, service catalog, theo dõi chi tiêu; giảm độ phức tạp, tăng hiệu suất IT, chuẩn hoá & governance (cost tagging) và cost optimization trên cloud.",
+        "tags": [
+          "chapter",
+          "tco",
+          "budget-forecast",
+          "service-catalog",
+          "cost-tagging",
+          "governance"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch11.design-principles-for-cost-optimization",
+        "kind": "concept",
+        "title": "Design principles for cost optimization",
+        "summary": "Gồm: Total cost of ownership; Budget & forecast; Demand & service catalogs; Tracking expenditure; Continuous cost optimization.",
+        "tags": [
+          "ch11"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch11.techniques-for-cost-optimization",
+        "kind": "concept",
+        "title": "Techniques for cost optimization",
+        "summary": "Gồm: Reducing architectural complexity; Increasing IT efficiency; Standardization & governance (resource cost tagging); Monitoring cost usage & report.",
+        "tags": [
+          "ch11"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch11.cost-optimization-in-the-public-cloud",
+        "kind": "concept",
+        "title": "Cost optimization in the public cloud",
+        "summary": "Một mục của chương 11 — Chi phí.",
+        "tags": [
+          "ch11"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p5-delivery-emerging-tech",
+        "kind": "capability",
+        "title": "P5 · Thực thi & công nghệ mở rộng",
+        "summary": "Delivery & Emerging Tech — gồm Ch12, Ch13, Ch14, Ch15, Ch16, Ch17.",
+        "tags": [
+          "part",
+          "delivery-emerging-tech"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch12",
+        "kind": "capability",
+        "title": "Ch12. DevOps and Solution Architecture Framework",
+        "summary": "DevOps & khung kiến trúc (tr. 341–375). DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline.",
+        "tags": [
+          "chapter",
+          "ci-cd",
+          "iac",
+          "devsecops",
+          "blue-green",
+          "rolling"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.introducing-devops",
+        "kind": "technique",
+        "title": "Introducing DevOps",
+        "summary": "Gồm: Benefits; Components: CI/CD, continuous monitoring, IaC, configuration management.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.introducing-devsecops",
+        "kind": "technique",
+        "title": "Introducing DevSecOps",
+        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.combining-devsecops-and-ci-cd",
+        "kind": "technique",
+        "title": "Combining DevSecOps and CI/CD",
+        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.implementing-a-cd-strategy",
+        "kind": "technique",
+        "title": "Implementing a CD strategy",
+        "summary": "Gồm: In-place; Rolling; Blue-green; Red-black; Immutable.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.continuous-testing-in-the-ci-cd-pipeline",
+        "kind": "technique",
+        "title": "Continuous testing in the CI/CD pipeline",
+        "summary": "Gồm: A/B testing.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.using-devops-tools-for-ci-cd",
+        "kind": "technique",
+        "title": "Using DevOps tools for CI/CD",
+        "summary": "Gồm: Code editor; Source code management; CI server; Code deployment; Code pipeline.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.implementing-devops-best-practices",
+        "kind": "technique",
+        "title": "Implementing DevOps best practices",
+        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch12.building-devops-and-devsecops-in-the-cloud",
+        "kind": "technique",
+        "title": "Building DevOps and DevSecOps in the cloud",
+        "summary": "Một mục của chương 12 — DevOps & khung kiến trúc.",
+        "tags": [
+          "ch12"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch13",
+        "kind": "capability",
+        "title": "Ch13. Data Engineering for Solution Architecture",
+        "summary": "Kỹ thuật dữ liệu (tr. 375–415). Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming.",
+        "tags": [
+          "chapter",
+          "big-data-pipeline",
+          "ingestion",
+          "nosql",
+          "object-storage",
+          "data-lake"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.what-is-big-data-architecture",
+        "kind": "concept",
+        "title": "What is big data architecture?",
+        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.designing-big-data-processing-pipelines",
+        "kind": "concept",
+        "title": "Designing big data processing pipelines",
+        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.data-ingestion",
+        "kind": "concept",
+        "title": "Data ingestion",
+        "summary": "Gồm: Technology choices; Ingesting data to the cloud.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.storing-data",
+        "kind": "concept",
+        "title": "Storing data",
+        "summary": "Gồm: Structured, NoSQL, search, unstructured, object, blockchain, streaming data stores.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.processing-data-and-performing-analytics",
+        "kind": "concept",
+        "title": "Processing data and performing analytics",
+        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.visualizing-data",
+        "kind": "concept",
+        "title": "Visualizing data",
+        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.designing-big-data-architectures",
+        "kind": "concept",
+        "title": "Designing big data architectures",
+        "summary": "Gồm: Data lake; Lakehouse; Data mesh; Streaming data architecture.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch13.big-data-architecture-best-practices",
+        "kind": "concept",
+        "title": "Big data architecture best practices",
+        "summary": "Một mục của chương 13 — Kỹ thuật dữ liệu.",
+        "tags": [
+          "ch13"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch14",
+        "kind": "capability",
+        "title": "Ch14. Machine Learning Architecture",
+        "summary": "Kiến trúc Machine Learning (tr. 415–437). Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning.",
+        "tags": [
+          "chapter",
+          "supervised-unsupervised",
+          "overfitting",
+          "ml-lifecycle",
+          "reference-architecture",
+          "mlops"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.what-is-machine-learning",
+        "kind": "concept",
+        "title": "What is machine learning?",
+        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.working-with-data-science-and-ml",
+        "kind": "concept",
+        "title": "Working with data science and ML",
+        "summary": "Gồm: Overfitting vs underfitting; Supervised & unsupervised algorithms.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.machine-learning-in-the-cloud",
+        "kind": "concept",
+        "title": "Machine learning in the cloud",
+        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.building-machine-learning-architecture",
+        "kind": "concept",
+        "title": "Building machine learning architecture",
+        "summary": "Gồm: Prepare & label; Select & build; Train & tune; Deploy & manage.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.machine-learning-reference-architecture",
+        "kind": "concept",
+        "title": "Machine learning reference architecture",
+        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.machine-learning-operations",
+        "kind": "concept",
+        "title": "Machine learning operations",
+        "summary": "Gồm: MLOps principles; MLOps best practices.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch14.deep-learning",
+        "kind": "concept",
+        "title": "Deep learning",
+        "summary": "Một mục của chương 14 — Kiến trúc Machine Learning.",
+        "tags": [
+          "ch14"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch15",
+        "kind": "capability",
+        "title": "Ch15. The Internet of Things Architecture",
+        "summary": "Kiến trúc IoT (tr. 437–457). Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi xử lý), kết nối & điều khiển, phân tích dữ liệu IoT, IoT trên cloud, IoT công nghiệp với connected factory và digital twin.",
+        "tags": [
+          "chapter",
+          "iot-device-management",
+          "mqtt",
+          "edge",
+          "iiot",
+          "connected-factory"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch15.what-is-the-internet-of-things",
+        "kind": "concept",
+        "title": "What is the Internet of Things?",
+        "summary": "Một mục của chương 15 — Kiến trúc IoT.",
+        "tags": [
+          "ch15"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch15.components-of-iot-architecture",
+        "kind": "concept",
+        "title": "Components of IoT architecture",
+        "summary": "Gồm: Managing IoT devices (microcontroller, microprocessor); Connecting & controlling devices; Analytics on IoT data.",
+        "tags": [
+          "ch15"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch15.iot-in-the-cloud",
+        "kind": "concept",
+        "title": "IoT in the cloud",
+        "summary": "Một mục của chương 15 — Kiến trúc IoT.",
+        "tags": [
+          "ch15"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch15.building-an-industrial-iot-solution",
+        "kind": "concept",
+        "title": "Building an industrial IoT solution",
+        "summary": "Gồm: Connected Factory architecture; Implementing a digital twin.",
+        "tags": [
+          "ch15"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch16",
+        "kind": "capability",
+        "title": "Ch16. Quantum Computing",
+        "summary": "Điện toán lượng tử (tr. 457–473). Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud.",
+        "tags": [
+          "chapter",
+          "qubit",
+          "superposition",
+          "entanglement",
+          "quantum-gates",
+          "quantum-circuits"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch16.building-blocks-of-quantum-computers",
+        "kind": "concept",
+        "title": "Building blocks of quantum computers",
+        "summary": "Gồm: Qubits; Superposition; Entanglement.",
+        "tags": [
+          "ch16"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch16.working-mechanism-of-quantum-computers",
+        "kind": "concept",
+        "title": "Working mechanism of quantum computers",
+        "summary": "Gồm: Quantum gates (Pauli, Hadamard, others); Quantum circuits.",
+        "tags": [
+          "ch16"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch16.types-of-quantum-computers",
+        "kind": "concept",
+        "title": "Types of quantum computers",
+        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "tags": [
+          "ch16"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch16.quantum-computing-in-real-life",
+        "kind": "concept",
+        "title": "Quantum computing in real life",
+        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "tags": [
+          "ch16"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch16.quantum-computing-in-the-cloud",
+        "kind": "concept",
+        "title": "Quantum computing in the cloud",
+        "summary": "Một mục của chương 16 — Điện toán lượng tử.",
+        "tags": [
+          "ch16"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch17",
+        "kind": "capability",
+        "title": "Ch17. Rearchitecting Legacy Systems",
+        "summary": "Tái kiến trúc hệ thống cũ (tr. 473–497). Thách thức của hệ thống legacy và động lực hiện đại hoá; đánh giá ứng dụng, chọn cách tiếp cận (encapsulate/rehost/replatform, refactor/rearchitect, redesign/replace), chiến lược lên cloud và di chuyển mainframe, tách ứng dụng dùng chung code.",
+        "tags": [
+          "chapter",
+          "legacy-modernization",
+          "encapsulation",
+          "rearchitecting",
+          "mainframe-migration",
+          "decoupling"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.challenges-of-legacy-systems",
+        "kind": "technique",
+        "title": "Challenges of legacy systems",
+        "summary": "Gồm: Keeping up with user demand; Higher maintenance cost; Skills & documentation shortage; Security vulnerabilities; Incompatibility.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.benefits-of-system-modernization",
+        "kind": "technique",
+        "title": "Benefits of system modernization",
+        "summary": "Một mục của chương 17 — Tái kiến trúc hệ thống cũ.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.defining-a-strategy-for-system-modernization",
+        "kind": "technique",
+        "title": "Defining a strategy for system modernization",
+        "summary": "Gồm: Assessment of a legacy application; Defining the modernization approach.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.legacy-system-modernization-techniques",
+        "kind": "technique",
+        "title": "Legacy system modernization techniques",
+        "summary": "Gồm: Encapsulation, rehosting, replatforming; Refactoring & rearchitecting; Redesigning & replacing.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.cloud-migration-strategy-for-legacy-systems",
+        "kind": "technique",
+        "title": "Cloud migration strategy for legacy systems",
+        "summary": "Gồm: Documentation & support.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "technique.sah2e.ch17.mainframe-migration-with-the-public-cloud",
+        "kind": "technique",
+        "title": "Mainframe migration with the public cloud",
+        "summary": "Gồm: Standalone apps; Shared code apps: decouple via standalone API, shared library, message queues.",
+        "tags": [
+          "ch17"
+        ]
+      },
+      {
+        "id": "capability.sah2e.p6-documentation-soft-skills",
+        "kind": "capability",
+        "title": "P6 · Tài liệu & kỹ năng mềm",
+        "summary": "Documentation & Soft Skills — gồm Ch18, Ch19.",
+        "tags": [
+          "part",
+          "documentation-soft-skills"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch18",
+        "kind": "capability",
+        "title": "Ch18. Solution Architecture Document",
+        "summary": "Tài liệu kiến trúc giải pháp (SAD) (tr. 497–517). Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ.",
+        "tags": [
+          "chapter",
+          "sad",
+          "architecture-views",
+          "information-application-data-integration-infrastructure-secu",
+          "rfp",
+          "rfi"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch18.purpose-of-the-sad",
+        "kind": "concept",
+        "title": "Purpose of the SAD",
+        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "tags": [
+          "ch18"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch18.views-of-the-sad",
+        "kind": "concept",
+        "title": "Views of the SAD",
+        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "tags": [
+          "ch18"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch18.structure-of-the-sad",
+        "kind": "concept",
+        "title": "Structure of the SAD",
+        "summary": "Gồm: Solution overview; Business context; Conceptual solution overview; Solution architecture: information, application, data, integration, infrastructure, security; Solution implementation; Solution management; Appendix.",
+        "tags": [
+          "ch18"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch18.it-procurement-documentation",
+        "kind": "concept",
+        "title": "IT procurement documentation",
+        "summary": "Một mục của chương 18 — Tài liệu kiến trúc giải pháp (SAD).",
+        "tags": [
+          "ch18"
+        ]
+      },
+      {
+        "id": "capability.sah2e.ch19",
+        "kind": "capability",
+        "title": "Ch19. Learning Soft Skills to Become a Better Solution Architect",
+        "summary": "Kỹ năng mềm của Solution Architect (tr. 517–535). Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ.",
+        "tags": [
+          "chapter",
+          "pre-sales",
+          "c-level-communication",
+          "ownership",
+          "okr",
+          "design-thinking"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.acquiring-pre-sales-skills",
+        "kind": "concept",
+        "title": "Acquiring pre-sales skills",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.presenting-to-c-level-executives",
+        "kind": "concept",
+        "title": "Presenting to C-level executives",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.taking-ownership-and-accountability",
+        "kind": "concept",
+        "title": "Taking ownership and accountability",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.strategy-execution-with-okrs",
+        "kind": "concept",
+        "title": "Strategy execution with OKRs",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.thinking-big",
+        "kind": "concept",
+        "title": "Thinking big",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.being-flexible-and-adaptable",
+        "kind": "concept",
+        "title": "Being flexible and adaptable",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.design-thinking",
+        "kind": "concept",
+        "title": "Design thinking",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.being-a-builder-by-engaging-in-coding-hands-on",
+        "kind": "concept",
+        "title": "Being a builder by engaging in coding hands-on",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.becoming-better-with-continuous-learning",
+        "kind": "concept",
+        "title": "Becoming better with continuous learning",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.being-a-mentor-to-others",
+        "kind": "concept",
+        "title": "Being a mentor to others",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      },
+      {
+        "id": "concept.sah2e.ch19.becoming-a-technology-evangelist-and-thought-leader",
+        "kind": "concept",
+        "title": "Becoming a technology evangelist and thought leader",
+        "summary": "Một mục của chương 19 — Kỹ năng mềm của Solution Architect.",
+        "tags": [
+          "ch19"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "kind": "relates_to",
+        "source": "domain.sah2e",
+        "target": "artifact.sah2e-print"
+      },
+      {
+        "id": "e2",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p1-foundations-role"
+      },
+      {
+        "id": "e3",
+        "kind": "contains",
+        "source": "capability.sah2e.p1-foundations-role",
+        "target": "capability.sah2e.ch01"
+      },
+      {
+        "id": "e4",
+        "kind": "contains",
+        "source": "capability.sah2e.ch01",
+        "target": "concept.sah2e.ch01.what-is-solution-architecture"
+      },
+      {
+        "id": "e5",
+        "kind": "contains",
+        "source": "capability.sah2e.ch01",
+        "target": "concept.sah2e.ch01.the-evolution-of-solution-architecture"
+      },
+      {
+        "id": "e6",
+        "kind": "contains",
+        "source": "capability.sah2e.ch01",
+        "target": "concept.sah2e.ch01.why-is-solution-architecture-important"
+      },
+      {
+        "id": "e7",
+        "kind": "contains",
+        "source": "capability.sah2e.ch01",
+        "target": "concept.sah2e.ch01.the-benefits-of-solution-architecture"
+      },
+      {
+        "id": "e8",
+        "kind": "contains",
+        "source": "capability.sah2e.ch01",
+        "target": "concept.sah2e.ch01.solution-architecture-in-the-public-cloud"
+      },
+      {
+        "id": "e9",
+        "kind": "contains",
+        "source": "capability.sah2e.p1-foundations-role",
+        "target": "capability.sah2e.ch02"
+      },
+      {
+        "id": "e10",
+        "kind": "contains",
+        "source": "capability.sah2e.ch02",
+        "target": "concept.sah2e.ch02.types-of-roles-for-a-solution-architect"
+      },
+      {
+        "id": "e11",
+        "kind": "contains",
+        "source": "capability.sah2e.ch02",
+        "target": "concept.sah2e.ch02.understanding-a-solution-architect-s-responsibilities"
+      },
+      {
+        "id": "e12",
+        "kind": "contains",
+        "source": "capability.sah2e.ch02",
+        "target": "concept.sah2e.ch02.solution-architects-in-an-agile-organization"
+      },
+      {
+        "id": "e13",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p2-attributes-principles"
+      },
+      {
+        "id": "e14",
+        "kind": "contains",
+        "source": "capability.sah2e.p2-attributes-principles",
+        "target": "capability.sah2e.ch03"
+      },
+      {
+        "id": "e15",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.scalability-and-elasticity"
+      },
+      {
+        "id": "e16",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.high-availability-and-resiliency"
+      },
+      {
+        "id": "e17",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.fault-tolerance-and-redundancy"
+      },
+      {
+        "id": "e18",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.disaster-recovery-and-business-continuity"
+      },
+      {
+        "id": "e19",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.extensibility-and-reusability"
+      },
+      {
+        "id": "e20",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.usability-and-accessibility"
+      },
+      {
+        "id": "e21",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.portability-and-interoperability"
+      },
+      {
+        "id": "e22",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.operational-excellence-and-maintainability"
+      },
+      {
+        "id": "e23",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.security-and-compliance"
+      },
+      {
+        "id": "e24",
+        "kind": "contains",
+        "source": "capability.sah2e.ch03",
+        "target": "concept.sah2e.ch03.cost-optimization-and-budget"
+      },
+      {
+        "id": "e25",
+        "kind": "contains",
+        "source": "capability.sah2e.p2-attributes-principles",
+        "target": "capability.sah2e.ch04"
+      },
+      {
+        "id": "e26",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.scaling-workloads"
+      },
+      {
+        "id": "e27",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.building-a-resilient-architecture"
+      },
+      {
+        "id": "e28",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.design-for-performance"
+      },
+      {
+        "id": "e29",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.using-replaceable-resources"
+      },
+      {
+        "id": "e30",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.think-loose-coupling"
+      },
+      {
+        "id": "e31",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.think-service-not-server"
+      },
+      {
+        "id": "e32",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.right-storage-for-the-right-requirements"
+      },
+      {
+        "id": "e33",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.think-data-driven-design"
+      },
+      {
+        "id": "e34",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.overcoming-architectural-constraints"
+      },
+      {
+        "id": "e35",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.minimum-viable-product-approach"
+      },
+      {
+        "id": "e36",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.adding-security-everywhere"
+      },
+      {
+        "id": "e37",
+        "kind": "contains",
+        "source": "capability.sah2e.ch04",
+        "target": "technique.sah2e.ch04.applying-automation-everywhere"
+      },
+      {
+        "id": "e38",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p3-cloud-patterns"
+      },
+      {
+        "id": "e39",
+        "kind": "contains",
+        "source": "capability.sah2e.p3-cloud-patterns",
+        "target": "capability.sah2e.ch05"
+      },
+      {
+        "id": "e40",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.benefits-of-cloud-native-architecture"
+      },
+      {
+        "id": "e41",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.popular-public-cloud-choices"
+      },
+      {
+        "id": "e42",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.creating-a-cloud-migration-strategy"
+      },
+      {
+        "id": "e43",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.steps-for-cloud-migration"
+      },
+      {
+        "id": "e44",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.creating-hybrid-cloud-architecture"
+      },
+      {
+        "id": "e45",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.taking-a-multi-cloud-approach"
+      },
+      {
+        "id": "e46",
+        "kind": "contains",
+        "source": "capability.sah2e.ch05",
+        "target": "technique.sah2e.ch05.designing-cloud-native-architecture"
+      },
+      {
+        "id": "e47",
+        "kind": "contains",
+        "source": "capability.sah2e.p3-cloud-patterns",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e48",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.building-an-n-tier-layered-architecture"
+      },
+      {
+        "id": "e49",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.creating-a-multi-tenant-saas-based-architecture"
+      },
+      {
+        "id": "e50",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.building-stateless-and-stateful-architecture-designs"
+      },
+      {
+        "id": "e51",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.understanding-service-oriented-architecture"
+      },
+      {
+        "id": "e52",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.building-a-serverless-architecture"
+      },
+      {
+        "id": "e53",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.creating-a-microservice-architecture"
+      },
+      {
+        "id": "e54",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.building-a-queue-based-architecture"
+      },
+      {
+        "id": "e55",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.creating-an-event-driven-architecture"
+      },
+      {
+        "id": "e56",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.building-a-cache-based-architecture"
+      },
+      {
+        "id": "e57",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.circuit-breaker-pattern"
+      },
+      {
+        "id": "e58",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.bulkheads-pattern"
+      },
+      {
+        "id": "e59",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.floating-ip-pattern"
+      },
+      {
+        "id": "e60",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.deploying-an-application-with-a-container"
+      },
+      {
+        "id": "e61",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.database-handling-in-application-architecture"
+      },
+      {
+        "id": "e62",
+        "kind": "contains",
+        "source": "capability.sah2e.ch06",
+        "target": "pattern.sah2e.ch06.avoiding-anti-patterns-in-solution-architecture"
+      },
+      {
+        "id": "e63",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p4-architecture-pillars"
+      },
+      {
+        "id": "e64",
+        "kind": "contains",
+        "source": "capability.sah2e.p4-architecture-pillars",
+        "target": "capability.sah2e.ch07"
+      },
+      {
+        "id": "e65",
+        "kind": "contains",
+        "source": "capability.sah2e.ch07",
+        "target": "concept.sah2e.ch07.design-principles-for-architecture-performance"
+      },
+      {
+        "id": "e66",
+        "kind": "contains",
+        "source": "capability.sah2e.ch07",
+        "target": "concept.sah2e.ch07.technology-selection-for-performance-optimization"
+      },
+      {
+        "id": "e67",
+        "kind": "contains",
+        "source": "capability.sah2e.ch07",
+        "target": "concept.sah2e.ch07.managing-performance-monitoring"
+      },
+      {
+        "id": "e68",
+        "kind": "contains",
+        "source": "capability.sah2e.p4-architecture-pillars",
+        "target": "capability.sah2e.ch08"
+      },
+      {
+        "id": "e69",
+        "kind": "contains",
+        "source": "capability.sah2e.ch08",
+        "target": "concept.sah2e.ch08.designing-principles-for-architectural-security"
+      },
+      {
+        "id": "e70",
+        "kind": "contains",
+        "source": "capability.sah2e.ch08",
+        "target": "concept.sah2e.ch08.selecting-technology-for-architectural-security"
+      },
+      {
+        "id": "e71",
+        "kind": "contains",
+        "source": "capability.sah2e.ch08",
+        "target": "concept.sah2e.ch08.security-and-compliance-certifications"
+      },
+      {
+        "id": "e72",
+        "kind": "contains",
+        "source": "capability.sah2e.ch08",
+        "target": "concept.sah2e.ch08.the-cloud-s-shared-security-responsibility-model"
+      },
+      {
+        "id": "e73",
+        "kind": "contains",
+        "source": "capability.sah2e.p4-architecture-pillars",
+        "target": "capability.sah2e.ch09"
+      },
+      {
+        "id": "e74",
+        "kind": "contains",
+        "source": "capability.sah2e.ch09",
+        "target": "technique.sah2e.ch09.design-principles-for-architectural-reliability"
+      },
+      {
+        "id": "e75",
+        "kind": "contains",
+        "source": "capability.sah2e.ch09",
+        "target": "technique.sah2e.ch09.technology-selection-for-architectural-reliability"
+      },
+      {
+        "id": "e76",
+        "kind": "contains",
+        "source": "capability.sah2e.ch09",
+        "target": "technique.sah2e.ch09.improving-reliability-with-the-cloud"
+      },
+      {
+        "id": "e77",
+        "kind": "contains",
+        "source": "capability.sah2e.p4-architecture-pillars",
+        "target": "capability.sah2e.ch10"
+      },
+      {
+        "id": "e78",
+        "kind": "contains",
+        "source": "capability.sah2e.ch10",
+        "target": "concept.sah2e.ch10.designing-principles-for-operational-excellence"
+      },
+      {
+        "id": "e79",
+        "kind": "contains",
+        "source": "capability.sah2e.ch10",
+        "target": "concept.sah2e.ch10.selecting-technologies-for-operational-excellence"
+      },
+      {
+        "id": "e80",
+        "kind": "contains",
+        "source": "capability.sah2e.ch10",
+        "target": "concept.sah2e.ch10.achieving-operational-excellence-in-the-public-cloud"
+      },
+      {
+        "id": "e81",
+        "kind": "contains",
+        "source": "capability.sah2e.p4-architecture-pillars",
+        "target": "capability.sah2e.ch11"
+      },
+      {
+        "id": "e82",
+        "kind": "contains",
+        "source": "capability.sah2e.ch11",
+        "target": "concept.sah2e.ch11.design-principles-for-cost-optimization"
+      },
+      {
+        "id": "e83",
+        "kind": "contains",
+        "source": "capability.sah2e.ch11",
+        "target": "concept.sah2e.ch11.techniques-for-cost-optimization"
+      },
+      {
+        "id": "e84",
+        "kind": "contains",
+        "source": "capability.sah2e.ch11",
+        "target": "concept.sah2e.ch11.cost-optimization-in-the-public-cloud"
+      },
+      {
+        "id": "e85",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p5-delivery-emerging-tech"
+      },
+      {
+        "id": "e86",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e87",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.introducing-devops"
+      },
+      {
+        "id": "e88",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.introducing-devsecops"
+      },
+      {
+        "id": "e89",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.combining-devsecops-and-ci-cd"
+      },
+      {
+        "id": "e90",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.implementing-a-cd-strategy"
+      },
+      {
+        "id": "e91",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.continuous-testing-in-the-ci-cd-pipeline"
+      },
+      {
+        "id": "e92",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.using-devops-tools-for-ci-cd"
+      },
+      {
+        "id": "e93",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.implementing-devops-best-practices"
+      },
+      {
+        "id": "e94",
+        "kind": "contains",
+        "source": "capability.sah2e.ch12",
+        "target": "technique.sah2e.ch12.building-devops-and-devsecops-in-the-cloud"
+      },
+      {
+        "id": "e95",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch13"
+      },
+      {
+        "id": "e96",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.what-is-big-data-architecture"
+      },
+      {
+        "id": "e97",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.designing-big-data-processing-pipelines"
+      },
+      {
+        "id": "e98",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.data-ingestion"
+      },
+      {
+        "id": "e99",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.storing-data"
+      },
+      {
+        "id": "e100",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.processing-data-and-performing-analytics"
+      },
+      {
+        "id": "e101",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.visualizing-data"
+      },
+      {
+        "id": "e102",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.designing-big-data-architectures"
+      },
+      {
+        "id": "e103",
+        "kind": "contains",
+        "source": "capability.sah2e.ch13",
+        "target": "concept.sah2e.ch13.big-data-architecture-best-practices"
+      },
+      {
+        "id": "e104",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch14"
+      },
+      {
+        "id": "e105",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.what-is-machine-learning"
+      },
+      {
+        "id": "e106",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.working-with-data-science-and-ml"
+      },
+      {
+        "id": "e107",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.machine-learning-in-the-cloud"
+      },
+      {
+        "id": "e108",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.building-machine-learning-architecture"
+      },
+      {
+        "id": "e109",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.machine-learning-reference-architecture"
+      },
+      {
+        "id": "e110",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.machine-learning-operations"
+      },
+      {
+        "id": "e111",
+        "kind": "contains",
+        "source": "capability.sah2e.ch14",
+        "target": "concept.sah2e.ch14.deep-learning"
+      },
+      {
+        "id": "e112",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch15"
+      },
+      {
+        "id": "e113",
+        "kind": "contains",
+        "source": "capability.sah2e.ch15",
+        "target": "concept.sah2e.ch15.what-is-the-internet-of-things"
+      },
+      {
+        "id": "e114",
+        "kind": "contains",
+        "source": "capability.sah2e.ch15",
+        "target": "concept.sah2e.ch15.components-of-iot-architecture"
+      },
+      {
+        "id": "e115",
+        "kind": "contains",
+        "source": "capability.sah2e.ch15",
+        "target": "concept.sah2e.ch15.iot-in-the-cloud"
+      },
+      {
+        "id": "e116",
+        "kind": "contains",
+        "source": "capability.sah2e.ch15",
+        "target": "concept.sah2e.ch15.building-an-industrial-iot-solution"
+      },
+      {
+        "id": "e117",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch16"
+      },
+      {
+        "id": "e118",
+        "kind": "contains",
+        "source": "capability.sah2e.ch16",
+        "target": "concept.sah2e.ch16.building-blocks-of-quantum-computers"
+      },
+      {
+        "id": "e119",
+        "kind": "contains",
+        "source": "capability.sah2e.ch16",
+        "target": "concept.sah2e.ch16.working-mechanism-of-quantum-computers"
+      },
+      {
+        "id": "e120",
+        "kind": "contains",
+        "source": "capability.sah2e.ch16",
+        "target": "concept.sah2e.ch16.types-of-quantum-computers"
+      },
+      {
+        "id": "e121",
+        "kind": "contains",
+        "source": "capability.sah2e.ch16",
+        "target": "concept.sah2e.ch16.quantum-computing-in-real-life"
+      },
+      {
+        "id": "e122",
+        "kind": "contains",
+        "source": "capability.sah2e.ch16",
+        "target": "concept.sah2e.ch16.quantum-computing-in-the-cloud"
+      },
+      {
+        "id": "e123",
+        "kind": "contains",
+        "source": "capability.sah2e.p5-delivery-emerging-tech",
+        "target": "capability.sah2e.ch17"
+      },
+      {
+        "id": "e124",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.challenges-of-legacy-systems"
+      },
+      {
+        "id": "e125",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.benefits-of-system-modernization"
+      },
+      {
+        "id": "e126",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.defining-a-strategy-for-system-modernization"
+      },
+      {
+        "id": "e127",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.legacy-system-modernization-techniques"
+      },
+      {
+        "id": "e128",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.cloud-migration-strategy-for-legacy-systems"
+      },
+      {
+        "id": "e129",
+        "kind": "contains",
+        "source": "capability.sah2e.ch17",
+        "target": "technique.sah2e.ch17.mainframe-migration-with-the-public-cloud"
+      },
+      {
+        "id": "e130",
+        "kind": "contains",
+        "source": "domain.sah2e",
+        "target": "capability.sah2e.p6-documentation-soft-skills"
+      },
+      {
+        "id": "e131",
+        "kind": "contains",
+        "source": "capability.sah2e.p6-documentation-soft-skills",
+        "target": "capability.sah2e.ch18"
+      },
+      {
+        "id": "e132",
+        "kind": "contains",
+        "source": "capability.sah2e.ch18",
+        "target": "concept.sah2e.ch18.purpose-of-the-sad"
+      },
+      {
+        "id": "e133",
+        "kind": "contains",
+        "source": "capability.sah2e.ch18",
+        "target": "concept.sah2e.ch18.views-of-the-sad"
+      },
+      {
+        "id": "e134",
+        "kind": "contains",
+        "source": "capability.sah2e.ch18",
+        "target": "concept.sah2e.ch18.structure-of-the-sad"
+      },
+      {
+        "id": "e135",
+        "kind": "contains",
+        "source": "capability.sah2e.ch18",
+        "target": "concept.sah2e.ch18.it-procurement-documentation"
+      },
+      {
+        "id": "e136",
+        "kind": "contains",
+        "source": "capability.sah2e.p6-documentation-soft-skills",
+        "target": "capability.sah2e.ch19"
+      },
+      {
+        "id": "e137",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.acquiring-pre-sales-skills"
+      },
+      {
+        "id": "e138",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.presenting-to-c-level-executives"
+      },
+      {
+        "id": "e139",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.taking-ownership-and-accountability"
+      },
+      {
+        "id": "e140",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.strategy-execution-with-okrs"
+      },
+      {
+        "id": "e141",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.thinking-big"
+      },
+      {
+        "id": "e142",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.being-flexible-and-adaptable"
+      },
+      {
+        "id": "e143",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.design-thinking"
+      },
+      {
+        "id": "e144",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.being-a-builder-by-engaging-in-coding-hands-on"
+      },
+      {
+        "id": "e145",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.becoming-better-with-continuous-learning"
+      },
+      {
+        "id": "e146",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.being-a-mentor-to-others"
+      },
+      {
+        "id": "e147",
+        "kind": "contains",
+        "source": "capability.sah2e.ch19",
+        "target": "concept.sah2e.ch19.becoming-a-technology-evangelist-and-thought-leader"
+      },
+      {
+        "id": "e148",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch03",
+        "target": "capability.sah2e.ch07"
+      },
+      {
+        "id": "e149",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch03",
+        "target": "capability.sah2e.ch08"
+      },
+      {
+        "id": "e150",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch03",
+        "target": "capability.sah2e.ch09"
+      },
+      {
+        "id": "e151",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch03",
+        "target": "capability.sah2e.ch10"
+      },
+      {
+        "id": "e152",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch03",
+        "target": "capability.sah2e.ch11"
+      },
+      {
+        "id": "e153",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch04",
+        "target": "capability.sah2e.ch06"
+      },
+      {
+        "id": "e154",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch01",
+        "target": "capability.sah2e.ch05"
+      },
+      {
+        "id": "e155",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch05",
+        "target": "capability.sah2e.ch17"
+      },
+      {
+        "id": "e156",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch08",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e157",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch10",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e158",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch04",
+        "target": "capability.sah2e.ch12"
+      },
+      {
+        "id": "e159",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch13",
+        "target": "capability.sah2e.ch14"
+      },
+      {
+        "id": "e160",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch13",
+        "target": "capability.sah2e.ch15"
+      },
+      {
+        "id": "e161",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch02",
+        "target": "capability.sah2e.ch18"
+      },
+      {
+        "id": "e162",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch02",
+        "target": "capability.sah2e.ch19"
+      },
+      {
+        "id": "e163",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch06",
+        "target": "capability.sah2e.ch07"
+      },
+      {
+        "id": "e164",
+        "kind": "relates_to",
+        "source": "capability.sah2e.ch06",
+        "target": "capability.sah2e.ch09"
+      }
+    ]
+  },
+  "overlay": {
+    "version": 1,
+    "id": "overlay.book.solutions-architects-handbook-2e",
+    "title": "Tiến độ đọc",
+    "assessments": []
+  },
+  "profiles": [],
+  "views": {
+    "defaultMode": "library",
+    "defaultDepth": 2
+  },
+  "inbox": []
+}
