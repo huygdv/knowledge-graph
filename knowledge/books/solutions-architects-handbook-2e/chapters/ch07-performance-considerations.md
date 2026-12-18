@@ -8,11 +8,13 @@ part: P4 - Architecture Pillars
 pages: 199-229
 tags: [solution-architecture, latency, throughput, concurrency, caching, serverless, block-file-object-storage]
 related: [ch03, ch06]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch7. Performance Considerations
 *Hiệu năng* · trang 199–229 · 5 trụ cột kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng.
@@ -21,13 +23,20 @@ Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa 
 `latency`, `throughput`, `concurrency`, `caching`, `serverless`, `block/file/object storage`, `OLTP/OLAP`, `DNS routing`, `load balancer`, `auto-scaling`
 
 ## Cấu trúc chương
-- Design principles for architecture performance
-- Technology selection for performance optimization
-- Managing performance monitoring
+- Design principles for architecture performance — *Tổng hợp, chưa đối chiếu sách*
+- Technology selection for performance optimization — *Tổng hợp, chưa đối chiếu sách*
+- Managing performance monitoring — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Đo trước, tối ưu sau, theo percentile
+- Mỗi lớp (compute, storage, DB, network) có lựa chọn tối ưu riêng
+- Cache là đòn bẩy lớn nhất nhưng kèm bài toán invalidation
 
 ## Nội dung theo mục
 
 ### Design principles for architecture performance
+*Tổng hợp, chưa đối chiếu sách*
+
 Hiệu năng đo bằng latency (thời gian một request), throughput (số request/đơn vị thời gian) và concurrency (số request đồng thời). Caching cắt ngắn đường đi của dữ liệu.
 
 - Đo theo percentile (p95, p99), không chỉ trung bình
@@ -37,6 +46,8 @@ Hiệu năng đo bằng latency (thời gian một request), throughput (số re
 - Cache: TTL, invalidation, cache-aside / write-through
 
 ### Technology selection for performance optimization
+*Tổng hợp, chưa đối chiếu sách*
+
 Chọn công nghệ theo từng lớp. Compute: VM (kiểm soát cao), container (mật độ, portable), serverless (theo sự kiện). Storage: block (đĩa gắn máy, độ trễ thấp), file (chia sẻ qua NFS/SMB), object (dung lượng lớn, rẻ, qua HTTP). Database: OLTP, NoSQL, OLAP, search. Network: DNS routing, load balancer, auto-scaling.
 
 - Chọn loại instance theo đặc tính: compute/memory/storage-optimized, GPU
@@ -46,16 +57,13 @@ Chọn công nghệ theo từng lớp. Compute: VM (kiểm soát cao), container
 - DNS routing: theo latency, địa lý, trọng số, failover
 
 ### Managing performance monitoring
+*Tổng hợp, chưa đối chiếu sách*
+
 Giám sát hiệu năng liên tục: metric hạ tầng, APM cho ứng dụng, giám sát trải nghiệm người dùng thật (RUM) và synthetic test.
 
 - Đặt SLO và alert theo SLO
 - Distributed tracing để tìm nút cổ chai
 - Load test định kỳ, nhất là trước sự kiện lớn
-
-## Ý chính cần nhớ
-- Đo trước, tối ưu sau, theo percentile
-- Mỗi lớp (compute, storage, DB, network) có lựa chọn tối ưu riêng
-- Cache là đòn bẩy lớn nhất nhưng kèm bài toán invalidation
 
 ## Checklist áp dụng
 - [ ] Xác định p95/p99 latency hiện tại cho 5 API quan trọng nhất

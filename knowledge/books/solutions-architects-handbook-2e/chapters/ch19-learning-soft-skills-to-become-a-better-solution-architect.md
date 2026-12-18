@@ -8,11 +8,13 @@ part: P6 - Documentation & Soft Skills
 pages: 517-535
 tags: [solution-architecture, pre-sales, c-level-communication, ownership, okr, design-thinking, mentoring]
 related: [ch02]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch19. Learning Soft Skills to Become a Better Solution Architect
 *Kỹ năng mềm của Solution Architect* · trang 517–535 · Tài liệu & kỹ năng mềm
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ.
@@ -21,21 +23,28 @@ Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, 
 `pre-sales`, `C-level communication`, `ownership`, `OKR`, `design thinking`, `mentoring`, `thought leadership`
 
 ## Cấu trúc chương
-- Acquiring pre-sales skills
-- Presenting to C-level executives
-- Taking ownership and accountability
-- Strategy execution with OKRs
-- Thinking big
-- Being flexible and adaptable
-- Design thinking
-- Being a builder by engaging in coding hands-on
-- Becoming better with continuous learning
-- Being a mentor to others
-- Becoming a technology evangelist and thought leader
+- Acquiring pre-sales skills — *Tổng hợp, chưa đối chiếu sách*
+- Presenting to C-level executives — *Tổng hợp, chưa đối chiếu sách*
+- Taking ownership and accountability — *Tổng hợp, chưa đối chiếu sách*
+- Strategy execution with OKRs — *Tổng hợp, chưa đối chiếu sách*
+- Thinking big — *Tổng hợp, chưa đối chiếu sách*
+- Being flexible and adaptable — *Tổng hợp, chưa đối chiếu sách*
+- Design thinking — *Tổng hợp, chưa đối chiếu sách*
+- Being a builder by engaging in coding hands-on — *Tổng hợp, chưa đối chiếu sách*
+- Becoming better with continuous learning — *Tổng hợp, chưa đối chiếu sách*
+- Being a mentor to others — *Tổng hợp, chưa đối chiếu sách*
+- Becoming a technology evangelist and thought leader — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Kỹ năng mềm quyết định SA có tạo được tác động hay không
+- Nói ngôn ngữ của business với lãnh đạo
+- Giữ tay nghề kỹ thuật để giữ uy tín
 
 ## Nội dung theo mục
 
 ### Acquiring pre-sales skills
+*Tổng hợp, chưa đối chiếu sách*
+
 Kỹ năng pre-sales: hiểu vấn đề khách hàng, đề xuất giải pháp, demo và PoC, trả lời câu hỏi kỹ thuật, kết nối giá trị kỹ thuật với giá trị kinh doanh.
 
 - Lắng nghe trước, đề xuất sau
@@ -43,6 +52,8 @@ Kỹ năng pre-sales: hiểu vấn đề khách hàng, đề xuất giải pháp
 - Trung thực về giới hạn giải pháp
 
 ### Presenting to C-level executives
+*Tổng hợp, chưa đối chiếu sách*
+
 Trình bày với C-level: ngắn gọn, đi thẳng vào tác động kinh doanh (doanh thu, chi phí, rủi ro, thời gian), số liệu rõ, phương án và khuyến nghị.
 
 - Bắt đầu bằng kết luận (BLUF)
@@ -50,12 +61,16 @@ Trình bày với C-level: ngắn gọn, đi thẳng vào tác động kinh doan
 - Chuẩn bị câu hỏi 'vì sao bây giờ' và 'nếu không làm thì sao'
 
 ### Taking ownership and accountability
+*Tổng hợp, chưa đối chiếu sách*
+
 Ownership và accountability: chịu trách nhiệm kết quả cuối cùng, không chỉ phần việc của mình; nhận lỗi và sửa.
 
 - Theo đuổi tới khi giải pháp chạy ổn
 - Minh bạch khi có rủi ro
 
 ### Strategy execution with OKRs
+*Tổng hợp, chưa đối chiếu sách*
+
 OKR (Objectives and Key Results) liên kết chiến lược với thực thi: mục tiêu định tính truyền cảm hứng + kết quả then chốt đo được.
 
 - 3–5 objective, mỗi objective 2–4 key result
@@ -63,18 +78,24 @@ OKR (Objectives and Key Results) liên kết chiến lược với thực thi: m
 - Xem lại định kỳ
 
 ### Thinking big
+*Tổng hợp, chưa đối chiếu sách*
+
 Nghĩ lớn: nhìn vượt yêu cầu trước mắt tới tầm nhìn dài hạn và quy mô tương lai.
 
 - Thiết kế cho tăng trưởng 10x
 - Đề xuất cơ hội mới cho business
 
 ### Being flexible and adaptable
+*Tổng hợp, chưa đối chiếu sách*
+
 Linh hoạt và thích nghi: công nghệ và yêu cầu luôn đổi; sẵn sàng điều chỉnh quan điểm khi có dữ liệu mới.
 
 - Strong opinions, weakly held
 - Học công nghệ mới có chọn lọc
 
 ### Design thinking
+*Tổng hợp, chưa đối chiếu sách*
+
 Design thinking: lấy người dùng làm trung tâm qua 5 bước — thấu cảm, xác định vấn đề, ý tưởng, prototype, kiểm thử.
 
 - Hiểu người dùng trước khi giải pháp
@@ -82,6 +103,8 @@ Design thinking: lấy người dùng làm trung tâm qua 5 bước — thấu c
 - Lặp lại dựa trên phản hồi
 
 ### Being a builder by engaging in coding hands-on
+*Tổng hợp, chưa đối chiếu sách*
+
 Giữ tay nghề code: SA viết code giúp thiết kế thực tế hơn, được đội tin tưởng hơn và đánh giá công nghệ chính xác hơn.
 
 - Tự làm PoC
@@ -89,6 +112,8 @@ Giữ tay nghề code: SA viết code giúp thiết kế thực tế hơn, đư�
 - Đóng góp công cụ nội bộ
 
 ### Becoming better with continuous learning
+*Tổng hợp, chưa đối chiếu sách*
+
 Học liên tục: công nghệ thay đổi nhanh; duy trì thói quen đọc, thực hành, chứng chỉ, cộng đồng.
 
 - Phân bổ thời gian học cố định mỗi tuần
@@ -96,21 +121,20 @@ Học liên tục: công nghệ thay đổi nhanh; duy trì thói quen đọc, t
 - Chứng chỉ cloud như mốc kiểm tra
 
 ### Being a mentor to others
+*Tổng hợp, chưa đối chiếu sách*
+
 Làm mentor: chia sẻ kiến thức, phát triển người khác, nhân rộng năng lực đội.
 
 - Mentoring 1:1, pair design
 - Tạo cơ hội cho người khác dẫn dắt
 
 ### Becoming a technology evangelist and thought leader
+*Tổng hợp, chưa đối chiếu sách*
+
 Trở thành technology evangelist và thought leader: viết blog, nói tại hội thảo, đóng góp open source, định hướng công nghệ trong tổ chức.
 
 - Chia sẻ bài học thật từ dự án
 - Xây dựng uy tín qua nội dung nhất quán
-
-## Ý chính cần nhớ
-- Kỹ năng mềm quyết định SA có tạo được tác động hay không
-- Nói ngôn ngữ của business với lãnh đạo
-- Giữ tay nghề kỹ thuật để giữ uy tín
 
 ## Checklist áp dụng
 - [ ] Viết OKR quý cho vai trò hiện tại

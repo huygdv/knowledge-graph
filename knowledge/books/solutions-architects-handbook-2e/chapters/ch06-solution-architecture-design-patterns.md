@@ -8,11 +8,13 @@ part: P3 - Cloud & Patterns
 pages: 145-199
 tags: [solution-architecture, n-tier, saas-multi-tenant, soa, microservices, event-driven, pub-sub]
 related: [ch04, ch07, ch09]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch6. Solution Architecture Design Patterns
 *Các mẫu thiết kế kiến trúc* · trang 145–199 · Cloud & mẫu kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh.
@@ -21,25 +23,32 @@ Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, 
 `n-tier`, `SaaS multi-tenant`, `SOA`, `microservices`, `event-driven`, `pub/sub`, `cache`, `circuit breaker`, `bulkhead`, `container`, `anti-patterns`
 
 ## Cấu trúc chương
-- Building an n-tier layered architecture
-- Creating a multi-tenant SaaS-based architecture
-- Building stateless and stateful architecture designs
-- Understanding service-oriented architecture
-- Building a serverless architecture
-- Creating a microservice architecture
-- Building a queue-based architecture
-- Creating an event-driven architecture
-- Building a cache-based architecture
-- Circuit breaker pattern
-- Bulkheads pattern
-- Floating IP pattern
-- Deploying an application with a container
-- Database handling in application architecture
-- Avoiding anti-patterns in solution architecture
+- Building an n-tier layered architecture — *Tổng hợp, chưa đối chiếu sách*
+- Creating a multi-tenant SaaS-based architecture — *Tổng hợp, chưa đối chiếu sách*
+- Building stateless and stateful architecture designs — *Tổng hợp, chưa đối chiếu sách*
+- Understanding service-oriented architecture — *Tổng hợp, chưa đối chiếu sách*
+- Building a serverless architecture — *Tổng hợp, chưa đối chiếu sách*
+- Creating a microservice architecture — *Tổng hợp, chưa đối chiếu sách*
+- Building a queue-based architecture — *Tổng hợp, chưa đối chiếu sách*
+- Creating an event-driven architecture — *Tổng hợp, chưa đối chiếu sách*
+- Building a cache-based architecture — *Tổng hợp, chưa đối chiếu sách*
+- Circuit breaker pattern — *Tổng hợp, chưa đối chiếu sách*
+- Bulkheads pattern — *Tổng hợp, chưa đối chiếu sách*
+- Floating IP pattern — *Tổng hợp, chưa đối chiếu sách*
+- Deploying an application with a container — *Tổng hợp, chưa đối chiếu sách*
+- Database handling in application architecture — *Tổng hợp, chưa đối chiếu sách*
+- Avoiding anti-patterns in solution architecture — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Không có pattern tốt nhất, chỉ có pattern phù hợp ngữ cảnh
+- Hàng đợi và sự kiện là công cụ chính để loose coupling
+- Circuit breaker + bulkhead + timeout là bộ ba chống lỗi dây chuyền
 
 ## Nội dung theo mục
 
 ### Building an n-tier layered architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 N-tier tách ứng dụng thành các tầng: web (trình bày), application (nghiệp vụ), database (dữ liệu). Mỗi tầng scale và bảo mật độc lập.
 
 - Web tier ở public subnet sau load balancer
@@ -47,6 +56,8 @@ N-tier tách ứng dụng thành các tầng: web (trình bày), application (ng
 - Đơn giản, phổ biến, nhưng dễ thành monolith lớn
 
 ### Creating a multi-tenant SaaS-based architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Multi-tenant SaaS phục vụ nhiều khách hàng trên cùng hạ tầng. Ba mô hình cách ly: silo (mỗi tenant riêng tài nguyên), pool (dùng chung), bridge (lai).
 
 - Silo: cách ly cao, chi phí cao
@@ -55,6 +66,8 @@ Multi-tenant SaaS phục vụ nhiều khách hàng trên cùng hạ tầng. Ba m
 - Đo chi phí theo tenant
 
 ### Building stateless and stateful architecture designs
+*Tổng hợp, chưa đối chiếu sách*
+
 Stateless: server không giữ trạng thái phiên, mọi request tự chứa thông tin → dễ scale-out. Stateful: giữ trạng thái trên server → khó scale và chịu lỗi.
 
 - Đưa session ra cache (Redis) hoặc database
@@ -62,6 +75,8 @@ Stateless: server không giữ trạng thái phiên, mọi request tự chứa t
 - Sticky session chỉ là giải pháp tạm
 
 ### Understanding service-oriented architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 SOA chia hệ thống thành các dịch vụ giao tiếp qua mạng bằng contract. SOAP dùng XML và WSDL, chặt chẽ; REST dùng HTTP và JSON, nhẹ và phổ biến.
 
 - SOAP: hợp đồng chặt, WS-Security, phù hợp hệ thống doanh nghiệp cũ
@@ -69,6 +84,8 @@ SOA chia hệ thống thành các dịch vụ giao tiếp qua mạng bằng cont
 - Ví dụ e-commerce: dịch vụ catalog, giỏ hàng, thanh toán, đơn hàng tách riêng
 
 ### Building a serverless architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Serverless: chạy code theo sự kiện, không quản lý máy chủ, trả theo lần chạy. Phù hợp tải không đều, xử lý sự kiện, API nhẹ.
 
 - Function + API Gateway + managed DB
@@ -76,6 +93,8 @@ Serverless: chạy code theo sự kiện, không quản lý máy chủ, trả th
 - Chi phí rẻ ở tải thấp, có thể đắt ở tải cao liên tục
 
 ### Creating a microservice architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Microservices: dịch vụ nhỏ, độc lập triển khai, mỗi dịch vụ sở hữu dữ liệu và một năng lực nghiệp vụ. Tăng tốc đội lớn nhưng tăng độ phức tạp phân tán.
 
 - Ranh giới theo bounded context (DDD)
@@ -84,6 +103,8 @@ Microservices: dịch vụ nhỏ, độc lập triển khai, mỗi dịch vụ s
 - Ví dụ: ứng dụng bình chọn thời gian thực tách thu phiếu, đếm, hiển thị
 
 ### Building a queue-based architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Kiến trúc dựa trên hàng đợi tách bên gửi và bên xử lý, làm phẳng đỉnh tải. Queuing chain: các bước xử lý nối nhau qua hàng đợi. Job observer: theo dõi độ dài hàng đợi để scale worker.
 
 - Bảo đảm xử lý idempotent (message có thể đến hơn một lần)
@@ -91,6 +112,8 @@ Kiến trúc dựa trên hàng đợi tách bên gửi và bên xử lý, làm p
 - Scale worker theo độ dài hàng đợi
 
 ### Creating an event-driven architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Event-driven: thành phần phát sự kiện, thành phần khác phản ứng. Pub/sub: một sự kiện tới nhiều subscriber. Event stream: luồng sự kiện có thứ tự, lưu lại, đọc lại được.
 
 - Pub/sub: SNS, EventBridge
@@ -99,6 +122,8 @@ Event-driven: thành phần phát sự kiện, thành phần khác phản ứng.
 - Event sourcing: trạng thái = chuỗi sự kiện
 
 ### Building a cache-based architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Cache giảm độ trễ và tải cho backend. Có các mẫu: phân phối cache theo tầng (CDN cho tĩnh, cache ứng dụng cho động), rename distribution (đổi tên file khi cập nhật để vượt cache), cache proxy, rewrite proxy, app caching.
 
 - Rename distribution: đổi tên/phiên bản file tĩnh thay vì chờ cache hết hạn
@@ -107,6 +132,8 @@ Cache giảm độ trễ và tải cho backend. Có các mẫu: phân phối cac
 - Memcached: đơn giản, đa luồng, chỉ key–value; Redis: nhiều cấu trúc dữ liệu, persistence, replication
 
 ### Circuit breaker pattern
+*Tổng hợp, chưa đối chiếu sách*
+
 Circuit breaker ngăn gọi liên tục vào dịch vụ đang lỗi: sau ngưỡng lỗi thì 'ngắt', trả lỗi nhanh, thử lại sau một khoảng.
 
 - Ba trạng thái: closed → open → half-open
@@ -114,6 +141,8 @@ Circuit breaker ngăn gọi liên tục vào dịch vụ đang lỗi: sau ngư�
 - Tránh lỗi dây chuyền
 
 ### Bulkheads pattern
+*Tổng hợp, chưa đối chiếu sách*
+
 Bulkhead chia tài nguyên thành các khoang riêng (pool kết nối, thread, instance) để sự cố một phần không làm cạn tài nguyên toàn hệ thống.
 
 - Pool riêng cho từng dependency
@@ -121,6 +150,8 @@ Bulkhead chia tài nguyên thành các khoang riêng (pool kết nối, thread, 
 - Giới hạn blast radius
 
 ### Floating IP pattern
+*Tổng hợp, chưa đối chiếu sách*
+
 Floating IP: địa chỉ IP có thể chuyển nhanh sang máy dự phòng khi máy chính lỗi, giữ nguyên địa chỉ phía client.
 
 - Ví dụ: Elastic IP chuyển sang instance khác
@@ -128,6 +159,8 @@ Floating IP: địa chỉ IP có thể chuyển nhanh sang máy dự phòng khi 
 - Load balancer + DNS thường thay thế mẫu này trên cloud
 
 ### Deploying an application with a container
+*Tổng hợp, chưa đối chiếu sách*
+
 Container đóng gói ứng dụng cùng phụ thuộc, chạy nhất quán ở mọi môi trường. Orchestrator (Kubernetes, ECS) lo lập lịch, scale, tự phục hồi.
 
 - Lợi ích: nhẹ, khởi động nhanh, mật độ cao, portable
@@ -135,6 +168,8 @@ Container đóng gói ứng dụng cùng phụ thuộc, chạy nhất quán ở 
 - Cần quản lý mạng, secret, logging cho container
 
 ### Database handling in application architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Database là điểm khó scale và dễ thành SPOF. Mẫu HA database: primary + standby đồng bộ ở AZ khác, read replica cho đọc, failover tự động.
 
 - Tách đọc/ghi
@@ -142,16 +177,13 @@ Database là điểm khó scale và dễ thành SPOF. Mẫu HA database: primary
 - Backup tự động + point-in-time recovery
 
 ### Avoiding anti-patterns in solution architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Anti-pattern phổ biến: một điểm lỗi đơn, scale thủ công, coupling chặt, phụ thuộc cấu hình thủ công, bảo mật chỉ ở vòng ngoài, thiếu giám sát.
 
 - 'Big ball of mud' / distributed monolith
 - Chia sẻ database giữa các microservice
 - Retry không giới hạn gây retry storm
-
-## Ý chính cần nhớ
-- Không có pattern tốt nhất, chỉ có pattern phù hợp ngữ cảnh
-- Hàng đợi và sự kiện là công cụ chính để loose coupling
-- Circuit breaker + bulkhead + timeout là bộ ba chống lỗi dây chuyền
 
 ## Checklist áp dụng
 - [ ] Rà hệ thống tìm anti-pattern: shared DB, SPOF, retry vô hạn

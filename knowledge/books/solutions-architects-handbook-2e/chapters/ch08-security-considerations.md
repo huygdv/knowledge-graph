@@ -8,11 +8,13 @@ part: P4 - Architecture Pillars
 pages: 229-269
 tags: [solution-architecture, iam, sso, saml, oauth-oidc, jwt, owasp]
 related: [ch03, ch12]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch8. Security Considerations
 *Bảo mật* · trang 229–269 · 5 trụ cột kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud.
@@ -21,14 +23,21 @@ Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, 
 `IAM`, `SSO`, `SAML`, `OAuth/OIDC`, `JWT`, `OWASP`, `IDS/IPS`, `encryption at rest/in transit`, `compliance`, `shared responsibility`
 
 ## Cấu trúc chương
-- Designing principles for architectural security
-- Selecting technology for architectural security
-- Security and compliance certifications
-- The cloud's shared security responsibility model
+- Designing principles for architectural security — *Tổng hợp, chưa đối chiếu sách*
+- Selecting technology for architectural security — *Tổng hợp, chưa đối chiếu sách*
+- Security and compliance certifications — *Tổng hợp, chưa đối chiếu sách*
+- The cloud's shared security responsibility model — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Defense in depth: không dựa vào một lớp bảo vệ
+- Định danh là vành đai mới trên cloud
+- Trách nhiệm chung — cấu hình sai là rủi ro số một
 
 ## Nội dung theo mục
 
 ### Designing principles for architectural security
+*Tổng hợp, chưa đối chiếu sách*
+
 Nguyên tắc bảo mật kiến trúc: kiểm soát xác thực/phân quyền chặt, bảo mật ở mọi lớp, giảm blast radius, giám sát và audit mọi thứ, tự động hóa kiểm soát, bảo vệ dữ liệu, và chuẩn bị ứng phó sự cố.
 
 - Least privilege, phân tách nhiệm vụ
@@ -38,6 +47,8 @@ Nguyên tắc bảo mật kiến trúc: kiểm soát xác thực/phân quyền c
 - Playbook ứng phó sự cố được diễn tập
 
 ### Selecting technology for architectural security
+*Tổng hợp, chưa đối chiếu sách*
+
 Chọn công nghệ bảo mật theo lớp. Định danh: IAM, SSO, federation (Kerberos, Active Directory, SAML, OAuth 2.0/OpenID Connect, JWT). Web: chống lỗ hổng OWASP Top 10, WAF. Ứng dụng & hạ tầng: hardening, secure coding, firewall, IDS/IPS. Dữ liệu: phân loại, mã hóa khi lưu và khi truyền.
 
 - SAML: SSO doanh nghiệp dựa trên XML; OIDC: định danh trên nền OAuth 2.0 cho web/mobile
@@ -48,6 +59,8 @@ Chọn công nghệ bảo mật theo lớp. Định danh: IAM, SSO, federation (
 - Mã hóa: TLS khi truyền, KMS quản lý khóa khi lưu
 
 ### Security and compliance certifications
+*Tổng hợp, chưa đối chiếu sách*
+
 Chứng nhận và tuân thủ: tổ chức phải đáp ứng chuẩn theo ngành và vùng — PCI DSS (thẻ thanh toán), HIPAA (y tế Mỹ), GDPR (dữ liệu cá nhân EU), SOC 2, ISO 27001.
 
 - Xác định chuẩn áp dụng từ giai đoạn yêu cầu
@@ -55,16 +68,13 @@ Chứng nhận và tuân thủ: tổ chức phải đáp ứng chuẩn theo ngà
 - Tự động thu thập bằng chứng tuân thủ
 
 ### The cloud's shared security responsibility model
+*Tổng hợp, chưa đối chiếu sách*
+
 Mô hình trách nhiệm chung: nhà cung cấp cloud bảo mật 'của' cloud (hạ tầng vật lý, ảo hóa); khách hàng bảo mật 'trong' cloud (dữ liệu, IAM, cấu hình, ứng dụng). Ranh giới dịch chuyển theo IaaS/PaaS/SaaS.
 
 - IaaS: khách hàng lo cả hệ điều hành và vá lỗi
 - Managed service: provider lo nhiều hơn
 - Phần lớn sự cố cloud do cấu hình sai phía khách hàng
-
-## Ý chính cần nhớ
-- Defense in depth: không dựa vào một lớp bảo vệ
-- Định danh là vành đai mới trên cloud
-- Trách nhiệm chung — cấu hình sai là rủi ro số một
 
 ## Checklist áp dụng
 - [ ] Rà quyền IAM theo least privilege, xóa khóa truy cập lâu năm

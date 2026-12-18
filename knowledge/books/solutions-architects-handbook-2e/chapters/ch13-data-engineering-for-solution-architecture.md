@@ -8,11 +8,13 @@ part: P5 - Delivery & Emerging Tech
 pages: 375-415
 tags: [solution-architecture, big-data-pipeline, ingestion, nosql, object-storage, data-lake, lakehouse]
 related: [ch14, ch15]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch13. Data Engineering for Solution Architecture
 *Kỹ thuật dữ liệu* · trang 375–415 · Thực thi & công nghệ mở rộng
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming.
@@ -21,18 +23,25 @@ Thiết kế pipeline big data theo các bước ingest → store → process �
 `big data pipeline`, `ingestion`, `NoSQL`, `object storage`, `data lake`, `lakehouse`, `data mesh`, `streaming`
 
 ## Cấu trúc chương
-- What is big data architecture?
-- Designing big data processing pipelines
-- Data ingestion
-- Storing data
-- Processing data and performing analytics
-- Visualizing data
-- Designing big data architectures
-- Big data architecture best practices
+- What is big data architecture? — *Tổng hợp, chưa đối chiếu sách*
+- Designing big data processing pipelines — *Tổng hợp, chưa đối chiếu sách*
+- Data ingestion — *Tổng hợp, chưa đối chiếu sách*
+- Storing data — *Tổng hợp, chưa đối chiếu sách*
+- Processing data and performing analytics — *Tổng hợp, chưa đối chiếu sách*
+- Visualizing data — *Tổng hợp, chưa đối chiếu sách*
+- Designing big data architectures — *Tổng hợp, chưa đối chiếu sách*
+- Big data architecture best practices — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Pipeline = ingest → store → process → visualize
+- Tách storage và compute là nguyên tắc nền
+- Data mesh là thay đổi tổ chức, không chỉ công nghệ
 
 ## Nội dung theo mục
 
 ### What is big data architecture?
+*Tổng hợp, chưa đối chiếu sách*
+
 Big data đặc trưng bởi khối lượng, tốc độ, đa dạng (và độ tin cậy, giá trị). Kiến trúc big data tách lưu trữ và xử lý để mở rộng độc lập.
 
 - 5V: volume, velocity, variety, veracity, value
@@ -40,6 +49,8 @@ Big data đặc trưng bởi khối lượng, tốc độ, đa dạng (và độ
 - Schema-on-read thay vì schema-on-write
 
 ### Designing big data processing pipelines
+*Tổng hợp, chưa đối chiếu sách*
+
 Pipeline dữ liệu gồm các giai đoạn: thu nhận → lưu trữ → xử lý/phân tích → trực quan hóa. Mỗi giai đoạn chọn công nghệ riêng và nối với nhau bằng storage trung gian.
 
 - Tách lưu trữ và compute
@@ -47,6 +58,8 @@ Pipeline dữ liệu gồm các giai đoạn: thu nhận → lưu trữ → xử
 - Theo dõi lineage và chất lượng dữ liệu
 
 ### Data ingestion
+*Tổng hợp, chưa đối chiếu sách*
+
 Thu nhận dữ liệu từ database, file, log, thiết bị, ứng dụng SaaS; theo lô hoặc theo luồng; đưa vào cloud qua dịch vụ chuyển dữ liệu.
 
 - Batch: ETL/ELT định kỳ
@@ -55,6 +68,8 @@ Thu nhận dữ liệu từ database, file, log, thiết bị, ứng dụng SaaS
 - Chuyển khối lớn: thiết bị vận chuyển vật lý
 
 ### Storing data
+*Tổng hợp, chưa đối chiếu sách*
+
 Lưu trữ theo loại dữ liệu: có cấu trúc (relational, warehouse), NoSQL, search, phi cấu trúc, object storage, blockchain (sổ cái bất biến), streaming store.
 
 - Object storage là nền của data lake
@@ -62,6 +77,8 @@ Lưu trữ theo loại dữ liệu: có cấu trúc (relational, warehouse), NoS
 - Phân vùng dữ liệu theo thời gian/khóa
 
 ### Processing data and performing analytics
+*Tổng hợp, chưa đối chiếu sách*
+
 Xử lý và phân tích: batch (Spark, Hadoop), truy vấn tương tác (SQL trên data lake), streaming (Flink, Spark Streaming), và ML.
 
 - Serverless query cho phân tích ad-hoc
@@ -69,6 +86,8 @@ Xử lý và phân tích: batch (Spark, Hadoop), truy vấn tương tác (SQL tr
 - Xử lý streaming cho thời gian thực
 
 ### Visualizing data
+*Tổng hợp, chưa đối chiếu sách*
+
 Trực quan hóa biến dữ liệu thành insight qua dashboard và báo cáo BI.
 
 - Công cụ: QuickSight, Power BI, Tableau, Superset
@@ -76,6 +95,8 @@ Trực quan hóa biến dữ liệu thành insight qua dashboard và báo cáo B
 - Kiểm soát quyền truy cập dữ liệu ở lớp BI
 
 ### Designing big data architectures
+*Tổng hợp, chưa đối chiếu sách*
+
 Kiến trúc dữ liệu phổ biến. Data lake: lưu mọi dữ liệu thô giá rẻ. Lakehouse: lake + tính năng warehouse (ACID, schema). Data mesh: phân quyền sở hữu dữ liệu theo domain, dữ liệu như sản phẩm. Streaming: xử lý dữ liệu liên tục thời gian thực.
 
 - Data lake dễ thành 'data swamp' nếu thiếu catalog/governance
@@ -84,16 +105,13 @@ Kiến trúc dữ liệu phổ biến. Data lake: lưu mọi dữ liệu thô gi
 - Streaming: Kappa/Lambda architecture
 
 ### Big data architecture best practices
+*Tổng hợp, chưa đối chiếu sách*
+
 Thực hành tốt: quản trị dữ liệu và catalog, bảo mật và phân quyền mịn, chất lượng dữ liệu, tối ưu chi phí lưu trữ, tự động hóa pipeline.
 
 - Data catalog + lineage
 - Phân loại dữ liệu nhạy cảm
 - Lifecycle policy cho dữ liệu cũ
-
-## Ý chính cần nhớ
-- Pipeline = ingest → store → process → visualize
-- Tách storage và compute là nguyên tắc nền
-- Data mesh là thay đổi tổ chức, không chỉ công nghệ
 
 ## Checklist áp dụng
 - [ ] Vẽ pipeline dữ liệu hiện tại theo 4 giai đoạn

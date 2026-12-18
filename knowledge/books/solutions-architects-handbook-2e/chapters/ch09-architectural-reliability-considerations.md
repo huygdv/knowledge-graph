@@ -8,11 +8,13 @@ part: P4 - Architecture Pillars
 pages: 269-291
 tags: [solution-architecture, self-healing, rto, rpo, replication, backup-restore, pilot-light]
 related: [ch03, ch06]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch9. Architectural Reliability Considerations
 *Độ tin cậy* · trang 269–291 · 5 trụ cột kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site.
@@ -21,13 +23,20 @@ Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity
 `self-healing`, `RTO`, `RPO`, `replication`, `backup & restore`, `pilot light`, `warm standby`, `multi-site`
 
 ## Cấu trúc chương
-- Design principles for architectural reliability
-- Technology selection for architectural reliability
-- Improving reliability with the cloud
+- Design principles for architectural reliability — *Tổng hợp, chưa đối chiếu sách*
+- Technology selection for architectural reliability — *Tổng hợp, chưa đối chiếu sách*
+- Improving reliability with the cloud — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Chọn mức DR theo giá trị kinh doanh, không chọn mức cao nhất cho mọi hệ thống
+- RTO/RPO quyết định kiến trúc DR
+- Kế hoạch DR chưa diễn tập coi như chưa có
 
 ## Nội dung theo mục
 
 ### Design principles for architectural reliability
+*Tổng hợp, chưa đối chiếu sách*
+
 Nguyên tắc độ tin cậy: hệ thống tự phục hồi, tự động hóa, phân tán để không có SPOF, giám sát và bổ sung năng lực theo nhu cầu, và kiểm chứng khả năng khôi phục định kỳ.
 
 - Self-healing: health check + tự thay thế
@@ -35,6 +44,8 @@ Nguyên tắc độ tin cậy: hệ thống tự phục hồi, tự động hóa
 - Test khôi phục bằng game day / chaos
 
 ### Technology selection for architectural reliability
+*Tổng hợp, chưa đối chiếu sách*
+
 Lựa chọn kỹ thuật cho độ tin cậy xoay quanh RTO/RPO, sao chép dữ liệu và chiến lược DR. Bốn mức DR theo chi phí và tốc độ tăng dần: backup & restore → pilot light → warm standby → multi-site (active-active).
 
 - Sync replication: không mất dữ liệu, tăng latency; async: nhanh, có thể mất dữ liệu gần nhất
@@ -45,16 +56,13 @@ Lựa chọn kỹ thuật cho độ tin cậy xoay quanh RTO/RPO, sao chép dữ
 - Best practice: tự động failover, diễn tập định kỳ, backup ở vùng/tài khoản khác
 
 ### Improving reliability with the cloud
+*Tổng hợp, chưa đối chiếu sách*
+
 Cloud giúp độ tin cậy rẻ hơn: nhiều AZ/region sẵn có, dịch vụ managed có HA tích hợp, hạ tầng tạo lại bằng code trong vài phút.
 
 - Tái tạo môi trường bằng IaC
 - Dùng dịch vụ có SLA cao
 - Phân tán toàn cầu khi cần
-
-## Ý chính cần nhớ
-- Chọn mức DR theo giá trị kinh doanh, không chọn mức cao nhất cho mọi hệ thống
-- RTO/RPO quyết định kiến trúc DR
-- Kế hoạch DR chưa diễn tập coi như chưa có
 
 ## Checklist áp dụng
 - [ ] Gán RTO/RPO cho từng hệ thống, map vào 1 trong 4 mức DR

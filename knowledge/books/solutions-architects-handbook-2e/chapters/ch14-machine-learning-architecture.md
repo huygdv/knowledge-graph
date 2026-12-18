@@ -8,11 +8,13 @@ part: P5 - Delivery & Emerging Tech
 pages: 415-437
 tags: [solution-architecture, supervised-unsupervised, overfitting, ml-lifecycle, reference-architecture, mlops, deep-learning]
 related: [ch13]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch14. Machine Learning Architecture
 *Kiến trúc Machine Learning* · trang 415–437 · Thực thi & công nghệ mở rộng
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning.
@@ -21,23 +23,32 @@ Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/kh�
 `supervised/unsupervised`, `overfitting`, `ML lifecycle`, `reference architecture`, `MLOps`, `deep learning`
 
 ## Cấu trúc chương
-- What is machine learning?
-- Working with data science and ML
-- Machine learning in the cloud
-- Building machine learning architecture
-- Machine learning reference architecture
-- Machine learning operations
-- Deep learning
+- What is machine learning? — *Tổng hợp, chưa đối chiếu sách*
+- Working with data science and ML — *Tổng hợp, chưa đối chiếu sách*
+- Machine learning in the cloud — *Tổng hợp, chưa đối chiếu sách*
+- Building machine learning architecture — *Tổng hợp, chưa đối chiếu sách*
+- Machine learning reference architecture — *Tổng hợp, chưa đối chiếu sách*
+- Machine learning operations — *Tổng hợp, chưa đối chiếu sách*
+- Deep learning — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- ML là bài toán dữ liệu trước, thuật toán sau
+- Mô hình xuống cấp theo thời gian — cần giám sát drift
+- MLOps là điều kiện để ML chạy bền trong production
 
 ## Nội dung theo mục
 
 ### What is machine learning?
+*Tổng hợp, chưa đối chiếu sách*
+
 Machine learning cho máy học mẫu từ dữ liệu để dự đoán hoặc ra quyết định, thay vì lập trình quy tắc tường minh.
 
 - Ứng dụng: gợi ý, phát hiện gian lận, dự báo, xử lý ảnh/văn bản
 - Chất lượng dữ liệu quyết định chất lượng mô hình
 
 ### Working with data science and ML
+*Tổng hợp, chưa đối chiếu sách*
+
 Làm việc với data science: đánh giá mô hình và chọn thuật toán. Overfitting: học thuộc dữ liệu train, kém trên dữ liệu mới. Underfitting: mô hình quá đơn giản. Học có giám sát dùng dữ liệu có nhãn; không giám sát tìm cấu trúc trong dữ liệu không nhãn.
 
 - Chia train/validation/test
@@ -46,6 +57,8 @@ Làm việc với data science: đánh giá mô hình và chọn thuật toán. 
 - Metric: accuracy, precision/recall, F1, RMSE
 
 ### Machine learning in the cloud
+*Tổng hợp, chưa đối chiếu sách*
+
 ML trên cloud có ba tầng: hạ tầng (GPU/framework), nền tảng ML managed, và dịch vụ AI dựng sẵn qua API.
 
 - Dịch vụ AI dựng sẵn cho bài toán phổ biến
@@ -53,6 +66,8 @@ ML trên cloud có ba tầng: hạ tầng (GPU/framework), nền tảng ML manag
 - Trả theo dùng cho huấn luyện tốn GPU
 
 ### Building machine learning architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Vòng đời ML: chuẩn bị và gán nhãn dữ liệu → chọn và xây dựng mô hình → huấn luyện và tinh chỉnh → triển khai và quản lý.
 
 - Feature engineering
@@ -61,6 +76,8 @@ Vòng đời ML: chuẩn bị và gán nhãn dữ liệu → chọn và xây d�
 - Giám sát drift sau triển khai
 
 ### Machine learning reference architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Kiến trúc tham chiếu ML kết nối data lake, feature store, huấn luyện, model registry, inference và giám sát.
 
 - Feature store dùng chung train/serve
@@ -68,6 +85,8 @@ Kiến trúc tham chiếu ML kết nối data lake, feature store, huấn luyệ
 - Pipeline tự động huấn luyện lại
 
 ### Machine learning operations
+*Tổng hợp, chưa đối chiếu sách*
+
 MLOps áp dụng DevOps cho ML: tự động hóa, version dữ liệu–mã–mô hình, tái lập được, giám sát mô hình trong production.
 
 - CI/CD cho mô hình
@@ -76,16 +95,13 @@ MLOps áp dụng DevOps cho ML: tự động hóa, version dữ liệu–mã–m
 - Quản trị: giải thích được, chống thiên lệch
 
 ### Deep learning
+*Tổng hợp, chưa đối chiếu sách*
+
 Deep learning dùng mạng nơ-ron nhiều lớp, mạnh với dữ liệu phi cấu trúc (ảnh, giọng nói, văn bản), cần nhiều dữ liệu và GPU.
 
 - CNN cho ảnh, RNN/Transformer cho chuỗi/văn bản
 - Transfer learning giảm nhu cầu dữ liệu
 - Chi phí huấn luyện và suy luận cần tính trong kiến trúc
-
-## Ý chính cần nhớ
-- ML là bài toán dữ liệu trước, thuật toán sau
-- Mô hình xuống cấp theo thời gian — cần giám sát drift
-- MLOps là điều kiện để ML chạy bền trong production
 
 ## Checklist áp dụng
 - [ ] Chọn 1 bài toán có dữ liệu sẵn để thử dịch vụ AI dựng sẵn

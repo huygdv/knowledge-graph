@@ -8,11 +8,13 @@ part: P4 - Architecture Pillars
 pages: 291-319
 tags: [solution-architecture, runbook, it-asset-management, configuration-management, monitoring, incident-response, rca]
 related: [ch03, ch12]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch10. Operational Excellence Considerations
 *Vận hành xuất sắc* · trang 291–319 · 5 trụ cột kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit.
@@ -21,13 +23,20 @@ Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược
 `runbook`, `IT asset management`, `configuration management`, `monitoring`, `incident response`, `RCA`, `IT operations analytics`
 
 ## Cấu trúc chương
-- Designing principles for operational excellence
-- Selecting technologies for operational excellence
-- Achieving operational excellence in the public cloud
+- Designing principles for operational excellence — *Tổng hợp, chưa đối chiếu sách*
+- Selecting technologies for operational excellence — *Tổng hợp, chưa đối chiếu sách*
+- Achieving operational excellence in the public cloud — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Vận hành tốt = thay đổi nhỏ + quan sát tốt + học từ sự cố
+- Mỗi alert phải hành động được
+- Đo MTTR để biết vận hành có tiến bộ
 
 ## Nội dung theo mục
 
 ### Designing principles for operational excellence
+*Tổng hợp, chưa đối chiếu sách*
+
 Nguyên tắc vận hành xuất sắc: tự động hóa việc thủ công, thay đổi nhỏ và đảo ngược được, dự đoán lỗi và chuẩn bị phản ứng, học từ sai lầm, giữ runbook luôn cập nhật.
 
 - Operations as code
@@ -36,6 +45,8 @@ Nguyên tắc vận hành xuất sắc: tự động hóa việc thủ công, th
 - Runbook cho thao tác thường; playbook cho điều tra sự cố
 
 ### Selecting technologies for operational excellence
+*Tổng hợp, chưa đối chiếu sách*
+
 Công nghệ hỗ trợ theo ba giai đoạn. Lập kế hoạch: quản lý tài sản IT, quản lý cấu hình. Vận hành: giám sát sức khỏe hệ thống, cảnh báo và ứng phó sự cố. Cải tiến: phân tích vận hành IT (ITOA), phân tích nguyên nhân gốc (RCA), audit và báo cáo.
 
 - CMDB / kiểm kê tài nguyên tự động
@@ -45,16 +56,13 @@ Công nghệ hỗ trợ theo ba giai đoạn. Lập kế hoạch: quản lý tà
 - Theo dõi MTTD, MTTR
 
 ### Achieving operational excellence in the public cloud
+*Tổng hợp, chưa đối chiếu sách*
+
 Trên public cloud, vận hành dựa vào dịch vụ managed, IaC và công cụ giám sát tích hợp; tập trung vào cấu hình đúng và tự động hóa phản ứng.
 
 - Gắn tag để vận hành theo nhóm tài nguyên
 - Tự động vá lỗi và cập nhật
 - Dashboard và báo cáo vận hành định kỳ
-
-## Ý chính cần nhớ
-- Vận hành tốt = thay đổi nhỏ + quan sát tốt + học từ sự cố
-- Mỗi alert phải hành động được
-- Đo MTTR để biết vận hành có tiến bộ
 
 ## Checklist áp dụng
 - [ ] Viết runbook cho 5 sự cố thường gặp nhất

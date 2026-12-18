@@ -8,11 +8,13 @@ part: P5 - Delivery & Emerging Tech
 pages: 341-375
 tags: [solution-architecture, ci-cd, iac, devsecops, blue-green, rolling, immutable-deployment]
 related: [ch08, ch10, ch04]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch12. DevOps and Solution Architecture Framework
 *DevOps & khung kiến trúc* · trang 341–375 · Thực thi & công nghệ mở rộng
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline.
@@ -21,18 +23,25 @@ DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý c�
 `CI/CD`, `IaC`, `DevSecOps`, `blue-green`, `rolling`, `immutable deployment`, `A/B testing`, `pipeline`
 
 ## Cấu trúc chương
-- Introducing DevOps
-- Introducing DevSecOps
-- Combining DevSecOps and CI/CD
-- Implementing a CD strategy
-- Continuous testing in the CI/CD pipeline
-- Using DevOps tools for CI/CD
-- Implementing DevOps best practices
-- Building DevOps and DevSecOps in the cloud
+- Introducing DevOps — *Tổng hợp, chưa đối chiếu sách*
+- Introducing DevSecOps — *Tổng hợp, chưa đối chiếu sách*
+- Combining DevSecOps and CI/CD — *Tổng hợp, chưa đối chiếu sách*
+- Implementing a CD strategy — *Tổng hợp, chưa đối chiếu sách*
+- Continuous testing in the CI/CD pipeline — *Tổng hợp, chưa đối chiếu sách*
+- Using DevOps tools for CI/CD — *Tổng hợp, chưa đối chiếu sách*
+- Implementing DevOps best practices — *Tổng hợp, chưa đối chiếu sách*
+- Building DevOps and DevSecOps in the cloud — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- DevOps đo bằng chỉ số DORA
+- Bảo mật dịch sang trái vào pipeline
+- Chiến lược deploy quyết định rủi ro và tốc độ rollback
 
 ## Nội dung theo mục
 
 ### Introducing DevOps
+*Tổng hợp, chưa đối chiếu sách*
+
 DevOps là văn hóa và thực hành gắn phát triển với vận hành để giao giá trị nhanh, ổn định. Thành phần: CI/CD, giám sát và cải tiến liên tục, Infrastructure as Code, quản lý cấu hình.
 
 - Lợi ích: ra bản nhanh, ít lỗi, hồi phục nhanh
@@ -40,6 +49,8 @@ DevOps là văn hóa và thực hành gắn phát triển với vận hành đ�
 - IaC: Terraform, CloudFormation; cấu hình: Ansible, Chef, Puppet
 
 ### Introducing DevSecOps
+*Tổng hợp, chưa đối chiếu sách*
+
 DevSecOps đưa bảo mật vào toàn bộ vòng đời (shift left) thay vì kiểm tra ở cuối.
 
 - Bảo mật là trách nhiệm chung
@@ -47,6 +58,8 @@ DevSecOps đưa bảo mật vào toàn bộ vòng đời (shift left) thay vì k
 - Phản hồi sớm cho developer
 
 ### Combining DevSecOps and CI/CD
+*Tổng hợp, chưa đối chiếu sách*
+
 Kết hợp DevSecOps với CI/CD: mỗi bước pipeline có cổng bảo mật tự động.
 
 - SAST (quét mã nguồn), SCA (quét thư viện)
@@ -55,6 +68,8 @@ Kết hợp DevSecOps với CI/CD: mỗi bước pipeline có cổng bảo mật
 - Quản lý secret, không để trong mã
 
 ### Implementing a CD strategy
+*Tổng hợp, chưa đối chiếu sách*
+
 Chiến lược triển khai liên tục: in-place (cập nhật trên máy hiện có), rolling (lần lượt từng nhóm), blue-green (hai môi trường, chuyển traffic), red-black (như blue-green nhưng chuyển toàn bộ ngay và tắt bản cũ), immutable (tạo hạ tầng mới hoàn toàn).
 
 - In-place: rẻ, có downtime/rủi ro
@@ -63,6 +78,8 @@ Chiến lược triển khai liên tục: in-place (cập nhật trên máy hi�
 - Immutable: an toàn nhất, chậm hơn
 
 ### Continuous testing in the CI/CD pipeline
+*Tổng hợp, chưa đối chiếu sách*
+
 Kiểm thử liên tục trong pipeline: unit, integration, performance, security, và A/B testing để so sánh phiên bản với người dùng thật.
 
 - Kim tự tháp test: nhiều unit, ít end-to-end
@@ -70,6 +87,8 @@ Kiểm thử liên tục trong pipeline: unit, integration, performance, securit
 - A/B test cần metric thành công rõ ràng
 
 ### Using DevOps tools for CI/CD
+*Tổng hợp, chưa đối chiếu sách*
+
 Bộ công cụ CI/CD: code editor/IDE, quản lý mã nguồn (Git), CI server, công cụ deploy, và pipeline điều phối toàn bộ.
 
 - Git + chiến lược nhánh (trunk-based, GitFlow)
@@ -77,6 +96,8 @@ Bộ công cụ CI/CD: code editor/IDE, quản lý mã nguồn (Git), CI server,
 - Deploy: CodeDeploy, Argo CD, Spinnaker
 
 ### Implementing DevOps best practices
+*Tổng hợp, chưa đối chiếu sách*
+
 Thực hành tốt: tự động hóa mọi thứ, version mọi thứ (mã, hạ tầng, cấu hình), thay đổi nhỏ thường xuyên, giám sát sau deploy, rollback tự động.
 
 - Feature flag để tách deploy và release
@@ -84,16 +105,13 @@ Thực hành tốt: tự động hóa mọi thứ, version mọi thứ (mã, h�
 - Pipeline cũng là code
 
 ### Building DevOps and DevSecOps in the cloud
+*Tổng hợp, chưa đối chiếu sách*
+
 Trên cloud, DevOps/DevSecOps dùng dịch vụ CI/CD managed, IaC native và quét bảo mật tích hợp.
 
 - Môi trường tạm theo nhánh
 - Quyền pipeline theo least privilege
 - Giám sát pipeline như một hệ thống production
-
-## Ý chính cần nhớ
-- DevOps đo bằng chỉ số DORA
-- Bảo mật dịch sang trái vào pipeline
-- Chiến lược deploy quyết định rủi ro và tốc độ rollback
 
 ## Checklist áp dụng
 - [ ] Đo 4 chỉ số DORA hiện tại của đội

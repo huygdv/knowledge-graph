@@ -8,11 +8,13 @@ part: P5 - Delivery & Emerging Tech
 pages: 457-473
 tags: [solution-architecture, qubit, superposition, entanglement, quantum-gates, quantum-circuits]
 related: []
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch16. Quantum Computing
 *Điện toán lượng tử* · trang 457–473 · Thực thi & công nghệ mở rộng
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud.
@@ -21,15 +23,22 @@ Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng v�
 `qubit`, `superposition`, `entanglement`, `quantum gates`, `quantum circuits`
 
 ## Cấu trúc chương
-- Building blocks of quantum computers
-- Working mechanism of quantum computers
-- Types of quantum computers
-- Quantum computing in real life
-- Quantum computing in the cloud
+- Building blocks of quantum computers — *Tổng hợp, chưa đối chiếu sách*
+- Working mechanism of quantum computers — *Tổng hợp, chưa đối chiếu sách*
+- Types of quantum computers — *Tổng hợp, chưa đối chiếu sách*
+- Quantum computing in real life — *Tổng hợp, chưa đối chiếu sách*
+- Quantum computing in the cloud — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Qubit + chồng chập + vướng víu là nền tảng
+- Công nghệ còn sớm, nhưng mật mã hậu lượng tử cần chuẩn bị từ bây giờ
+- Cloud là cách rẻ nhất để thử nghiệm
 
 ## Nội dung theo mục
 
 ### Building blocks of quantum computers
+*Tổng hợp, chưa đối chiếu sách*
+
 Khối xây dựng của máy tính lượng tử: qubit có thể ở trạng thái chồng chập (superposition) của 0 và 1; nhiều qubit có thể vướng víu (entanglement), trạng thái liên kết với nhau.
 
 - Bit cổ điển: 0 hoặc 1; qubit: tổ hợp xác suất của cả hai
@@ -37,6 +46,8 @@ Khối xây dựng của máy tính lượng tử: qubit có thể ở trạng t
 - Entanglement cho phép tương quan mà bit cổ điển không có
 
 ### Working mechanism of quantum computers
+*Tổng hợp, chưa đối chiếu sách*
+
 Máy tính lượng tử tính toán bằng cổng lượng tử tác động lên qubit, ghép thành mạch lượng tử. Cổng Pauli (X, Y, Z) lật/xoay trạng thái; cổng Hadamard tạo chồng chập.
 
 - Pauli-X tương tự cổng NOT
@@ -45,28 +56,29 @@ Máy tính lượng tử tính toán bằng cổng lượng tử tác động l�
 - Mạch = chuỗi cổng + phép đo
 
 ### Types of quantum computers
+*Tổng hợp, chưa đối chiếu sách*
+
 Các loại máy tính lượng tử theo công nghệ qubit: siêu dẫn, bẫy ion, quang tử, nguyên tử trung hòa; ngoài ra có quantum annealing cho bài toán tối ưu.
 
 - Mỗi công nghệ đánh đổi tốc độ, độ ổn định, khả năng mở rộng
 - Hiện ở giai đoạn NISQ: nhiều nhiễu, ít qubit
 
 ### Quantum computing in real life
+*Tổng hợp, chưa đối chiếu sách*
+
 Ứng dụng tiềm năng: mô phỏng phân tử (dược, vật liệu), tối ưu hóa (logistics, tài chính), mật mã học, ML lượng tử.
 
 - Thuật toán Shor đe dọa RSA → cần mật mã hậu lượng tử
 - Phần lớn ứng dụng còn ở giai đoạn nghiên cứu
 
 ### Quantum computing in the cloud
+*Tổng hợp, chưa đối chiếu sách*
+
 Cloud cho phép truy cập máy lượng tử và trình mô phỏng mà không cần sở hữu phần cứng.
 
 - Thử nghiệm trên simulator trước
 - SDK: Qiskit, Cirq, Braket SDK
 - Mô hình lai cổ điển–lượng tử
-
-## Ý chính cần nhớ
-- Qubit + chồng chập + vướng víu là nền tảng
-- Công nghệ còn sớm, nhưng mật mã hậu lượng tử cần chuẩn bị từ bây giờ
-- Cloud là cách rẻ nhất để thử nghiệm
 
 ## Checklist áp dụng
 - [ ] Theo dõi lộ trình mật mã hậu lượng tử cho hệ thống dùng RSA/ECC

@@ -8,11 +8,13 @@ part: P6 - Documentation & Soft Skills
 pages: 497-517
 tags: [solution-architecture, sad, architecture-views, information-application-data-integration-infrastructure-security-architecture, rfp, rfi, rfq]
 related: [ch02]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch18. Solution Architecture Document
 *Tài liệu kiến trúc giải pháp (SAD)* · trang 497–517 · Tài liệu & kỹ năng mềm
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ.
@@ -21,14 +23,21 @@ Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ
 `SAD`, `architecture views`, `information/application/data/integration/infrastructure/security architecture`, `RFP`, `RFI`, `RFQ`
 
 ## Cấu trúc chương
-- Purpose of the SAD
-- Views of the SAD
-- Structure of the SAD
-- IT procurement documentation
+- Purpose of the SAD — *Tổng hợp, chưa đối chiếu sách*
+- Views of the SAD — *Tổng hợp, chưa đối chiếu sách*
+- Structure of the SAD — *Tổng hợp, chưa đối chiếu sách*
+- IT procurement documentation — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- SAD phục vụ người đọc — viết theo view của từng stakeholder
+- Ghi lý do quyết định quan trọng hơn mô tả kết quả
+- RFI/RFP/RFQ khác nhau ở mức độ rõ ràng của yêu cầu
 
 ## Nội dung theo mục
 
 ### Purpose of the SAD
+*Tổng hợp, chưa đối chiếu sách*
+
 SAD (Solution Architecture Document) ghi lại kiến trúc để các bên cùng hiểu, ra quyết định và triển khai nhất quán; cũng là tài liệu tham chiếu cho vận hành và kiểm toán.
 
 - Ngôn ngữ chung giữa business và kỹ thuật
@@ -36,6 +45,8 @@ SAD (Solution Architecture Document) ghi lại kiến trúc để các bên cùn
 - Tài liệu sống, cập nhật theo thay đổi
 
 ### Views of the SAD
+*Tổng hợp, chưa đối chiếu sách*
+
 SAD trình bày nhiều góc nhìn (views) cho các đối tượng khác nhau: business, logic, process, deployment, data, security.
 
 - Mô hình 4+1 view (Kruchten)
@@ -43,6 +54,8 @@ SAD trình bày nhiều góc nhìn (views) cho các đối tượng khác nhau: 
 - Mỗi view trả lời câu hỏi của một nhóm stakeholder
 
 ### Structure of the SAD
+*Tổng hợp, chưa đối chiếu sách*
+
 Cấu trúc SAD điển hình: tổng quan giải pháp, bối cảnh kinh doanh, tổng quan khái niệm, kiến trúc giải pháp (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai, quản lý, phụ lục.
 
 - Business context: mục tiêu, phạm vi, yêu cầu, ràng buộc
@@ -51,16 +64,13 @@ Cấu trúc SAD điển hình: tổng quan giải pháp, bối cảnh kinh doanh
 - Phụ lục: NFR chi tiết, rủi ro, giả định, ADR
 
 ### IT procurement documentation
+*Tổng hợp, chưa đối chiếu sách*
+
 Tài liệu mua sắm IT: RFI (thu thập thông tin nhà cung cấp), RFP (đề xuất giải pháp chi tiết), RFQ (báo giá cho yêu cầu đã rõ). SA tham gia viết yêu cầu và đánh giá phản hồi.
 
 - RFI → RFP → RFQ theo mức độ rõ ràng tăng dần
 - Tiêu chí đánh giá có trọng số
 - SA kiểm tra tính khả thi kỹ thuật của đề xuất
-
-## Ý chính cần nhớ
-- SAD phục vụ người đọc — viết theo view của từng stakeholder
-- Ghi lý do quyết định quan trọng hơn mô tả kết quả
-- RFI/RFP/RFQ khác nhau ở mức độ rõ ràng của yêu cầu
 
 ## Checklist áp dụng
 - [ ] Tạo template SAD của đội theo cấu trúc trên

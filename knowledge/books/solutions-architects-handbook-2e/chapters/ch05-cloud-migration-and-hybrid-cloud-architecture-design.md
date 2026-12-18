@@ -8,11 +8,13 @@ part: P3 - Cloud & Patterns
 pages: 103-145
 tags: [solution-architecture, 7r, lift-and-shift, migration-plan, cutover, hybrid-cloud, multi-cloud]
 related: [ch01, ch17]
-status: structured   # toc-only → structured → reading → done
+status: structured   # tổng hợp theo mục lục, chưa đối chiếu sách
 ---
 
 # Ch5. Cloud Migration and Hybrid Cloud Architecture Design
 *Di chuyển lên cloud & kiến trúc hybrid* · trang 103–145 · Cloud & mẫu kiến trúc
+
+> **Tổng hợp theo mục lục**.
 
 ## Tóm tắt
 Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud.
@@ -21,17 +23,24 @@ Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, repla
 `7R`, `lift and shift`, `migration plan`, `cutover`, `hybrid cloud`, `multi-cloud`
 
 ## Cấu trúc chương
-- Benefits of cloud native architecture
-- Popular public cloud choices
-- Creating a cloud migration strategy
-- Steps for cloud migration
-- Creating hybrid cloud architecture
-- Taking a multi-cloud approach
-- Designing cloud native architecture
+- Benefits of cloud native architecture — *Tổng hợp, chưa đối chiếu sách*
+- Popular public cloud choices — *Tổng hợp, chưa đối chiếu sách*
+- Creating a cloud migration strategy — *Tổng hợp, chưa đối chiếu sách*
+- Steps for cloud migration — *Tổng hợp, chưa đối chiếu sách*
+- Creating hybrid cloud architecture — *Tổng hợp, chưa đối chiếu sách*
+- Taking a multi-cloud approach — *Tổng hợp, chưa đối chiếu sách*
+- Designing cloud native architecture — *Tổng hợp, chưa đối chiếu sách*
+
+## Ý chính cần nhớ
+- Không có chiến lược migration duy nhất — quyết định theo từng ứng dụng
+- Discovery và phân tích phụ thuộc quyết định thành công
+- Migration xong mới là bắt đầu tối ưu
 
 ## Nội dung theo mục
 
 ### Benefits of cloud native architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Kiến trúc cloud-native tận dụng tối đa đặc tính của cloud: co giãn, managed service, trả theo dùng, triển khai toàn cầu nhanh.
 
 - Giảm CAPEX, chuyển sang OPEX
@@ -39,6 +48,8 @@ Kiến trúc cloud-native tận dụng tối đa đặc tính của cloud: co gi
 - Tự động hóa và độ tin cậy cao hơn
 
 ### Popular public cloud choices
+*Tổng hợp, chưa đối chiếu sách*
+
 Các nhà cung cấp lớn có dịch vụ tương đương nhau ở lớp lõi (compute, storage, database, network) và khác nhau ở hệ sinh thái, giá và dịch vụ chuyên biệt.
 
 - AWS: danh mục rộng nhất
@@ -47,6 +58,8 @@ Các nhà cung cấp lớn có dịch vụ tương đương nhau ở lớp lõi 
 - Chọn theo kỹ năng đội, hợp đồng, dịch vụ cần thiết
 
 ### Creating a cloud migration strategy
+*Tổng hợp, chưa đối chiếu sách*
+
 Chiến lược migration theo họ 'R'. Lift & shift: rehost (đưa nguyên trạng), replatform (đổi một phần nền tảng, ví dụ sang managed DB), relocate (chuyển cả nền ảo hóa). Cloud-native: refactor (viết lại kiến trúc), repurchase (đổi sang SaaS). Ngoài ra retain (giữ lại) hoặc retire (bỏ đi).
 
 - Rehost: nhanh, ít rủi ro, lợi ích cloud thấp
@@ -55,6 +68,8 @@ Chiến lược migration theo họ 'R'. Lift & shift: rehost (đưa nguyên tr�
 - Retire: thường bỏ được 10–20% ứng dụng không còn dùng
 
 ### Steps for cloud migration
+*Tổng hợp, chưa đối chiếu sách*
+
 Quy trình migration: khám phá workload → phân tích → lập kế hoạch → thiết kế → chuyển dữ liệu và máy chủ → tích hợp, kiểm thử, cutover → vận hành → tối ưu.
 
 - Discovery: kiểm kê ứng dụng, phụ thuộc, hiệu năng
@@ -64,6 +79,8 @@ Quy trình migration: khám phá workload → phân tích → lập kế hoạch
 - Sau migration: right-size, chuyển sang managed service
 
 ### Creating hybrid cloud architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Hybrid cloud kết hợp on-premise và cloud, kết nối bằng VPN hoặc đường truyền riêng. Phù hợp khi có dữ liệu phải giữ tại chỗ, đầu tư hiện có, hoặc chuyển dần.
 
 - Kết nối: Site-to-Site VPN, Direct Connect / ExpressRoute
@@ -71,6 +88,8 @@ Hybrid cloud kết hợp on-premise và cloud, kết nối bằng VPN hoặc đ�
 - Cloud bursting cho tải đột biến
 
 ### Taking a multi-cloud approach
+*Tổng hợp, chưa đối chiếu sách*
+
 Multi-cloud dùng nhiều nhà cung cấp để tránh lock-in, đáp ứng quy định hoặc chọn dịch vụ tốt nhất mỗi bên. Đánh đổi là độ phức tạp vận hành và kỹ năng.
 
 - Cần lớp trừu tượng: Kubernetes, Terraform
@@ -78,16 +97,13 @@ Multi-cloud dùng nhiều nhà cung cấp để tránh lock-in, đáp ứng quy 
 - Bảo mật và giám sát phải thống nhất
 
 ### Designing cloud native architecture
+*Tổng hợp, chưa đối chiếu sách*
+
 Thiết kế cloud-native: microservices, container/serverless, managed data, event-driven, IaC, CI/CD và observability.
 
 - 12-factor app
 - Stateless compute, state trong dịch vụ managed
 - Thiết kế cho lỗi ở mức AZ/region
-
-## Ý chính cần nhớ
-- Không có chiến lược migration duy nhất — quyết định theo từng ứng dụng
-- Discovery và phân tích phụ thuộc quyết định thành công
-- Migration xong mới là bắt đầu tối ưu
 
 ## Checklist áp dụng
 - [ ] Phân loại danh mục ứng dụng theo 7R
