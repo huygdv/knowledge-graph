@@ -1,0 +1,2930 @@
+{
+  "book": {
+    "slug": "solutions-architects-handbook-2e",
+    "title": "Solutions Architect's Handbook",
+    "edition": "Second Edition",
+    "subtitle": "Kick-start your career as a solutions architect by learning architecture design principles and strategies",
+    "authors": [
+      "Saurabh Shrivastava",
+      "Neelanjali Srivastav"
+    ],
+    "foreword": [
+      "Rajesh Sheth (GM, Messaging and Streaming, AWS)",
+      "Rohan Karmarkar (Director, Solutions Architecture, AWS)"
+    ],
+    "publisher": "Packt (Expert Insight)",
+    "year": 2022,
+    "isbn": "9781801816618",
+    "pages": 539,
+    "audience": "Lập trình viên, system engineer, DevOps engineer, kiến trúc sư và trưởng nhóm muốn trở thành Solutions Architect",
+    "prereq": "Kinh nghiệm thiết kế kiến trúc phần mềm; hiểu cơ bản một public cloud (ví dụ AWS). Không phụ thuộc ngôn ngữ/framework cụ thể.",
+    "summary": "Sách đi từ định nghĩa và vai trò của Solution Architect, qua các thuộc tính và nguyên tắc thiết kế, cloud migration và design pattern, rồi đào sâu 5 trụ cột (hiệu năng, bảo mật, độ tin cậy, vận hành, chi phí). Phần sau mở rộng sang DevOps, data, ML, IoT, quantum, hiện đại hoá hệ thống cũ, tài liệu kiến trúc (SAD) và kỹ năng mềm.",
+    "statusLabels": {
+      "read": "đã đọc, chỉ giữ tóm lược ngắn của người đọc",
+      "partial": "mới đọc trang mở đầu; các mục chưa đối chiếu với sách",
+      "synth": "kiến thức chung viết theo mục lục, chưa đối chiếu với sách"
+    }
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Nền tảng & vai trò",
+      "en": "Foundations & Role",
+      "color": "#E8833A",
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Thuộc tính & nguyên tắc thiết kế",
+      "en": "Attributes & Principles",
+      "color": "#D4A72C",
+      "chapters": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Cloud & mẫu kiến trúc",
+      "en": "Cloud & Patterns",
+      "color": "#4C9F70",
+      "chapters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "5 trụ cột kiến trúc",
+      "en": "Architecture Pillars",
+      "color": "#3B82C4",
+      "chapters": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Thực thi & công nghệ mở rộng",
+      "en": "Delivery & Emerging Tech",
+      "color": "#8E6BC9",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Tài liệu & kỹ năng mềm",
+      "en": "Documentation & Soft Skills",
+      "color": "#C2577A",
+      "chapters": [
+        18,
+        19
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Meaning of Solution Architecture",
+      "vi": "Ý nghĩa của kiến trúc giải pháp",
+      "pages": [
+        1,
+        20
+      ],
+      "summary": "Kiến trúc là những quyết định khó đổi, nên phải bàn trước khi xây và ghi lại lý do.",
+      "keywords": [
+        "solution architecture",
+        "NFR",
+        "public/private/hybrid cloud",
+        "cloud-native"
+      ],
+      "sections": [
+        {
+          "title": "What is solution architecture?",
+          "sub": [],
+          "desc": "Tập hợp những quyết định khó đổi về sau của một hệ thống, kèm lý do chọn, nhìn cả từ phía kinh doanh, tiền bạc lẫn vận hành.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "The evolution of solution architecture",
+          "sub": [],
+          "desc": "Mỗi lần chia hệ thống nhỏ thêm một bậc, đội đổi từng phần nhanh hơn nhưng phải trả bằng độ phức tạp của mạng và vận hành.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Why is solution architecture important?",
+          "sub": [],
+          "desc": "Càng nhiều người cùng sửa một hệ thống thì cái giá của việc không thống nhất trước càng lớn.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "The benefits of solution architecture",
+          "sub": [],
+          "desc": "Lợi ích dễ thấy nhất là bớt phải làm lại, vì tiêu chí, rủi ro và tiền đã được bàn trước khi viết mã.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Solution architecture in the public cloud",
+          "sub": [],
+          "desc": "Thuê hạ tầng theo giờ làm việc thử nghiệm rẻ đi, nhưng dữ liệu và quyền truy cập vẫn là trách nhiệm của người thuê.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P1",
+      "file": "chapters/ch01-the-meaning-of-solution-architecture.md",
+      "status": "read",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Viết mỗi NFR thành một con số đo được, cùng lúc với danh sách tính năng",
+        "Thử phần rủi ro nhất bằng một PoC nhỏ, rồi chọn theo kết quả đo",
+        "Dữ liệu và quyền truy cập luôn là việc của mình, kể cả khi thuê SaaS",
+        "Quyết định lớn phải ghi lại lý do, gồm cả phương án bị loại"
+      ],
+      "apply": [
+        "Mỗi NFR có một con số và một cách đo",
+        "Quyết định lớn có một trang ghi bối cảnh, lựa chọn, lý do và cái giá phải trả",
+        "Biết rõ lớp nào do đội mình vá và sao lưu"
+      ],
+      "cloud": [],
+      "quiz": [
+        "Quyết định nào trong hệ thống của bạn sẽ đắt nhất nếu phải đổi sau một năm?",
+        "Chuyển từ IaaS sang PaaS thì đội bạn bớt được việc gì, việc gì vẫn còn nguyên?",
+        "Private cloud có bắt buộc nằm trong phòng máy của công ty không?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 2,
+      "title": "Solution Architects in an Organization",
+      "vi": "Solution Architect trong tổ chức",
+      "pages": [
+        21,
+        53
+      ],
+      "summary": "Kiến trúc sư giữ cho mong muốn kinh doanh và khả năng kỹ thuật khớp nhau, từ lúc có ý tưởng tới khi hệ thống đã chạy thật.",
+      "keywords": [
+        "enterprise/solution/technical/cloud architect",
+        "specialist architect",
+        "stakeholder",
+        "PoC",
+        "agile",
+        "scrum"
+      ],
+      "sections": [
+        {
+          "title": "Types of roles for a solution architect",
+          "sub": [],
+          "desc": "Chức danh chia theo bề rộng hoặc bề sâu, nhưng điều đáng làm rõ là mỗi người được quyết định đến đâu.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Understanding a solution architect's responsibilities",
+          "sub": [],
+          "desc": "Công việc chính là dịch hai chiều giữa người trả tiền và người viết mã, và giữ những thứ dễ vô chủ như NFR hay điểm nối.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Solution architects in an agile organization",
+          "sub": [],
+          "desc": "Làm agile vẫn cần kiến trúc, chỉ là quyết dần: chốt sớm điều khó đảo ngược và để ngỏ phần còn lại.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P1",
+      "file": "chapters/ch02-solution-architects-in-an-organization.md",
+      "status": "read",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Làm rõ ai được quyết định gì quan trọng hơn đặt chức danh",
+        "Chọn trước ràng buộc nào được phép co giãn, thường là phạm vi",
+        "Đội phát triển tự chọn việc cho sprint, không ai giao thay",
+        "Chốt sớm điều khó đảo ngược, hoãn phần còn lại tới khi biết thêm"
+      ],
+      "apply": [
+        "Có tên người chịu trách nhiệm cho từng NFR",
+        "Biết trước ràng buộc nào được nới khi trễ hạn",
+        "Tiêu chí \"xong\" của đội có cả hiệu năng và bảo mật"
+      ],
+      "cloud": [],
+      "quiz": [
+        "Ai quyết định đội làm bao nhiêu việc trong một sprint?",
+        "Trong dự án của bạn, ai có quyền chặn mà chưa được hỏi ý kiến?",
+        "Quyết định nào nên chốt ngay, quyết định nào nên để ngỏ?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 3,
+      "title": "Attributes of the Solution Architecture",
+      "vi": "Các thuộc tính của kiến trúc giải pháp",
+      "pages": [
+        53,
+        77
+      ],
+      "summary": "Thuộc tính chất lượng nào cũng tốn tiền và kéo theo thuộc tính khác, nên phải chọn mức đủ dùng cho từng hệ thống.",
+      "keywords": [
+        "scalability",
+        "elasticity",
+        "HA",
+        "fault tolerance",
+        "DR",
+        "portability",
+        "maintainability",
+        "security",
+        "cost"
+      ],
+      "sections": [
+        {
+          "title": "Scalability and elasticity",
+          "sub": [],
+          "desc": "Thêm máy đi được xa hơn đổi máy to, miễn là không máy nào giữ riêng trạng thái của khách, và lúc vắng phải biết co lại.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "High availability and resiliency",
+          "sub": [],
+          "desc": "Đặt bản sao ở những nơi khó hỏng cùng lúc, để hệ thống tự chuyển, rồi đo kết quả bằng tỉ lệ thời gian hoạt động.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Fault tolerance and redundancy",
+          "sub": [],
+          "desc": "Muốn người dùng không nhận ra sự cố thì phần còn sống phải đủ sức gánh toàn bộ tải, và phần dư đó phải trả tiền.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Disaster recovery and business continuity",
+          "sub": [],
+          "desc": "Quyết định trước mất cả vùng thì dựng lại ở đâu, trong bao lâu, chấp nhận mất bao nhiêu dữ liệu, rồi diễn tập cho tới khi tin được.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Extensibility and reusability",
+          "sub": [],
+          "desc": "Thêm tính năng mà không phải sửa chỗ đang chạy tốt, nhờ ranh giới rõ và API giữ lời hứa.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Usability and accessibility",
+          "sub": [],
+          "desc": "Giao diện tốt là người mới tự làm xong việc, kể cả người không dùng chuột hay không nhìn rõ màn hình.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Portability and interoperability",
+          "sub": [],
+          "desc": "Nói chuyện được với hệ thống khác gần như luôn cần, còn dời sang nền tảng khác thì chỉ nên trả tiền cho phần thật sự có thể phải dời.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Operational excellence and maintainability",
+          "sub": [],
+          "desc": "Thử hình dung người trực đêm: họ có biết hỏng ở đâu, lùi lại bằng cách nào và đọc hướng dẫn ở chỗ nào không.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Security and compliance",
+          "sub": [],
+          "desc": "Thiết kế mỗi lớp như thể lớp bên ngoài đã bị vượt qua, và coi tuân thủ là mức sàn chứ không phải đích.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Cost optimization and budget",
+          "sub": [],
+          "desc": "Mỗi tài nguyên cần có chủ, có lý do tồn tại và có ngày xem lại.",
+          "points": [],
+          "subs": [],
+          "src": "note",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P2",
+      "file": "chapters/ch03-attributes-of-the-solution-architecture.md",
+      "status": "read",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Thuộc tính nào cũng có giá, nâng cái này thường ép cái khác",
+        "Đưa phiên của khách ra khỏi máy ứng dụng trước khi nghĩ tới việc thêm máy",
+        "Chịu được mất một zone không có nghĩa là HA 100%",
+        "RTO và RPO chưa diễn tập thì mới chỉ là mong muốn",
+        "Tài nguyên không có chủ thì tắt"
+      ],
+      "apply": [
+        "Tắt thử một zone ở môi trường thử, ghi lại còn bao nhiêu năng lực",
+        "Mỗi hệ thống có RTO, RPO và ngày diễn tập gần nhất",
+        "Mọi tài nguyên có nhãn chủ và ngày xem lại"
+      ],
+      "cloud": [],
+      "quiz": [
+        "HA và fault tolerance khác nhau ở trải nghiệm nào của người dùng?",
+        "Vì sao phải đưa phiên ra ngoài trước khi thêm máy?",
+        "Hệ thống của bạn mất cả vùng thì ai làm gì trong giờ đầu tiên?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 4,
+      "title": "Principles of Solution Architecture Design",
+      "vi": "Nguyên tắc thiết kế kiến trúc",
+      "pages": [
+        77,
+        103
+      ],
+      "summary": "Bộ nguyên tắc thiết kế hành động được: scale theo dự đoán/phản ứng, resilience, tài nguyên thay thế được (immutable, canary), loose coupling, 'service not server', chọn đúng storage, data-driven, MVP, security & automation ở mọi nơi.",
+      "keywords": [
+        "predictive/reactive scaling",
+        "immutable infrastructure",
+        "canary",
+        "loose coupling",
+        "MVP",
+        "automation"
+      ],
+      "sections": [
+        {
+          "title": "Scaling workloads",
+          "sub": [
+            "Predictive scaling",
+            "Reactive scaling"
+          ],
+          "desc": "Có hai cách scale: predictive (dự đoán theo lịch/xu hướng, chuẩn bị trước) và reactive (phản ứng theo metric thực tế). Hệ thống tốt thường kết hợp cả hai.",
+          "points": [
+            "Predictive: sự kiện đã biết (Black Friday, đầu tháng), dựa trên dữ liệu lịch sử",
+            "Reactive: dựa trên CPU, độ dài hàng đợi, request/s",
+            "Reactive có độ trễ khởi động → cần headroom hoặc warm pool"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building a resilient architecture",
+          "sub": [],
+          "desc": "Kiến trúc bền bỉ giả định mọi thứ đều có thể hỏng: thiết kế để phát hiện, cô lập và tự hồi phục.",
+          "points": [
+            "Retry có backoff và jitter, timeout rõ ràng",
+            "Multi-AZ, health check, tự thay thế",
+            "Graceful degradation: tắt tính năng phụ, giữ tính năng chính",
+            "Chaos engineering để kiểm chứng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Design for performance",
+          "sub": [],
+          "desc": "Thiết kế cho hiệu năng ngay từ đầu: chọn đúng loại compute/storage/database, cache, đặt dữ liệu gần người dùng, và đo liên tục.",
+          "points": [
+            "Xác định mục tiêu latency/throughput trước khi tối ưu",
+            "Cache ở nhiều lớp: CDN, ứng dụng, database",
+            "Load test trước khi go-live"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Using replaceable resources",
+          "sub": [
+            "Immutable infrastructure",
+            "Canary testing"
+          ],
+          "desc": "Tài nguyên thay thế được: không sửa máy đang chạy mà thay bằng bản mới. Immutable infrastructure: mỗi thay đổi tạo image mới. Canary: đưa bản mới cho một phần nhỏ traffic trước.",
+          "points": [
+            "Tránh configuration drift giữa các máy",
+            "Rollback = quay lại image cũ",
+            "Canary + metric tự động để quyết định mở rộng hay hủy"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Think loose coupling",
+          "sub": [],
+          "desc": "Loose coupling: các thành phần tương tác qua interface ổn định và giao tiếp bất đồng bộ khi có thể, để một phần hỏng hoặc chậm không kéo cả hệ thống.",
+          "points": [
+            "Hàng đợi/message bus giữa các dịch vụ",
+            "Service discovery thay vì địa chỉ cứng",
+            "Mỗi dịch vụ sở hữu dữ liệu riêng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Think service not server",
+          "sub": [],
+          "desc": "'Service not server': ưu tiên dịch vụ managed (database, queue, serverless) thay vì tự dựng trên máy ảo, để giảm gánh vận hành và tập trung vào giá trị kinh doanh.",
+          "points": [
+            "Managed database thay vì tự cài trên VM",
+            "Serverless cho tải không đều",
+            "Đánh đổi: ít kiểm soát hơn, có nguy cơ lock-in"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Right storage for the right requirements",
+          "sub": [],
+          "desc": "Chọn storage theo đặc tính dữ liệu: cấu trúc, tần suất truy cập, độ trễ, độ bền, chi phí. Không có một kho phù hợp mọi nhu cầu (polyglot persistence).",
+          "points": [
+            "Giao dịch → relational; truy cập theo key → NoSQL; tìm kiếm → search engine",
+            "Dữ liệu ít truy cập → lớp lưu trữ rẻ (archive)",
+            "Xét cả vòng đời dữ liệu: tạo → nóng → lạnh → xóa"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Think data-driven design",
+          "sub": [],
+          "desc": "Data-driven design: quyết định kiến trúc và vận hành dựa trên số liệu (metric, log, hành vi người dùng), không dựa trên cảm tính.",
+          "points": [
+            "Thu thập telemetry từ đầu",
+            "Đo trước – tối ưu sau",
+            "A/B test cho quyết định sản phẩm"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Overcoming architectural constraints",
+          "sub": [],
+          "desc": "Ràng buộc (ngân sách, thời gian, công nghệ cũ, kỹ năng đội, pháp lý) là thực tế. SA tìm cách thiết kế trong ràng buộc, ưu tiên theo giá trị, và đàm phán phạm vi.",
+          "points": [
+            "Phân loại ràng buộc: cứng (pháp lý) vs mềm (sở thích)",
+            "Ưu tiên bằng MoSCoW",
+            "Ghi rõ rủi ro chấp nhận"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Minimum viable product approach",
+          "sub": [],
+          "desc": "MVP: bản nhỏ nhất đủ để kiểm chứng giả định với người dùng thật, rồi cải tiến theo phản hồi. Kiến trúc MVP phải đủ đơn giản nhưng không chặn đường mở rộng.",
+          "points": [
+            "Ưu tiên tính năng kiểm chứng giả định rủi ro nhất",
+            "Tránh over-engineering",
+            "Giữ 'cửa thoát' cho scale về sau"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Adding security everywhere",
+          "sub": [],
+          "desc": "Bảo mật ở mọi nơi: mỗi lớp, mỗi thành phần đều có kiểm soát riêng (defense in depth), không dựa vào một vòng ngoài duy nhất.",
+          "points": [
+            "Least privilege cho người và dịch vụ",
+            "Mã hóa mặc định",
+            "Quét bảo mật trong pipeline"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Applying automation everywhere",
+          "sub": [],
+          "desc": "Tự động hóa mọi nơi: build, test, deploy, hạ tầng, giám sát, phản ứng sự cố. Giảm lỗi người và tăng tốc độ thay đổi.",
+          "points": [
+            "Infrastructure as Code",
+            "CI/CD",
+            "Tự động scale và tự phục hồi",
+            "Alert dẫn tới runbook hoặc hành động tự động"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P2",
+      "file": "chapters/ch04-principles-of-solution-architecture-design.md",
+      "status": "partial",
+      "pages_read": "77",
+      "intro": "Mười hai nguyên tắc để biến yêu cầu chất lượng thành lựa chọn thiết kế cụ thể.",
+      "takeaways": [
+        "Thiết kế giả định lỗi sẽ xảy ra",
+        "Thay thế thay vì sửa (immutable)",
+        "Ưu tiên dịch vụ managed và tự động hóa để đội tập trung vào giá trị"
+      ],
+      "apply": [
+        "Rà kiến trúc hiện tại theo 12 nguyên tắc, chấm điểm từng nguyên tắc",
+        "Xác định 1 chỗ coupling chặt có thể tách bằng queue",
+        "Thiết lập canary release cho dịch vụ quan trọng nhất"
+      ],
+      "cloud": [
+        "Auto Scaling (predictive + dynamic)",
+        "SQS/SNS, EventBridge",
+        "CloudFormation/Terraform",
+        "CodeDeploy canary"
+      ],
+      "quiz": [
+        "Vì sao immutable infrastructure giúp rollback an toàn hơn?",
+        "Khi nào nên chọn predictive scaling?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 5,
+      "title": "Cloud Migration and Hybrid Cloud Architecture Design",
+      "vi": "Di chuyển lên cloud & kiến trúc hybrid",
+      "pages": [
+        103,
+        145
+      ],
+      "summary": "Lợi ích cloud-native, các chiến lược migration (họ 'R': rehost, replatform, relocate, refactor, repurchase, retain, retire), quy trình migration từng bước, và thiết kế hybrid / multi-cloud.",
+      "keywords": [
+        "7R",
+        "lift and shift",
+        "migration plan",
+        "cutover",
+        "hybrid cloud",
+        "multi-cloud"
+      ],
+      "sections": [
+        {
+          "title": "Benefits of cloud native architecture",
+          "sub": [],
+          "desc": "Kiến trúc cloud-native tận dụng tối đa đặc tính của cloud: co giãn, managed service, trả theo dùng, triển khai toàn cầu nhanh.",
+          "points": [
+            "Giảm CAPEX, chuyển sang OPEX",
+            "Tốc độ thử nghiệm và ra mắt nhanh",
+            "Tự động hóa và độ tin cậy cao hơn"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Popular public cloud choices",
+          "sub": [],
+          "desc": "Các nhà cung cấp lớn có dịch vụ tương đương nhau ở lớp lõi (compute, storage, database, network) và khác nhau ở hệ sinh thái, giá và dịch vụ chuyên biệt.",
+          "points": [
+            "AWS: danh mục rộng nhất",
+            "Azure: mạnh với doanh nghiệp dùng Microsoft",
+            "GCP: mạnh về data/analytics, Kubernetes",
+            "Chọn theo kỹ năng đội, hợp đồng, dịch vụ cần thiết"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Creating a cloud migration strategy",
+          "sub": [
+            "Lift & Shift: Rehost, Replatform, Relocate",
+            "Cloud native: Refactor, Repurchase",
+            "Retain or Retire"
+          ],
+          "desc": "Chiến lược migration theo họ 'R'. Lift & shift: rehost (đưa nguyên trạng), replatform (đổi một phần nền tảng, ví dụ sang managed DB), relocate (chuyển cả nền ảo hóa). Cloud-native: refactor (viết lại kiến trúc), repurchase (đổi sang SaaS). Ngoài ra retain (giữ lại) hoặc retire (bỏ đi).",
+          "points": [
+            "Rehost: nhanh, ít rủi ro, lợi ích cloud thấp",
+            "Replatform: cân bằng công sức/lợi ích",
+            "Refactor: lợi ích cao nhất, tốn công nhất",
+            "Retire: thường bỏ được 10–20% ứng dụng không còn dùng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Steps for cloud migration",
+          "sub": [
+            "Discovering your workload",
+            "Analyzing the information",
+            "Creating a migration plan",
+            "Designing the application",
+            "Performing migration (data, server)",
+            "Integration, validation, cutover (live cutover)",
+            "Operating the cloud application",
+            "Application optimization in the cloud"
+          ],
+          "desc": "Quy trình migration: khám phá workload → phân tích → lập kế hoạch → thiết kế → chuyển dữ liệu và máy chủ → tích hợp, kiểm thử, cutover → vận hành → tối ưu.",
+          "points": [
+            "Discovery: kiểm kê ứng dụng, phụ thuộc, hiệu năng",
+            "Gom ứng dụng thành 'wave' theo phụ thuộc",
+            "Data migration: offline (vận chuyển vật lý) hoặc online (đồng bộ liên tục)",
+            "Cutover có kế hoạch rollback",
+            "Sau migration: right-size, chuyển sang managed service"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Creating hybrid cloud architecture",
+          "sub": [],
+          "desc": "Hybrid cloud kết hợp on-premise và cloud, kết nối bằng VPN hoặc đường truyền riêng. Phù hợp khi có dữ liệu phải giữ tại chỗ, đầu tư hiện có, hoặc chuyển dần.",
+          "points": [
+            "Kết nối: Site-to-Site VPN, Direct Connect / ExpressRoute",
+            "Quản lý định danh thống nhất",
+            "Cloud bursting cho tải đột biến"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Taking a multi-cloud approach",
+          "sub": [],
+          "desc": "Multi-cloud dùng nhiều nhà cung cấp để tránh lock-in, đáp ứng quy định hoặc chọn dịch vụ tốt nhất mỗi bên. Đánh đổi là độ phức tạp vận hành và kỹ năng.",
+          "points": [
+            "Cần lớp trừu tượng: Kubernetes, Terraform",
+            "Chi phí truyền dữ liệu giữa cloud",
+            "Bảo mật và giám sát phải thống nhất"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Designing cloud native architecture",
+          "sub": [],
+          "desc": "Thiết kế cloud-native: microservices, container/serverless, managed data, event-driven, IaC, CI/CD và observability.",
+          "points": [
+            "12-factor app",
+            "Stateless compute, state trong dịch vụ managed",
+            "Thiết kế cho lỗi ở mức AZ/region"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P3",
+      "file": "chapters/ch05-cloud-migration-and-hybrid-cloud-architecture-design.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Không có chiến lược migration duy nhất — quyết định theo từng ứng dụng",
+        "Discovery và phân tích phụ thuộc quyết định thành công",
+        "Migration xong mới là bắt đầu tối ưu"
+      ],
+      "apply": [
+        "Phân loại danh mục ứng dụng theo 7R",
+        "Vẽ sơ đồ phụ thuộc trước khi chia wave",
+        "Lập kế hoạch cutover kèm tiêu chí rollback"
+      ],
+      "cloud": [
+        "AWS Migration Hub, Application Discovery Service",
+        "AWS Application Migration Service, DMS",
+        "Snowball (offline data)",
+        "Direct Connect, Outposts"
+      ],
+      "quiz": [
+        "Khác biệt rehost và replatform?",
+        "Khi nào nên 'retain' một ứng dụng?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 6,
+      "title": "Solution Architecture Design Patterns",
+      "vi": "Các mẫu thiết kế kiến trúc",
+      "pages": [
+        145,
+        199
+      ],
+      "summary": "Danh mục pattern có ví dụ: n-tier, multi-tenant SaaS, stateless/stateful, SOA (SOAP/REST), serverless, microservice, queue, event-driven, cache, circuit breaker, bulkhead, floating IP, container, HA database — và các anti-pattern cần tránh.",
+      "keywords": [
+        "n-tier",
+        "SaaS multi-tenant",
+        "SOA",
+        "microservices",
+        "event-driven",
+        "pub/sub",
+        "cache",
+        "circuit breaker",
+        "bulkhead",
+        "container",
+        "anti-patterns"
+      ],
+      "sections": [
+        {
+          "title": "Building an n-tier layered architecture",
+          "sub": [
+            "Web layer",
+            "Application layer",
+            "Database layer"
+          ],
+          "desc": "N-tier tách ứng dụng thành các tầng: web (trình bày), application (nghiệp vụ), database (dữ liệu). Mỗi tầng scale và bảo mật độc lập.",
+          "points": [
+            "Web tier ở public subnet sau load balancer",
+            "App và DB tier ở private subnet",
+            "Đơn giản, phổ biến, nhưng dễ thành monolith lớn"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Creating a multi-tenant SaaS-based architecture",
+          "sub": [],
+          "desc": "Multi-tenant SaaS phục vụ nhiều khách hàng trên cùng hạ tầng. Ba mô hình cách ly: silo (mỗi tenant riêng tài nguyên), pool (dùng chung), bridge (lai).",
+          "points": [
+            "Silo: cách ly cao, chi phí cao",
+            "Pool: hiệu quả chi phí, cần kiểm soát truy cập theo tenant ID chặt",
+            "Chống 'noisy neighbor' bằng throttling/quota",
+            "Đo chi phí theo tenant"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building stateless and stateful architecture designs",
+          "sub": [],
+          "desc": "Stateless: server không giữ trạng thái phiên, mọi request tự chứa thông tin → dễ scale-out. Stateful: giữ trạng thái trên server → khó scale và chịu lỗi.",
+          "points": [
+            "Đưa session ra cache (Redis) hoặc database",
+            "Dùng token (JWT) thay session phía server",
+            "Sticky session chỉ là giải pháp tạm"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Understanding service-oriented architecture",
+          "sub": [
+            "SOAP",
+            "RESTful",
+            "SOA-based e-commerce example"
+          ],
+          "desc": "SOA chia hệ thống thành các dịch vụ giao tiếp qua mạng bằng contract. SOAP dùng XML và WSDL, chặt chẽ; REST dùng HTTP và JSON, nhẹ và phổ biến.",
+          "points": [
+            "SOAP: hợp đồng chặt, WS-Security, phù hợp hệ thống doanh nghiệp cũ",
+            "REST: tài nguyên + động từ HTTP, stateless",
+            "Ví dụ e-commerce: dịch vụ catalog, giỏ hàng, thanh toán, đơn hàng tách riêng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building a serverless architecture",
+          "sub": [],
+          "desc": "Serverless: chạy code theo sự kiện, không quản lý máy chủ, trả theo lần chạy. Phù hợp tải không đều, xử lý sự kiện, API nhẹ.",
+          "points": [
+            "Function + API Gateway + managed DB",
+            "Lưu ý cold start, giới hạn thời gian chạy",
+            "Chi phí rẻ ở tải thấp, có thể đắt ở tải cao liên tục"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Creating a microservice architecture",
+          "sub": [
+            "Real-time voting app reference"
+          ],
+          "desc": "Microservices: dịch vụ nhỏ, độc lập triển khai, mỗi dịch vụ sở hữu dữ liệu và một năng lực nghiệp vụ. Tăng tốc đội lớn nhưng tăng độ phức tạp phân tán.",
+          "points": [
+            "Ranh giới theo bounded context (DDD)",
+            "Database per service",
+            "Cần observability, service discovery, API gateway",
+            "Ví dụ: ứng dụng bình chọn thời gian thực tách thu phiếu, đếm, hiển thị"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building a queue-based architecture",
+          "sub": [
+            "Queuing chain pattern",
+            "Job observer pattern"
+          ],
+          "desc": "Kiến trúc dựa trên hàng đợi tách bên gửi và bên xử lý, làm phẳng đỉnh tải. Queuing chain: các bước xử lý nối nhau qua hàng đợi. Job observer: theo dõi độ dài hàng đợi để scale worker.",
+          "points": [
+            "Bảo đảm xử lý idempotent (message có thể đến hơn một lần)",
+            "Dead-letter queue cho message lỗi",
+            "Scale worker theo độ dài hàng đợi"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Creating an event-driven architecture",
+          "sub": [
+            "Publisher/subscriber",
+            "Event stream"
+          ],
+          "desc": "Event-driven: thành phần phát sự kiện, thành phần khác phản ứng. Pub/sub: một sự kiện tới nhiều subscriber. Event stream: luồng sự kiện có thứ tự, lưu lại, đọc lại được.",
+          "points": [
+            "Pub/sub: SNS, EventBridge",
+            "Event stream: Kafka, Kinesis",
+            "Eventual consistency là đánh đổi",
+            "Event sourcing: trạng thái = chuỗi sự kiện"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building a cache-based architecture",
+          "sub": [
+            "Cache distribution (3-tier)",
+            "Rename distribution",
+            "Cache proxy",
+            "Rewrite proxy",
+            "App caching",
+            "Memcached vs Redis"
+          ],
+          "desc": "Cache giảm độ trễ và tải cho backend. Có các mẫu: phân phối cache theo tầng (CDN cho tĩnh, cache ứng dụng cho động), rename distribution (đổi tên file khi cập nhật để vượt cache), cache proxy, rewrite proxy, app caching.",
+          "points": [
+            "Rename distribution: đổi tên/phiên bản file tĩnh thay vì chờ cache hết hạn",
+            "Cache proxy: tầng cache đứng trước web server",
+            "Rewrite proxy: viết lại URL để trỏ tới nội dung cache",
+            "Memcached: đơn giản, đa luồng, chỉ key–value; Redis: nhiều cấu trúc dữ liệu, persistence, replication"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Circuit breaker pattern",
+          "sub": [],
+          "desc": "Circuit breaker ngăn gọi liên tục vào dịch vụ đang lỗi: sau ngưỡng lỗi thì 'ngắt', trả lỗi nhanh, thử lại sau một khoảng.",
+          "points": [
+            "Ba trạng thái: closed → open → half-open",
+            "Kết hợp timeout, fallback",
+            "Tránh lỗi dây chuyền"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Bulkheads pattern",
+          "sub": [],
+          "desc": "Bulkhead chia tài nguyên thành các khoang riêng (pool kết nối, thread, instance) để sự cố một phần không làm cạn tài nguyên toàn hệ thống.",
+          "points": [
+            "Pool riêng cho từng dependency",
+            "Cell-based architecture là bulkhead ở mức hạ tầng",
+            "Giới hạn blast radius"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Floating IP pattern",
+          "sub": [],
+          "desc": "Floating IP: địa chỉ IP có thể chuyển nhanh sang máy dự phòng khi máy chính lỗi, giữ nguyên địa chỉ phía client.",
+          "points": [
+            "Ví dụ: Elastic IP chuyển sang instance khác",
+            "Phù hợp active-passive",
+            "Load balancer + DNS thường thay thế mẫu này trên cloud"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Deploying an application with a container",
+          "sub": [
+            "Benefits",
+            "Deployment",
+            "Container-based architecture"
+          ],
+          "desc": "Container đóng gói ứng dụng cùng phụ thuộc, chạy nhất quán ở mọi môi trường. Orchestrator (Kubernetes, ECS) lo lập lịch, scale, tự phục hồi.",
+          "points": [
+            "Lợi ích: nhẹ, khởi động nhanh, mật độ cao, portable",
+            "Image bất biến, quản lý trong registry",
+            "Cần quản lý mạng, secret, logging cho container"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Database handling in application architecture",
+          "sub": [
+            "High-availability database pattern"
+          ],
+          "desc": "Database là điểm khó scale và dễ thành SPOF. Mẫu HA database: primary + standby đồng bộ ở AZ khác, read replica cho đọc, failover tự động.",
+          "points": [
+            "Tách đọc/ghi",
+            "Connection pooling",
+            "Backup tự động + point-in-time recovery"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Avoiding anti-patterns in solution architecture",
+          "sub": [],
+          "desc": "Anti-pattern phổ biến: một điểm lỗi đơn, scale thủ công, coupling chặt, phụ thuộc cấu hình thủ công, bảo mật chỉ ở vòng ngoài, thiếu giám sát.",
+          "points": [
+            "'Big ball of mud' / distributed monolith",
+            "Chia sẻ database giữa các microservice",
+            "Retry không giới hạn gây retry storm"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P3",
+      "file": "chapters/ch06-solution-architecture-design-patterns.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Không có pattern tốt nhất, chỉ có pattern phù hợp ngữ cảnh",
+        "Hàng đợi và sự kiện là công cụ chính để loose coupling",
+        "Circuit breaker + bulkhead + timeout là bộ ba chống lỗi dây chuyền"
+      ],
+      "apply": [
+        "Rà hệ thống tìm anti-pattern: shared DB, SPOF, retry vô hạn",
+        "Chọn 1 luồng đồng bộ có thể chuyển sang queue",
+        "Chuẩn hóa chiến lược cache và invalidation"
+      ],
+      "cloud": [
+        "ALB/NLB, ECS/EKS, Lambda, API Gateway",
+        "SQS, SNS, EventBridge, Kinesis/MSK",
+        "ElastiCache (Redis/Memcached), CloudFront",
+        "RDS Multi-AZ, Aurora"
+      ],
+      "quiz": [
+        "Vì sao các microservice không nên dùng chung database?",
+        "Ba trạng thái của circuit breaker là gì?",
+        "Khi nào chọn Redis thay vì Memcached?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 7,
+      "title": "Performance Considerations",
+      "vi": "Hiệu năng",
+      "pages": [
+        199,
+        229
+      ],
+      "summary": "Ba thước đo cốt lõi: latency, throughput, concurrency (+ caching). Lựa chọn công nghệ tối ưu theo từng tầng: compute, storage, database, network; và giám sát hiệu năng.",
+      "keywords": [
+        "latency",
+        "throughput",
+        "concurrency",
+        "caching",
+        "serverless",
+        "block/file/object storage",
+        "OLTP/OLAP",
+        "DNS routing",
+        "load balancer",
+        "auto-scaling"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for architecture performance",
+          "sub": [
+            "Reducing latency",
+            "Improving throughput",
+            "Handling concurrency",
+            "Applying caching"
+          ],
+          "desc": "Hiệu năng đo bằng latency (thời gian một request), throughput (số request/đơn vị thời gian) và concurrency (số request đồng thời). Caching cắt ngắn đường đi của dữ liệu.",
+          "points": [
+            "Đo theo percentile (p95, p99), không chỉ trung bình",
+            "Giảm latency: đặt gần người dùng, giảm số lần gọi mạng, xử lý bất đồng bộ",
+            "Tăng throughput: song song hóa, batch, scale-out",
+            "Concurrency: connection pool, non-blocking I/O, khóa tối thiểu",
+            "Cache: TTL, invalidation, cache-aside / write-through"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Technology selection for performance optimization",
+          "sub": [
+            "Compute: server instance, containers, serverless",
+            "Storage: block/SAN, file/NAS, object",
+            "Database: OLTP, NoSQL, OLAP, search",
+            "Network: DNS routing, load balancer, auto-scaling"
+          ],
+          "desc": "Chọn công nghệ theo từng lớp. Compute: VM (kiểm soát cao), container (mật độ, portable), serverless (theo sự kiện). Storage: block (đĩa gắn máy, độ trễ thấp), file (chia sẻ qua NFS/SMB), object (dung lượng lớn, rẻ, qua HTTP). Database: OLTP, NoSQL, OLAP, search. Network: DNS routing, load balancer, auto-scaling.",
+          "points": [
+            "Chọn loại instance theo đặc tính: compute/memory/storage-optimized, GPU",
+            "Block cho database, file cho chia sẻ, object cho media/backup/data lake",
+            "OLTP: giao dịch nhỏ, nhất quán; OLAP: truy vấn phân tích lớn, columnar",
+            "NoSQL: key-value, document, wide-column, graph",
+            "DNS routing: theo latency, địa lý, trọng số, failover"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Managing performance monitoring",
+          "sub": [],
+          "desc": "Giám sát hiệu năng liên tục: metric hạ tầng, APM cho ứng dụng, giám sát trải nghiệm người dùng thật (RUM) và synthetic test.",
+          "points": [
+            "Đặt SLO và alert theo SLO",
+            "Distributed tracing để tìm nút cổ chai",
+            "Load test định kỳ, nhất là trước sự kiện lớn"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch07-performance-considerations.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Đo trước, tối ưu sau, theo percentile",
+        "Mỗi lớp (compute, storage, DB, network) có lựa chọn tối ưu riêng",
+        "Cache là đòn bẩy lớn nhất nhưng kèm bài toán invalidation"
+      ],
+      "apply": [
+        "Xác định p95/p99 latency hiện tại cho 5 API quan trọng nhất",
+        "Bật tracing đầu-cuối",
+        "Rà lựa chọn storage/DB so với mẫu truy cập thực tế"
+      ],
+      "cloud": [
+        "EC2 instance families, ECS/Fargate, Lambda",
+        "EBS, EFS/FSx, S3",
+        "RDS/Aurora, DynamoDB, Redshift, OpenSearch",
+        "Route 53, ELB, CloudWatch, X-Ray"
+      ],
+      "quiz": [
+        "Vì sao trung bình latency có thể đánh lừa?",
+        "Block, file và object storage khác nhau ra sao?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 8,
+      "title": "Security Considerations",
+      "vi": "Bảo mật",
+      "pages": [
+        229,
+        269
+      ],
+      "summary": "Nguyên tắc bảo mật kiến trúc (kiểm soát xác thực/phân quyền, bảo mật mọi tầng, giảm blast radius, giám sát & audit, tự động hoá, bảo vệ dữ liệu, ứng phó sự cố), IAM & SSO, web security, hardening hạ tầng, bảo vệ dữ liệu, compliance và mô hình shared responsibility trên cloud.",
+      "keywords": [
+        "IAM",
+        "SSO",
+        "SAML",
+        "OAuth/OIDC",
+        "JWT",
+        "OWASP",
+        "IDS/IPS",
+        "encryption at rest/in transit",
+        "compliance",
+        "shared responsibility"
+      ],
+      "sections": [
+        {
+          "title": "Designing principles for architectural security",
+          "sub": [
+            "AuthN/AuthZ control",
+            "Security everywhere",
+            "Reducing blast radius",
+            "Monitoring & auditing",
+            "Automating everything",
+            "Protecting data",
+            "Responding to incidents"
+          ],
+          "desc": "Nguyên tắc bảo mật kiến trúc: kiểm soát xác thực/phân quyền chặt, bảo mật ở mọi lớp, giảm blast radius, giám sát và audit mọi thứ, tự động hóa kiểm soát, bảo vệ dữ liệu, và chuẩn bị ứng phó sự cố.",
+          "points": [
+            "Least privilege, phân tách nhiệm vụ",
+            "Tách tài khoản/môi trường để giới hạn blast radius",
+            "Log tập trung, không thể sửa",
+            "Policy as code, kiểm tra tự động",
+            "Playbook ứng phó sự cố được diễn tập"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Selecting technology for architectural security",
+          "sub": [
+            "User identity & access management (Kerberos, AD, SAML, OAuth/OIDC, JWT)",
+            "Handling web security",
+            "Securing app & infrastructure (hardening, secure code, firewall, IDS/IPS)",
+            "Data security (classification, encryption at rest/in transit)"
+          ],
+          "desc": "Chọn công nghệ bảo mật theo lớp. Định danh: IAM, SSO, federation (Kerberos, Active Directory, SAML, OAuth 2.0/OpenID Connect, JWT). Web: chống lỗ hổng OWASP Top 10, WAF. Ứng dụng & hạ tầng: hardening, secure coding, firewall, IDS/IPS. Dữ liệu: phân loại, mã hóa khi lưu và khi truyền.",
+          "points": [
+            "SAML: SSO doanh nghiệp dựa trên XML; OIDC: định danh trên nền OAuth 2.0 cho web/mobile",
+            "OAuth 2.0 là ủy quyền, không phải xác thực",
+            "JWT: token tự chứa, cần ký và kiểm tra hạn",
+            "Chống XSS, SQL injection, CSRF; WAF + rate limit chống DDoS",
+            "IDS phát hiện, IPS chặn",
+            "Mã hóa: TLS khi truyền, KMS quản lý khóa khi lưu"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Security and compliance certifications",
+          "sub": [],
+          "desc": "Chứng nhận và tuân thủ: tổ chức phải đáp ứng chuẩn theo ngành và vùng — PCI DSS (thẻ thanh toán), HIPAA (y tế Mỹ), GDPR (dữ liệu cá nhân EU), SOC 2, ISO 27001.",
+          "points": [
+            "Xác định chuẩn áp dụng từ giai đoạn yêu cầu",
+            "Cloud provider có chứng nhận cho hạ tầng, khách hàng vẫn chịu trách nhiệm phần mình",
+            "Tự động thu thập bằng chứng tuân thủ"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "The cloud's shared security responsibility model",
+          "sub": [],
+          "desc": "Mô hình trách nhiệm chung: nhà cung cấp cloud bảo mật 'của' cloud (hạ tầng vật lý, ảo hóa); khách hàng bảo mật 'trong' cloud (dữ liệu, IAM, cấu hình, ứng dụng). Ranh giới dịch chuyển theo IaaS/PaaS/SaaS.",
+          "points": [
+            "IaaS: khách hàng lo cả hệ điều hành và vá lỗi",
+            "Managed service: provider lo nhiều hơn",
+            "Phần lớn sự cố cloud do cấu hình sai phía khách hàng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch08-security-considerations.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Defense in depth: không dựa vào một lớp bảo vệ",
+        "Định danh là vành đai mới trên cloud",
+        "Trách nhiệm chung — cấu hình sai là rủi ro số một"
+      ],
+      "apply": [
+        "Rà quyền IAM theo least privilege, xóa khóa truy cập lâu năm",
+        "Bật mã hóa mặc định cho storage và database",
+        "Bật audit log tập trung + cảnh báo hành vi bất thường"
+      ],
+      "cloud": [
+        "IAM, IAM Identity Center, Cognito",
+        "WAF, Shield, Security Groups/NACL",
+        "KMS, Secrets Manager, Macie",
+        "CloudTrail, GuardDuty, Security Hub, Config"
+      ],
+      "quiz": [
+        "OAuth 2.0 và OpenID Connect khác nhau thế nào?",
+        "Trong IaaS, ai chịu trách nhiệm vá hệ điều hành?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 9,
+      "title": "Architectural Reliability Considerations",
+      "vi": "Độ tin cậy",
+      "pages": [
+        269,
+        291
+      ],
+      "summary": "Thiết kế hệ thống tự phục hồi, phân tán, có giám sát capacity và kiểm thử khôi phục; xác định RTO/RPO, sao chép dữ liệu và 4 mức chiến lược DR từ backup-restore đến multi-site.",
+      "keywords": [
+        "self-healing",
+        "RTO",
+        "RPO",
+        "replication",
+        "backup & restore",
+        "pilot light",
+        "warm standby",
+        "multi-site"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for architectural reliability",
+          "sub": [
+            "Self-healing",
+            "Automation",
+            "Distributed system",
+            "Monitoring & adding capacity",
+            "Recovery validation"
+          ],
+          "desc": "Nguyên tắc độ tin cậy: hệ thống tự phục hồi, tự động hóa, phân tán để không có SPOF, giám sát và bổ sung năng lực theo nhu cầu, và kiểm chứng khả năng khôi phục định kỳ.",
+          "points": [
+            "Self-healing: health check + tự thay thế",
+            "Tự động scale thay vì đoán capacity",
+            "Test khôi phục bằng game day / chaos"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Technology selection for architectural reliability",
+          "sub": [
+            "Planning RTO & RPO",
+            "Replicating data (sync vs async, methods)",
+            "Planning DR: Backup & restore → Pilot light → Warm standby → Multi-site",
+            "DR best practices"
+          ],
+          "desc": "Lựa chọn kỹ thuật cho độ tin cậy xoay quanh RTO/RPO, sao chép dữ liệu và chiến lược DR. Bốn mức DR theo chi phí và tốc độ tăng dần: backup & restore → pilot light → warm standby → multi-site (active-active).",
+          "points": [
+            "Sync replication: không mất dữ liệu, tăng latency; async: nhanh, có thể mất dữ liệu gần nhất",
+            "Backup & restore: rẻ nhất, RTO tính bằng giờ",
+            "Pilot light: lõi dữ liệu chạy sẵn, compute bật khi cần",
+            "Warm standby: bản thu nhỏ chạy sẵn, scale lên khi chuyển",
+            "Multi-site: chạy song song, RTO gần 0, đắt nhất",
+            "Best practice: tự động failover, diễn tập định kỳ, backup ở vùng/tài khoản khác"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Improving reliability with the cloud",
+          "sub": [],
+          "desc": "Cloud giúp độ tin cậy rẻ hơn: nhiều AZ/region sẵn có, dịch vụ managed có HA tích hợp, hạ tầng tạo lại bằng code trong vài phút.",
+          "points": [
+            "Tái tạo môi trường bằng IaC",
+            "Dùng dịch vụ có SLA cao",
+            "Phân tán toàn cầu khi cần"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch09-architectural-reliability-considerations.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Chọn mức DR theo giá trị kinh doanh, không chọn mức cao nhất cho mọi hệ thống",
+        "RTO/RPO quyết định kiến trúc DR",
+        "Kế hoạch DR chưa diễn tập coi như chưa có"
+      ],
+      "apply": [
+        "Gán RTO/RPO cho từng hệ thống, map vào 1 trong 4 mức DR",
+        "Lên lịch diễn tập khôi phục mỗi quý",
+        "Kiểm tra backup có restore được thật"
+      ],
+      "cloud": [
+        "AWS Backup, Elastic Disaster Recovery",
+        "S3 Cross-Region Replication, Aurora Global Database",
+        "Route 53 health check failover",
+        "Fault Injection Service"
+      ],
+      "quiz": [
+        "Pilot light và warm standby khác nhau thế nào?",
+        "Khi nào chấp nhận replication bất đồng bộ?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 10,
+      "title": "Operational Excellence Considerations",
+      "vi": "Vận hành xuất sắc",
+      "pages": [
+        291,
+        319
+      ],
+      "summary": "Vận hành tốt nhờ tự động hoá, thay đổi nhỏ và đảo ngược được, dự đoán sự cố, học từ lỗi và runbook cập nhật; công cụ quản lý tài sản/cấu hình, giám sát, xử lý cảnh báo, RCA và audit.",
+      "keywords": [
+        "runbook",
+        "IT asset management",
+        "configuration management",
+        "monitoring",
+        "incident response",
+        "RCA",
+        "IT operations analytics"
+      ],
+      "sections": [
+        {
+          "title": "Designing principles for operational excellence",
+          "sub": [
+            "Automating manual tasks",
+            "Incremental & reversible changes",
+            "Predicting failures",
+            "Learning from mistakes",
+            "Keeping the runbook updated"
+          ],
+          "desc": "Nguyên tắc vận hành xuất sắc: tự động hóa việc thủ công, thay đổi nhỏ và đảo ngược được, dự đoán lỗi và chuẩn bị phản ứng, học từ sai lầm, giữ runbook luôn cập nhật.",
+          "points": [
+            "Operations as code",
+            "Thay đổi nhỏ, thường xuyên → rủi ro thấp",
+            "Post-mortem không đổ lỗi (blameless)",
+            "Runbook cho thao tác thường; playbook cho điều tra sự cố"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Selecting technologies for operational excellence",
+          "sub": [
+            "Planning: IT asset mgmt, configuration mgmt",
+            "Functioning: system health monitoring, alerts & incident response",
+            "Improving: ITOA, root cause analysis, auditing & reporting"
+          ],
+          "desc": "Công nghệ hỗ trợ theo ba giai đoạn. Lập kế hoạch: quản lý tài sản IT, quản lý cấu hình. Vận hành: giám sát sức khỏe hệ thống, cảnh báo và ứng phó sự cố. Cải tiến: phân tích vận hành IT (ITOA), phân tích nguyên nhân gốc (RCA), audit và báo cáo.",
+          "points": [
+            "CMDB / kiểm kê tài nguyên tự động",
+            "Ba trụ observability: metrics, logs, traces",
+            "Alert có mức độ, có owner, dẫn tới runbook",
+            "RCA: 5 Whys, fishbone",
+            "Theo dõi MTTD, MTTR"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Achieving operational excellence in the public cloud",
+          "sub": [],
+          "desc": "Trên public cloud, vận hành dựa vào dịch vụ managed, IaC và công cụ giám sát tích hợp; tập trung vào cấu hình đúng và tự động hóa phản ứng.",
+          "points": [
+            "Gắn tag để vận hành theo nhóm tài nguyên",
+            "Tự động vá lỗi và cập nhật",
+            "Dashboard và báo cáo vận hành định kỳ"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch10-operational-excellence-considerations.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Vận hành tốt = thay đổi nhỏ + quan sát tốt + học từ sự cố",
+        "Mỗi alert phải hành động được",
+        "Đo MTTR để biết vận hành có tiến bộ"
+      ],
+      "apply": [
+        "Viết runbook cho 5 sự cố thường gặp nhất",
+        "Tổ chức post-mortem blameless cho sự cố gần nhất",
+        "Rà alert: xóa alert không ai xử lý"
+      ],
+      "cloud": [
+        "CloudWatch, X-Ray",
+        "Systems Manager (runbook, patch)",
+        "AWS Config",
+        "Incident Manager"
+      ],
+      "quiz": [
+        "MTTD và MTTR là gì?",
+        "Runbook khác playbook ở đâu?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 11,
+      "title": "Cost Considerations",
+      "vi": "Chi phí",
+      "pages": [
+        319,
+        341
+      ],
+      "summary": "Tối ưu chi phí mà không hy sinh tốc độ kinh doanh: TCO, ngân sách & dự báo, service catalog, theo dõi chi tiêu; giảm độ phức tạp, tăng hiệu suất IT, chuẩn hoá & governance (cost tagging) và cost optimization trên cloud.",
+      "keywords": [
+        "TCO",
+        "budget & forecast",
+        "service catalog",
+        "cost tagging",
+        "governance",
+        "FinOps"
+      ],
+      "sections": [
+        {
+          "title": "Design principles for cost optimization",
+          "sub": [
+            "Total cost of ownership",
+            "Budget & forecast",
+            "Demand & service catalogs",
+            "Tracking expenditure",
+            "Continuous cost optimization"
+          ],
+          "desc": "Nguyên tắc tối ưu chi phí: tính tổng chi phí sở hữu (TCO), lập ngân sách và dự báo, quản lý nhu cầu qua danh mục dịch vụ, theo dõi chi tiêu, và tối ưu liên tục.",
+          "points": [
+            "TCO gồm cả chi phí ẩn: nhân sự vận hành, license, điện, nâng cấp",
+            "Dự báo theo xu hướng sử dụng",
+            "Service catalog: các cấu hình chuẩn đã duyệt",
+            "Showback/chargeback theo đội"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Techniques for cost optimization",
+          "sub": [
+            "Reducing architectural complexity",
+            "Increasing IT efficiency",
+            "Standardization & governance (resource cost tagging)",
+            "Monitoring cost usage & report"
+          ],
+          "desc": "Kỹ thuật tối ưu: giảm độ phức tạp kiến trúc, tăng hiệu suất sử dụng IT, chuẩn hóa và governance (gắn tag chi phí), giám sát và báo cáo chi phí.",
+          "points": [
+            "Right-sizing theo số liệu sử dụng thật",
+            "Tắt môi trường dev/test ngoài giờ",
+            "Bắt buộc tag (dự án, môi trường, owner)",
+            "Cảnh báo vượt ngân sách"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Cost optimization in the public cloud",
+          "sub": [],
+          "desc": "Trên public cloud: chọn mô hình giá phù hợp (on-demand, cam kết dài hạn, spot), dùng serverless/managed, chọn lớp lưu trữ theo tần suất truy cập, và áp dụng FinOps.",
+          "points": [
+            "Reserved/Savings Plans cho tải ổn định (giảm đáng kể so với on-demand)",
+            "Spot cho tải chịu gián đoạn",
+            "Lifecycle policy chuyển dữ liệu sang lớp rẻ",
+            "Chú ý chi phí truyền dữ liệu ra ngoài"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P4",
+      "file": "chapters/ch11-cost-considerations.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Chi phí là quyết định kiến trúc, không chỉ việc của tài chính",
+        "Không đo được thì không tối ưu được — tag là nền tảng",
+        "Tối ưu chi phí là liên tục"
+      ],
+      "apply": [
+        "Bật chính sách tag bắt buộc",
+        "Rà 10 tài nguyên tốn nhất, right-size",
+        "Đặt budget alert cho từng dự án"
+      ],
+      "cloud": [
+        "Cost Explorer, Budgets, Cost & Usage Report",
+        "Compute Optimizer, Trusted Advisor",
+        "Savings Plans, Spot",
+        "S3 Intelligent-Tiering"
+      ],
+      "quiz": [
+        "TCO gồm những thành phần nào ngoài giá hạ tầng?",
+        "Khi nào dùng spot instance?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 12,
+      "title": "DevOps and Solution Architecture Framework",
+      "vi": "DevOps & khung kiến trúc",
+      "pages": [
+        341,
+        375
+      ],
+      "summary": "DevOps và DevSecOps trong vòng đời phát triển: CI/CD, IaC, quản lý cấu hình, các chiến lược triển khai (in-place, rolling, blue-green, red-black, immutable), kiểm thử liên tục, A/B testing và công cụ pipeline.",
+      "keywords": [
+        "CI/CD",
+        "IaC",
+        "DevSecOps",
+        "blue-green",
+        "rolling",
+        "immutable deployment",
+        "A/B testing",
+        "pipeline"
+      ],
+      "sections": [
+        {
+          "title": "Introducing DevOps",
+          "sub": [
+            "Benefits",
+            "Components: CI/CD, continuous monitoring, IaC, configuration management"
+          ],
+          "desc": "DevOps là văn hóa và thực hành gắn phát triển với vận hành để giao giá trị nhanh, ổn định. Thành phần: CI/CD, giám sát và cải tiến liên tục, Infrastructure as Code, quản lý cấu hình.",
+          "points": [
+            "Lợi ích: ra bản nhanh, ít lỗi, hồi phục nhanh",
+            "Chỉ số DORA: tần suất deploy, lead time, tỷ lệ thay đổi lỗi, thời gian khôi phục",
+            "IaC: Terraform, CloudFormation; cấu hình: Ansible, Chef, Puppet"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Introducing DevSecOps",
+          "sub": [],
+          "desc": "DevSecOps đưa bảo mật vào toàn bộ vòng đời (shift left) thay vì kiểm tra ở cuối.",
+          "points": [
+            "Bảo mật là trách nhiệm chung",
+            "Tự động hóa kiểm tra bảo mật",
+            "Phản hồi sớm cho developer"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Combining DevSecOps and CI/CD",
+          "sub": [],
+          "desc": "Kết hợp DevSecOps với CI/CD: mỗi bước pipeline có cổng bảo mật tự động.",
+          "points": [
+            "SAST (quét mã nguồn), SCA (quét thư viện)",
+            "Quét image container, quét IaC",
+            "DAST trên môi trường staging",
+            "Quản lý secret, không để trong mã"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Implementing a CD strategy",
+          "sub": [
+            "In-place",
+            "Rolling",
+            "Blue-green",
+            "Red-black",
+            "Immutable"
+          ],
+          "desc": "Chiến lược triển khai liên tục: in-place (cập nhật trên máy hiện có), rolling (lần lượt từng nhóm), blue-green (hai môi trường, chuyển traffic), red-black (như blue-green nhưng chuyển toàn bộ ngay và tắt bản cũ), immutable (tạo hạ tầng mới hoàn toàn).",
+          "points": [
+            "In-place: rẻ, có downtime/rủi ro",
+            "Rolling: không downtime, chạy song song hai phiên bản",
+            "Blue-green: rollback tức thì, tốn gấp đôi tài nguyên tạm thời",
+            "Immutable: an toàn nhất, chậm hơn"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Continuous testing in the CI/CD pipeline",
+          "sub": [
+            "A/B testing"
+          ],
+          "desc": "Kiểm thử liên tục trong pipeline: unit, integration, performance, security, và A/B testing để so sánh phiên bản với người dùng thật.",
+          "points": [
+            "Kim tự tháp test: nhiều unit, ít end-to-end",
+            "Fail fast: test nhanh chạy trước",
+            "A/B test cần metric thành công rõ ràng"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Using DevOps tools for CI/CD",
+          "sub": [
+            "Code editor",
+            "Source code management",
+            "CI server",
+            "Code deployment",
+            "Code pipeline"
+          ],
+          "desc": "Bộ công cụ CI/CD: code editor/IDE, quản lý mã nguồn (Git), CI server, công cụ deploy, và pipeline điều phối toàn bộ.",
+          "points": [
+            "Git + chiến lược nhánh (trunk-based, GitFlow)",
+            "CI: Jenkins, GitHub Actions, GitLab CI",
+            "Deploy: CodeDeploy, Argo CD, Spinnaker"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Implementing DevOps best practices",
+          "sub": [],
+          "desc": "Thực hành tốt: tự động hóa mọi thứ, version mọi thứ (mã, hạ tầng, cấu hình), thay đổi nhỏ thường xuyên, giám sát sau deploy, rollback tự động.",
+          "points": [
+            "Feature flag để tách deploy và release",
+            "Artifact build một lần, promote qua các môi trường",
+            "Pipeline cũng là code"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building DevOps and DevSecOps in the cloud",
+          "sub": [],
+          "desc": "Trên cloud, DevOps/DevSecOps dùng dịch vụ CI/CD managed, IaC native và quét bảo mật tích hợp.",
+          "points": [
+            "Môi trường tạm theo nhánh",
+            "Quyền pipeline theo least privilege",
+            "Giám sát pipeline như một hệ thống production"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch12-devops-and-solution-architecture-framework.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "DevOps đo bằng chỉ số DORA",
+        "Bảo mật dịch sang trái vào pipeline",
+        "Chiến lược deploy quyết định rủi ro và tốc độ rollback"
+      ],
+      "apply": [
+        "Đo 4 chỉ số DORA hiện tại của đội",
+        "Thêm SAST + SCA vào pipeline",
+        "Chuyển 1 dịch vụ sang blue-green hoặc canary"
+      ],
+      "cloud": [
+        "CodePipeline, CodeBuild, CodeDeploy",
+        "CloudFormation, CDK",
+        "ECR image scanning, Inspector",
+        "AppConfig (feature flag)"
+      ],
+      "quiz": [
+        "Blue-green khác rolling deployment?",
+        "Vì sao nên build artifact một lần?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 13,
+      "title": "Data Engineering for Solution Architecture",
+      "vi": "Kỹ thuật dữ liệu",
+      "pages": [
+        375,
+        415
+      ],
+      "summary": "Thiết kế pipeline big data theo các bước ingest → store → process → visualize, lựa chọn kho dữ liệu phù hợp, và các kiến trúc data lake, lakehouse, data mesh, streaming.",
+      "keywords": [
+        "big data pipeline",
+        "ingestion",
+        "NoSQL",
+        "object storage",
+        "data lake",
+        "lakehouse",
+        "data mesh",
+        "streaming"
+      ],
+      "sections": [
+        {
+          "title": "What is big data architecture?",
+          "sub": [],
+          "desc": "Big data đặc trưng bởi khối lượng, tốc độ, đa dạng (và độ tin cậy, giá trị). Kiến trúc big data tách lưu trữ và xử lý để mở rộng độc lập.",
+          "points": [
+            "5V: volume, velocity, variety, veracity, value",
+            "Batch vs streaming",
+            "Schema-on-read thay vì schema-on-write"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Designing big data processing pipelines",
+          "sub": [],
+          "desc": "Pipeline dữ liệu gồm các giai đoạn: thu nhận → lưu trữ → xử lý/phân tích → trực quan hóa. Mỗi giai đoạn chọn công nghệ riêng và nối với nhau bằng storage trung gian.",
+          "points": [
+            "Tách lưu trữ và compute",
+            "Mỗi giai đoạn có thể mở rộng riêng",
+            "Theo dõi lineage và chất lượng dữ liệu"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Data ingestion",
+          "sub": [
+            "Technology choices",
+            "Ingesting data to the cloud"
+          ],
+          "desc": "Thu nhận dữ liệu từ database, file, log, thiết bị, ứng dụng SaaS; theo lô hoặc theo luồng; đưa vào cloud qua dịch vụ chuyển dữ liệu.",
+          "points": [
+            "Batch: ETL/ELT định kỳ",
+            "Streaming: Kafka, Kinesis",
+            "CDC (change data capture) từ database",
+            "Chuyển khối lớn: thiết bị vận chuyển vật lý"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Storing data",
+          "sub": [
+            "Structured, NoSQL, search, unstructured, object, blockchain, streaming data stores"
+          ],
+          "desc": "Lưu trữ theo loại dữ liệu: có cấu trúc (relational, warehouse), NoSQL, search, phi cấu trúc, object storage, blockchain (sổ cái bất biến), streaming store.",
+          "points": [
+            "Object storage là nền của data lake",
+            "Định dạng columnar (Parquet, ORC) cho phân tích",
+            "Phân vùng dữ liệu theo thời gian/khóa"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Processing data and performing analytics",
+          "sub": [],
+          "desc": "Xử lý và phân tích: batch (Spark, Hadoop), truy vấn tương tác (SQL trên data lake), streaming (Flink, Spark Streaming), và ML.",
+          "points": [
+            "Serverless query cho phân tích ad-hoc",
+            "Data warehouse cho BI",
+            "Xử lý streaming cho thời gian thực"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Visualizing data",
+          "sub": [],
+          "desc": "Trực quan hóa biến dữ liệu thành insight qua dashboard và báo cáo BI.",
+          "points": [
+            "Công cụ: QuickSight, Power BI, Tableau, Superset",
+            "Chọn biểu đồ theo câu hỏi kinh doanh",
+            "Kiểm soát quyền truy cập dữ liệu ở lớp BI"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Designing big data architectures",
+          "sub": [
+            "Data lake",
+            "Lakehouse",
+            "Data mesh",
+            "Streaming data architecture"
+          ],
+          "desc": "Kiến trúc dữ liệu phổ biến. Data lake: lưu mọi dữ liệu thô giá rẻ. Lakehouse: lake + tính năng warehouse (ACID, schema). Data mesh: phân quyền sở hữu dữ liệu theo domain, dữ liệu như sản phẩm. Streaming: xử lý dữ liệu liên tục thời gian thực.",
+          "points": [
+            "Data lake dễ thành 'data swamp' nếu thiếu catalog/governance",
+            "Lakehouse: Delta Lake, Apache Iceberg, Hudi",
+            "Data mesh: domain ownership, data as a product, self-serve platform, federated governance",
+            "Streaming: Kappa/Lambda architecture"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Big data architecture best practices",
+          "sub": [],
+          "desc": "Thực hành tốt: quản trị dữ liệu và catalog, bảo mật và phân quyền mịn, chất lượng dữ liệu, tối ưu chi phí lưu trữ, tự động hóa pipeline.",
+          "points": [
+            "Data catalog + lineage",
+            "Phân loại dữ liệu nhạy cảm",
+            "Lifecycle policy cho dữ liệu cũ"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch13-data-engineering-for-solution-architecture.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Pipeline = ingest → store → process → visualize",
+        "Tách storage và compute là nguyên tắc nền",
+        "Data mesh là thay đổi tổ chức, không chỉ công nghệ"
+      ],
+      "apply": [
+        "Vẽ pipeline dữ liệu hiện tại theo 4 giai đoạn",
+        "Xác định owner cho từng tập dữ liệu",
+        "Lập data catalog tối thiểu"
+      ],
+      "cloud": [
+        "Kinesis, MSK, DMS, Glue",
+        "S3, Lake Formation, Redshift",
+        "Athena, EMR",
+        "QuickSight"
+      ],
+      "quiz": [
+        "Data lake khác lakehouse ở đâu?",
+        "Bốn nguyên tắc của data mesh?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 14,
+      "title": "Machine Learning Architecture",
+      "vi": "Kiến trúc Machine Learning",
+      "pages": [
+        415,
+        437
+      ],
+      "summary": "Khái niệm ML, đánh giá mô hình (overfitting/underfitting), học có/không giám sát; vòng đời xây dựng ML (prepare → build → train → deploy), kiến trúc tham chiếu trên cloud, MLOps và deep learning.",
+      "keywords": [
+        "supervised/unsupervised",
+        "overfitting",
+        "ML lifecycle",
+        "reference architecture",
+        "MLOps",
+        "deep learning"
+      ],
+      "sections": [
+        {
+          "title": "What is machine learning?",
+          "sub": [],
+          "desc": "Machine learning cho máy học mẫu từ dữ liệu để dự đoán hoặc ra quyết định, thay vì lập trình quy tắc tường minh.",
+          "points": [
+            "Ứng dụng: gợi ý, phát hiện gian lận, dự báo, xử lý ảnh/văn bản",
+            "Chất lượng dữ liệu quyết định chất lượng mô hình"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Working with data science and ML",
+          "sub": [
+            "Overfitting vs underfitting",
+            "Supervised & unsupervised algorithms"
+          ],
+          "desc": "Làm việc với data science: đánh giá mô hình và chọn thuật toán. Overfitting: học thuộc dữ liệu train, kém trên dữ liệu mới. Underfitting: mô hình quá đơn giản. Học có giám sát dùng dữ liệu có nhãn; không giám sát tìm cấu trúc trong dữ liệu không nhãn.",
+          "points": [
+            "Chia train/validation/test",
+            "Chống overfit: regularization, thêm dữ liệu, cross-validation",
+            "Có giám sát: hồi quy, phân loại; không giám sát: phân cụm, giảm chiều",
+            "Metric: accuracy, precision/recall, F1, RMSE"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Machine learning in the cloud",
+          "sub": [],
+          "desc": "ML trên cloud có ba tầng: hạ tầng (GPU/framework), nền tảng ML managed, và dịch vụ AI dựng sẵn qua API.",
+          "points": [
+            "Dịch vụ AI dựng sẵn cho bài toán phổ biến",
+            "Nền tảng managed cho mô hình tùy biến",
+            "Trả theo dùng cho huấn luyện tốn GPU"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building machine learning architecture",
+          "sub": [
+            "Prepare & label",
+            "Select & build",
+            "Train & tune",
+            "Deploy & manage"
+          ],
+          "desc": "Vòng đời ML: chuẩn bị và gán nhãn dữ liệu → chọn và xây dựng mô hình → huấn luyện và tinh chỉnh → triển khai và quản lý.",
+          "points": [
+            "Feature engineering",
+            "Hyperparameter tuning",
+            "Triển khai: real-time endpoint hoặc batch inference",
+            "Giám sát drift sau triển khai"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Machine learning reference architecture",
+          "sub": [],
+          "desc": "Kiến trúc tham chiếu ML kết nối data lake, feature store, huấn luyện, model registry, inference và giám sát.",
+          "points": [
+            "Feature store dùng chung train/serve",
+            "Model registry quản lý phiên bản",
+            "Pipeline tự động huấn luyện lại"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Machine learning operations",
+          "sub": [
+            "MLOps principles",
+            "MLOps best practices"
+          ],
+          "desc": "MLOps áp dụng DevOps cho ML: tự động hóa, version dữ liệu–mã–mô hình, tái lập được, giám sát mô hình trong production.",
+          "points": [
+            "CI/CD cho mô hình",
+            "Theo dõi thí nghiệm",
+            "Giám sát data drift và concept drift",
+            "Quản trị: giải thích được, chống thiên lệch"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Deep learning",
+          "sub": [],
+          "desc": "Deep learning dùng mạng nơ-ron nhiều lớp, mạnh với dữ liệu phi cấu trúc (ảnh, giọng nói, văn bản), cần nhiều dữ liệu và GPU.",
+          "points": [
+            "CNN cho ảnh, RNN/Transformer cho chuỗi/văn bản",
+            "Transfer learning giảm nhu cầu dữ liệu",
+            "Chi phí huấn luyện và suy luận cần tính trong kiến trúc"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch14-machine-learning-architecture.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "ML là bài toán dữ liệu trước, thuật toán sau",
+        "Mô hình xuống cấp theo thời gian — cần giám sát drift",
+        "MLOps là điều kiện để ML chạy bền trong production"
+      ],
+      "apply": [
+        "Chọn 1 bài toán có dữ liệu sẵn để thử dịch vụ AI dựng sẵn",
+        "Thiết lập model registry và quy trình version",
+        "Định nghĩa metric giám sát mô hình sau triển khai"
+      ],
+      "cloud": [
+        "SageMaker (Studio, Pipelines, Feature Store, Model Monitor)",
+        "Rekognition, Comprehend, Textract, Bedrock",
+        "EC2 GPU instances"
+      ],
+      "quiz": [
+        "Dấu hiệu nhận biết overfitting?",
+        "Data drift khác concept drift thế nào?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 15,
+      "title": "The Internet of Things Architecture",
+      "vi": "Kiến trúc IoT",
+      "pages": [
+        437,
+        457
+      ],
+      "summary": "Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển/vi xử lý), kết nối & điều khiển, phân tích dữ liệu IoT, IoT trên cloud, IoT công nghiệp với connected factory và digital twin.",
+      "keywords": [
+        "IoT device management",
+        "MQTT",
+        "edge",
+        "IIoT",
+        "connected factory",
+        "digital twin"
+      ],
+      "sections": [
+        {
+          "title": "What is the Internet of Things?",
+          "sub": [],
+          "desc": "IoT là mạng lưới thiết bị có cảm biến, kết nối internet để thu thập dữ liệu và điều khiển từ xa.",
+          "points": [
+            "Ứng dụng: nhà thông minh, nhà máy, nông nghiệp, y tế, logistics",
+            "Đặc thù: số lượng thiết bị lớn, mạng không ổn định, tài nguyên hạn chế"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Components of IoT architecture",
+          "sub": [
+            "Managing IoT devices (microcontroller, microprocessor)",
+            "Connecting & controlling devices",
+            "Analytics on IoT data"
+          ],
+          "desc": "Thành phần kiến trúc IoT: quản lý thiết bị (vi điều khiển chạy firmware nhẹ, vi xử lý chạy hệ điều hành đầy đủ), kết nối và điều khiển thiết bị, phân tích dữ liệu IoT.",
+          "points": [
+            "Provisioning, cập nhật firmware OTA, giám sát trạng thái",
+            "Giao thức nhẹ: MQTT, CoAP",
+            "Xác thực thiết bị bằng chứng chỉ X.509",
+            "Device shadow/twin lưu trạng thái mong muốn và thực tế",
+            "Edge computing xử lý gần nguồn dữ liệu"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "IoT in the cloud",
+          "sub": [],
+          "desc": "IoT trên cloud: dịch vụ managed cho kết nối thiết bị, rule engine định tuyến dữ liệu, analytics và edge runtime.",
+          "points": [
+            "Rule engine đẩy dữ liệu vào storage/analytics",
+            "Time-series database cho dữ liệu cảm biến",
+            "Bảo mật và quản lý ở quy mô hàng triệu thiết bị"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Building an industrial IoT solution",
+          "sub": [
+            "Connected Factory architecture",
+            "Implementing a digital twin"
+          ],
+          "desc": "IoT công nghiệp (IIoT): kết nối máy móc nhà máy để giám sát, bảo trì dự đoán và tối ưu sản xuất. Digital twin là mô hình số phản ánh trạng thái tài sản vật lý theo thời gian thực.",
+          "points": [
+            "Connected factory: thu thập từ PLC/SCADA qua gateway",
+            "Bảo trì dự đoán bằng ML",
+            "Digital twin dùng để mô phỏng, tối ưu, giám sát"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch15-the-internet-of-things-architecture.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "IoT = thiết bị + kết nối + dữ liệu + hành động",
+        "Bảo mật và quản lý thiết bị ở quy mô là thách thức chính",
+        "Edge giảm độ trễ và chi phí truyền dữ liệu"
+      ],
+      "apply": [
+        "Xác định thiết bị nào cần xử lý tại edge",
+        "Thiết kế cơ chế cập nhật firmware an toàn",
+        "Chọn time-series DB cho dữ liệu cảm biến"
+      ],
+      "cloud": [
+        "AWS IoT Core, Device Management, Greengrass",
+        "IoT SiteWise, IoT TwinMaker",
+        "Timestream"
+      ],
+      "quiz": [
+        "Vì sao MQTT phù hợp với IoT?",
+        "Digital twin dùng để làm gì?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 16,
+      "title": "Quantum Computing",
+      "vi": "Điện toán lượng tử",
+      "pages": [
+        457,
+        473
+      ],
+      "summary": "Giới thiệu đơn giản về qubit, chồng chập, vướng víu, cổng và mạch lượng tử, các loại máy tính lượng tử, ứng dụng thực tế và dịch vụ quantum trên cloud.",
+      "keywords": [
+        "qubit",
+        "superposition",
+        "entanglement",
+        "quantum gates",
+        "quantum circuits"
+      ],
+      "sections": [
+        {
+          "title": "Building blocks of quantum computers",
+          "sub": [
+            "Qubits",
+            "Superposition",
+            "Entanglement"
+          ],
+          "desc": "Khối xây dựng của máy tính lượng tử: qubit có thể ở trạng thái chồng chập (superposition) của 0 và 1; nhiều qubit có thể vướng víu (entanglement), trạng thái liên kết với nhau.",
+          "points": [
+            "Bit cổ điển: 0 hoặc 1; qubit: chồng chập α|0⟩ + β|1⟩ với biên độ phức; bình phương độ lớn của biên độ mới là xác suất khi đo",
+            "Đo qubit làm sụp trạng thái về 0 hoặc 1",
+            "Entanglement cho phép tương quan mà bit cổ điển không có"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Working mechanism of quantum computers",
+          "sub": [
+            "Quantum gates (Pauli, Hadamard, others)",
+            "Quantum circuits"
+          ],
+          "desc": "Máy tính lượng tử tính toán bằng cổng lượng tử tác động lên qubit, ghép thành mạch lượng tử. Cổng Pauli (X, Y, Z) lật/xoay trạng thái; cổng Hadamard tạo chồng chập.",
+          "points": [
+            "Pauli-X tương tự cổng NOT",
+            "Hadamard đưa |0⟩ về chồng chập đều",
+            "CNOT tạo vướng víu giữa hai qubit",
+            "Mạch = chuỗi cổng + phép đo"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Types of quantum computers",
+          "sub": [],
+          "desc": "Các loại máy tính lượng tử theo công nghệ qubit: siêu dẫn, bẫy ion, quang tử, nguyên tử trung hòa; ngoài ra có quantum annealing cho bài toán tối ưu.",
+          "points": [
+            "Mỗi công nghệ đánh đổi tốc độ, độ ổn định, khả năng mở rộng",
+            "Hiện ở giai đoạn NISQ: nhiều nhiễu, ít qubit"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Quantum computing in real life",
+          "sub": [],
+          "desc": "Ứng dụng tiềm năng: mô phỏng phân tử (dược, vật liệu), tối ưu hóa (logistics, tài chính), mật mã học, ML lượng tử.",
+          "points": [
+            "Thuật toán Shor đe dọa RSA → cần mật mã hậu lượng tử",
+            "Phần lớn ứng dụng còn ở giai đoạn nghiên cứu"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Quantum computing in the cloud",
+          "sub": [],
+          "desc": "Cloud cho phép truy cập máy lượng tử và trình mô phỏng mà không cần sở hữu phần cứng.",
+          "points": [
+            "Thử nghiệm trên simulator trước",
+            "SDK: Qiskit, Cirq, Braket SDK",
+            "Mô hình lai cổ điển–lượng tử"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch16-quantum-computing.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Qubit + chồng chập + vướng víu là nền tảng",
+        "Công nghệ còn sớm, nhưng mật mã hậu lượng tử cần chuẩn bị từ bây giờ",
+        "Cloud là cách rẻ nhất để thử nghiệm"
+      ],
+      "apply": [
+        "Theo dõi lộ trình mật mã hậu lượng tử cho hệ thống dùng RSA/ECC",
+        "Chạy thử một mạch Bell trên simulator"
+      ],
+      "cloud": [
+        "Amazon Braket",
+        "Azure Quantum",
+        "IBM Quantum"
+      ],
+      "quiz": [
+        "Cổng Hadamard làm gì?",
+        "Vì sao máy tính lượng tử ảnh hưởng tới RSA?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 17,
+      "title": "Rearchitecting Legacy Systems",
+      "vi": "Tái kiến trúc hệ thống cũ",
+      "pages": [
+        473,
+        497
+      ],
+      "summary": "Thách thức của hệ thống legacy và động lực hiện đại hoá; đánh giá ứng dụng, chọn cách tiếp cận (encapsulate/rehost/replatform, refactor/rearchitect, redesign/replace), chiến lược lên cloud và di chuyển mainframe, tách ứng dụng dùng chung code.",
+      "keywords": [
+        "legacy modernization",
+        "encapsulation",
+        "rearchitecting",
+        "mainframe migration",
+        "decoupling",
+        "message queue"
+      ],
+      "sections": [
+        {
+          "title": "Challenges of legacy systems",
+          "sub": [
+            "Keeping up with user demand",
+            "Higher maintenance cost",
+            "Skills & documentation shortage",
+            "Security vulnerabilities",
+            "Incompatibility"
+          ],
+          "desc": "Thách thức của hệ thống cũ: khó đáp ứng nhu cầu người dùng mới, chi phí bảo trì cao, thiếu người có kỹ năng và tài liệu, lỗ hổng bảo mật, khó tích hợp với hệ thống khác.",
+          "points": [
+            "Công nghệ hết hỗ trợ → không có bản vá",
+            "Kiến thức nằm trong đầu vài người",
+            "Thay đổi nhỏ cũng tốn kém và rủi ro"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Benefits of system modernization",
+          "sub": [],
+          "desc": "Lợi ích hiện đại hóa: tốc độ phát triển nhanh hơn, chi phí vận hành thấp hơn, bảo mật tốt hơn, dễ tích hợp, mở đường cho dữ liệu và ML.",
+          "points": [
+            "Giảm chi phí license và phần cứng",
+            "Trải nghiệm người dùng tốt hơn",
+            "Dễ tuyển người"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Defining a strategy for system modernization",
+          "sub": [
+            "Assessment of a legacy application",
+            "Defining the modernization approach"
+          ],
+          "desc": "Chiến lược hiện đại hóa bắt đầu bằng đánh giá ứng dụng (giá trị kinh doanh, sức khỏe kỹ thuật, chi phí, rủi ro) rồi chọn cách tiếp cận phù hợp cho từng ứng dụng.",
+          "points": [
+            "Ma trận giá trị kinh doanh × chất lượng kỹ thuật",
+            "Ưu tiên ứng dụng giá trị cao, kỹ thuật kém",
+            "Đặt tiêu chí thành công đo được"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Legacy system modernization techniques",
+          "sub": [
+            "Encapsulation, rehosting, replatforming",
+            "Refactoring & rearchitecting",
+            "Redesigning & replacing"
+          ],
+          "desc": "Kỹ thuật hiện đại hóa theo mức độ can thiệp tăng dần: encapsulation (bọc bằng API), rehosting, replatforming; refactoring, rearchitecting; redesigning, replacing (viết lại hoặc mua mới).",
+          "points": [
+            "Encapsulation: nhanh, mở dữ liệu cho hệ thống mới, không sửa lõi",
+            "Strangler fig: thay dần từng phần sau một façade",
+            "Replace bằng SaaS khi chức năng không tạo lợi thế cạnh tranh"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Cloud migration strategy for legacy systems",
+          "sub": [
+            "Documentation & support"
+          ],
+          "desc": "Chiến lược đưa hệ thống cũ lên cloud kết hợp các 'R' với hiện đại hóa; tài liệu hóa và hỗ trợ là phần không thể thiếu.",
+          "points": [
+            "Tài liệu hóa trước khi di chuyển",
+            "Đào tạo đội vận hành",
+            "Kế hoạch hỗ trợ song song giai đoạn chuyển"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Mainframe migration with the public cloud",
+          "sub": [
+            "Standalone apps",
+            "Shared code apps: decouple via standalone API, shared library, message queues"
+          ],
+          "desc": "Di chuyển mainframe lên cloud: ứng dụng độc lập có thể chuyển nguyên khối; ứng dụng dùng chung mã cần tách ra trước bằng API độc lập, thư viện dùng chung, hoặc hàng đợi message.",
+          "points": [
+            "Chuyển COBOL/batch: emulation, chuyển đổi mã tự động, hoặc viết lại",
+            "Tách bằng API: hệ thống mới gọi qua interface",
+            "Tách bằng message queue: giao tiếp bất đồng bộ, giảm phụ thuộc"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P5",
+      "file": "chapters/ch17-rearchitecting-legacy-systems.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Đánh giá từng ứng dụng, không áp một chiến lược cho tất cả",
+        "Strangler fig giảm rủi ro so với 'big bang rewrite'",
+        "Tách phụ thuộc là bước đầu khi rời mainframe"
+      ],
+      "apply": [
+        "Chấm điểm danh mục ứng dụng theo giá trị × kỹ thuật",
+        "Chọn 1 hệ thống cũ để bọc API (encapsulation)",
+        "Tài liệu hóa kiến thức đang nằm trong đầu người"
+      ],
+      "cloud": [
+        "AWS Mainframe Modernization",
+        "API Gateway (façade)",
+        "Amazon MQ, SQS"
+      ],
+      "quiz": [
+        "Strangler fig pattern hoạt động thế nào?",
+        "Khi nào nên replace thay vì refactor?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 18,
+      "title": "Solution Architecture Document",
+      "vi": "Tài liệu kiến trúc giải pháp (SAD)",
+      "pages": [
+        497,
+        517
+      ],
+      "summary": "Mục đích, các góc nhìn (views) và cấu trúc chuẩn của SAD — từ tổng quan, bối cảnh kinh doanh đến các lớp kiến trúc (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai và quản lý; cùng tài liệu mua sắm IT như RFP/RFI/RFQ.",
+      "keywords": [
+        "SAD",
+        "architecture views",
+        "information/application/data/integration/infrastructure/security architecture",
+        "RFP",
+        "RFI",
+        "RFQ"
+      ],
+      "sections": [
+        {
+          "title": "Purpose of the SAD",
+          "sub": [],
+          "desc": "SAD (Solution Architecture Document) ghi lại kiến trúc để các bên cùng hiểu, ra quyết định và triển khai nhất quán; cũng là tài liệu tham chiếu cho vận hành và kiểm toán.",
+          "points": [
+            "Ngôn ngữ chung giữa business và kỹ thuật",
+            "Ghi lại quyết định và lý do",
+            "Tài liệu sống, cập nhật theo thay đổi"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Views of the SAD",
+          "sub": [],
+          "desc": "SAD trình bày nhiều góc nhìn (views) cho các đối tượng khác nhau: business, logic, process, deployment, data, security.",
+          "points": [
+            "Mô hình 4+1 view (Kruchten)",
+            "C4 model: context, container, component, code",
+            "Mỗi view trả lời câu hỏi của một nhóm stakeholder"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Structure of the SAD",
+          "sub": [
+            "Solution overview",
+            "Business context",
+            "Conceptual solution overview",
+            "Solution architecture: information, application, data, integration, infrastructure, security",
+            "Solution implementation",
+            "Solution management",
+            "Appendix"
+          ],
+          "desc": "Cấu trúc SAD điển hình: tổng quan giải pháp, bối cảnh kinh doanh, tổng quan khái niệm, kiến trúc giải pháp (thông tin, ứng dụng, dữ liệu, tích hợp, hạ tầng, bảo mật), triển khai, quản lý, phụ lục.",
+          "points": [
+            "Business context: mục tiêu, phạm vi, yêu cầu, ràng buộc",
+            "Integration architecture: giao diện, giao thức, luồng dữ liệu",
+            "Solution management: vận hành, giám sát, hỗ trợ",
+            "Phụ lục: NFR chi tiết, rủi ro, giả định, ADR"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "IT procurement documentation",
+          "sub": [],
+          "desc": "Tài liệu mua sắm IT: RFI (thu thập thông tin nhà cung cấp), RFP (đề xuất giải pháp chi tiết), RFQ (báo giá cho yêu cầu đã rõ). SA tham gia viết yêu cầu và đánh giá phản hồi.",
+          "points": [
+            "RFI → RFP → RFQ theo mức độ rõ ràng tăng dần",
+            "Tiêu chí đánh giá có trọng số",
+            "SA kiểm tra tính khả thi kỹ thuật của đề xuất"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P6",
+      "file": "chapters/ch18-solution-architecture-document.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "SAD phục vụ người đọc — viết theo view của từng stakeholder",
+        "Ghi lý do quyết định quan trọng hơn mô tả kết quả",
+        "RFI/RFP/RFQ khác nhau ở mức độ rõ ràng của yêu cầu"
+      ],
+      "apply": [
+        "Tạo template SAD của đội theo cấu trúc trên",
+        "Dùng C4 model cho sơ đồ",
+        "Gắn ADR vào phụ lục SAD"
+      ],
+      "cloud": [],
+      "quiz": [
+        "RFP khác RFQ ở đâu?",
+        "Vì sao SAD cần nhiều view?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    },
+    {
+      "n": 19,
+      "title": "Learning Soft Skills to Become a Better Solution Architect",
+      "vi": "Kỹ năng mềm của Solution Architect",
+      "pages": [
+        517,
+        535
+      ],
+      "summary": "Kỹ năng pre-sales, trình bày với C-level, ownership, OKR, tư duy lớn, linh hoạt, design thinking, giữ tay nghề code, học liên tục, mentoring và trở thành người dẫn dắt tư tưởng công nghệ.",
+      "keywords": [
+        "pre-sales",
+        "C-level communication",
+        "ownership",
+        "OKR",
+        "design thinking",
+        "mentoring",
+        "thought leadership"
+      ],
+      "sections": [
+        {
+          "title": "Acquiring pre-sales skills",
+          "sub": [],
+          "desc": "Kỹ năng pre-sales: hiểu vấn đề khách hàng, đề xuất giải pháp, demo và PoC, trả lời câu hỏi kỹ thuật, kết nối giá trị kỹ thuật với giá trị kinh doanh.",
+          "points": [
+            "Lắng nghe trước, đề xuất sau",
+            "Demo theo kịch bản của khách hàng",
+            "Trung thực về giới hạn giải pháp"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Presenting to C-level executives",
+          "sub": [],
+          "desc": "Trình bày với C-level: ngắn gọn, đi thẳng vào tác động kinh doanh (doanh thu, chi phí, rủi ro, thời gian), số liệu rõ, phương án và khuyến nghị.",
+          "points": [
+            "Bắt đầu bằng kết luận (BLUF)",
+            "Một slide một thông điệp",
+            "Chuẩn bị câu hỏi 'vì sao bây giờ' và 'nếu không làm thì sao'"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Taking ownership and accountability",
+          "sub": [],
+          "desc": "Ownership và accountability: chịu trách nhiệm kết quả cuối cùng, không chỉ phần việc của mình; nhận lỗi và sửa.",
+          "points": [
+            "Theo đuổi tới khi giải pháp chạy ổn",
+            "Minh bạch khi có rủi ro"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Strategy execution with OKRs",
+          "sub": [],
+          "desc": "OKR (Objectives and Key Results) liên kết chiến lược với thực thi: mục tiêu định tính truyền cảm hứng + kết quả then chốt đo được.",
+          "points": [
+            "3–5 objective, mỗi objective 2–4 key result",
+            "Key result đo kết quả, không đo hoạt động",
+            "Xem lại định kỳ"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Thinking big",
+          "sub": [],
+          "desc": "Nghĩ lớn: nhìn vượt yêu cầu trước mắt tới tầm nhìn dài hạn và quy mô tương lai.",
+          "points": [
+            "Thiết kế cho tăng trưởng 10x",
+            "Đề xuất cơ hội mới cho business"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Being flexible and adaptable",
+          "sub": [],
+          "desc": "Linh hoạt và thích nghi: công nghệ và yêu cầu luôn đổi; sẵn sàng điều chỉnh quan điểm khi có dữ liệu mới.",
+          "points": [
+            "Strong opinions, weakly held",
+            "Học công nghệ mới có chọn lọc"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Design thinking",
+          "sub": [],
+          "desc": "Design thinking: lấy người dùng làm trung tâm qua 5 bước — thấu cảm, xác định vấn đề, ý tưởng, prototype, kiểm thử.",
+          "points": [
+            "Hiểu người dùng trước khi giải pháp",
+            "Prototype nhanh, rẻ",
+            "Lặp lại dựa trên phản hồi"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Being a builder by engaging in coding hands-on",
+          "sub": [],
+          "desc": "Giữ tay nghề code: SA viết code giúp thiết kế thực tế hơn, được đội tin tưởng hơn và đánh giá công nghệ chính xác hơn.",
+          "points": [
+            "Tự làm PoC",
+            "Review code định kỳ",
+            "Đóng góp công cụ nội bộ"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Becoming better with continuous learning",
+          "sub": [],
+          "desc": "Học liên tục: công nghệ thay đổi nhanh; duy trì thói quen đọc, thực hành, chứng chỉ, cộng đồng.",
+          "points": [
+            "Phân bổ thời gian học cố định mỗi tuần",
+            "Học qua dự án thật",
+            "Chứng chỉ cloud như mốc kiểm tra"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Being a mentor to others",
+          "sub": [],
+          "desc": "Làm mentor: chia sẻ kiến thức, phát triển người khác, nhân rộng năng lực đội.",
+          "points": [
+            "Mentoring 1:1, pair design",
+            "Tạo cơ hội cho người khác dẫn dắt"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        },
+        {
+          "title": "Becoming a technology evangelist and thought leader",
+          "sub": [],
+          "desc": "Trở thành technology evangelist và thought leader: viết blog, nói tại hội thảo, đóng góp open source, định hướng công nghệ trong tổ chức.",
+          "points": [
+            "Chia sẻ bài học thật từ dự án",
+            "Xây dựng uy tín qua nội dung nhất quán"
+          ],
+          "subs": [],
+          "src": "synth",
+          "pages": "",
+          "pending": ""
+        }
+      ],
+      "part": "P6",
+      "file": "chapters/ch19-learning-soft-skills-to-become-a-better-solution-architect.md",
+      "status": "synth",
+      "pages_read": "",
+      "intro": "",
+      "takeaways": [
+        "Kỹ năng mềm quyết định SA có tạo được tác động hay không",
+        "Nói ngôn ngữ của business với lãnh đạo",
+        "Giữ tay nghề kỹ thuật để giữ uy tín"
+      ],
+      "apply": [
+        "Viết OKR quý cho vai trò hiện tại",
+        "Chuẩn bị 1 bài trình bày 5 phút theo BLUF cho đề xuất kỹ thuật gần nhất",
+        "Đặt lịch mentoring định kỳ với 1–2 thành viên"
+      ],
+      "cloud": [],
+      "quiz": [
+        "Key result tốt khác hoạt động ở đâu?",
+        "5 bước của design thinking?"
+      ],
+      "figures": [],
+      "highlights": [],
+      "errata": []
+    }
+  ],
+  "links": [
+    {
+      "from": 3,
+      "to": 7,
+      "label": "Scalability → đào sâu ở Hiệu năng"
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "label": "Security & compliance → Bảo mật"
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "label": "HA, fault tolerance, DR → Độ tin cậy"
+    },
+    {
+      "from": 3,
+      "to": 10,
+      "label": "Maintainability → Vận hành"
+    },
+    {
+      "from": 3,
+      "to": 11,
+      "label": "Cost & budget → Chi phí"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "label": "Nguyên tắc → hiện thực bằng pattern"
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Tư duy cloud-native → migration"
+    },
+    {
+      "from": 5,
+      "to": 17,
+      "label": "Chiến lược R → hiện đại hoá legacy"
+    },
+    {
+      "from": 8,
+      "to": 12,
+      "label": "Security everywhere → DevSecOps"
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "label": "Automation → CI/CD, IaC"
+    },
+    {
+      "from": 4,
+      "to": 12,
+      "label": "Immutable infra, canary → chiến lược deploy"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "label": "Data pipeline → ML"
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "label": "Analytics → dữ liệu IoT"
+    },
+    {
+      "from": 2,
+      "to": 18,
+      "label": "Trách nhiệm SA → tài liệu SAD"
+    },
+    {
+      "from": 2,
+      "to": 19,
+      "label": "Vai trò SA → kỹ năng mềm"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": "Cache pattern ↔ caching hiệu năng"
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "label": "Circuit breaker, bulkhead → reliability"
+    }
+  ]
+}
